@@ -10,7 +10,7 @@ lang: fr
 **Astrid-Aurélien NKUMBE ENONGENE**  
 *Lead Tech · Platform Engineer · Architecte Fullstack & IA*  
 Région Parisienne (Cergy / Paris) — Mobile & Remote  
-📞 +33 7 44 58 45 62 / +33 7 44 92 97 42  
+📞 +33 7 44 58 45 62  
 ✉️ [nkumbeaurelien@hotmail.com](mailto:nkumbeaurelien@hotmail.com)  
 🌐 [nkaurelien.kamitbrains.fr](https://nkaurelien.kamitbrains.fr) · 🔗 [linkedin.com/in/nkaurelien](https://www.linkedin.com/in/nkaurelien/)  
 
