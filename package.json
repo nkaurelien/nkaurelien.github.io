@@ -26,6 +26,7 @@
     "genkit:flows": "genkit start --non-interactive -- vpx --watch src/genkit/dev.mjs",
     "mcp:start": "vpx scripts/mcp/index.ts",
     "test:smoke": "node scripts/smoke-test.mjs",
+    "crosspost:devto": "node scripts/crosspost-devto.mjs",
     "test:ui": "sh scripts/ui-check.sh",
     "link-skills": "mkdir -p .claude/skills && for d in .agents/skills/*/; do n=$(basename \"$d\"); rm -rf \".claude/skills/$n\" && ln -s \"../../.agents/skills/$n\" \".claude/skills/$n\"; done",
     "prepare": "vp config"
