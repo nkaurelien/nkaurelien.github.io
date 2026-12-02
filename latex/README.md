@@ -20,11 +20,28 @@ latex/
 │   ├── misc.tex              # Rubrique Formations dispensées, Langues & Publications
 │   └── cv-llt.pdf            # PDF compilé (3 pages)
 │
-└── sarvesh-parab-cv/          # Modèle 3 : Source "Sarvesh Parab's Resume" (resume.cls)
-    ├── cv.tex                 # Source LaTeX principal
-    ├── resume.cls             # Fichier de classe custom resume.cls
-    └── cv.pdf                 # PDF compilé (2 pages)
+├── sarvesh-parab-cv/          # Modèle 3 : Source "Sarvesh Parab's Resume" (resume.cls)
+│   ├── cv.tex                 # Source LaTeX principal (→ public/cv.pdf)
+│   ├── resume.cls             # Fichier de classe custom resume.cls
+│   └── cv.pdf                 # PDF compilé (2 pages)
+│
+├── cv-devops/ · cv-fullstack/ · cv-angular-laravel/ · cv-angular-python/
+│                              # CV ciblés par profil (cv.tex → public/cv-<profil>.pdf)
+├── dossier-de-competences/    # Dossier de compétences ESN (→ public/dossier-de-competences.pdf)
+├── en-bref/                   # Synthèse profil & vision, 2 pages (→ public/about.pdf)
+│
+└── lettre-de-motivation/
+    ├── lettre-de-motivation-globale.tex   # Lettre générique servie par le site
+    │                                      # (→ public/lettre-de-motivation-globale.pdf)
+    └── lettre-de-motivation.tex           # Modèle à personnaliser par candidature :
+                                           # destinataire en [placeholders], NON publié
 ```
+
+> **Confidentialité** : le dépôt est public. Ne jamais committer une lettre nominative
+> (entreprise, adresse, poste précis) ni un numéro de téléphone secondaire : personnaliser
+> `lettre-de-motivation.tex` en local, sans committer le résultat.
+
+Toute la chaîne se recompile avec `yarn pdf` (`scripts/build-pdf.js`, requiert `pdflatex`).
 
 ---
 
@@ -52,6 +69,6 @@ pdflatex -interaction=nonstopmode cv.tex
 
 ## ☁️ Utilisation sur Overleaf
 
-- **Vidushi Wahal's CV** : Téléversez le fichier [cv.tex](file:///Volumes/X9%20Pro/Workspaces/nkaurelien/nkaurelien.github.io/latex/vidushi-wahal-cv/cv.tex).
-- **Customised CurVe CV** : Téléversez l'intégralité du dossier [customised-curve-cv](file:///Volumes/X9%20Pro/Workspaces/nkaurelien/nkaurelien.github.io/latex/customised-curve-cv).
-- **Sarvesh Parab's Resume** : Téléversez l'intégralité du dossier [sarvesh-parab-cv](file:///Volumes/X9%20Pro/Workspaces/nkaurelien/nkaurelien.github.io/latex/sarvesh-parab-cv) (`cv.tex` + `resume.cls`).
+- **Vidushi Wahal's CV** : Téléversez le fichier [cv.tex](vidushi-wahal-cv/cv.tex).
+- **Customised CurVe CV** : Téléversez l'intégralité du dossier [customised-curve-cv](customised-curve-cv).
+- **Sarvesh Parab's Resume** : Téléversez l'intégralité du dossier [sarvesh-parab-cv](sarvesh-parab-cv) (`cv.tex` + `resume.cls`).

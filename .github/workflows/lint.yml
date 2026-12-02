@@ -21,7 +21,7 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     env:
-      # next lint charge next.config -> src/env.mjs, qui exige DATABASE_URL : sans objet pour le lint.
+      # vp check (type-aware) peut charger next.config -> src/env.mjs, qui exige DATABASE_URL : sans objet ici.
       SKIP_ENV_VALIDATION: '1'
     steps:
       - name: Checkout
@@ -36,8 +36,7 @@ jobs:
       - name: Install dependencies
         run: yarn install --frozen-lockfile
 
-      - name: ESLint (Next.js)
-        run: yarn lint
-
-      - name: Prettier check
-        run: yarn prettier --check "src/**/*.{js,jsx}"
+      # Vite+ : format (Oxfmt), lint (Oxlint) et types en une passe. `yarn run`, car `yarn check`
+      # est une commande intégrée de Yarn 1.
+      - name: Format, lint & types (vp check)
+        run: yarn run check
