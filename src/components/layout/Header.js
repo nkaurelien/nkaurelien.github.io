@@ -260,10 +260,10 @@ export default function Header({ locale, app }) {
               underline="never"
               style={{ display: 'inline-block' }}
               data-testid="nav-home"
-              aria-label={locale === 'en' ? 'Astrid-Aurélien NKUMBE – Home' : 'Astrid-Aurélien NKUMBE – Accueil'}>
+              aria-label={locale === 'en' ? 'Aurélien.nk – Astrid-Aurélien NKUMBE, Home' : 'Aurélien.nk – Astrid-Aurélien NKUMBE, Accueil'}>
               {/* Charte Kamitbrains : « Aurélien » en couleur du texte (noir / blanc selon le thème),
                   « .nk » en rouge (teinte adaptée au thème par --mantine-color-kamit-text).
-                  Le nom complet reste annoncé par aria-label. */}
+                  Le nom complet reste annoncé par aria-label, qui commence par le texte visible (WCAG 2.5.3). */}
               <Text fw={800} size="lg" c="var(--mantine-color-text)" style={{ whiteSpace: 'nowrap' }}>
                 Aurélien<span style={{ color: 'var(--mantine-color-kamit-text)' }}>.nk</span>
               </Text>
