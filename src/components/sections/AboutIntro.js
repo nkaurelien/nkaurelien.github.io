@@ -44,7 +44,8 @@ export default function AboutIntro({ about }) {
       <Container size="lg">
         <SectionHeading number={about.number} title={about.title} id="about-title" />
 
-        <Grid gutter={{ base: 40, md: 64 }}>
+        {/* overflow hidden : les marges négatives du gutter débordaient de 4px en mobile (scroll horizontal). */}
+        <Grid gutter={{ base: 40, md: 64 }} overflow="hidden">
           <Grid.Col span={{ base: 12, md: 5 }}>
             {photo && (
               <Box

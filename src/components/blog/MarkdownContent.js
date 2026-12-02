@@ -34,7 +34,13 @@ export default function MarkdownContent({ content }) {
             />
           );
         },
-        pre({ children, ...props }) {
+        // Cases des listes de tâches GFM (- [ ] / - [x]) : désactivées et sans libellé par défaut,
+        // ce qu'axe signale (règle « label »). On annonce leur état.
+        input({ node: _node, ...props }) {
+          if (props.type !== 'checkbox') return <input {...props} />;
+          return <input {...props} aria-label={props.checked ? 'Terminé' : 'À faire'} />;
+        },
+        pre({ node: _node, children, ...props }) {
           const inner = codeChild(children);
           const lang = /language-(\w+)/.exec(inner?.className || '')?.[1];
 
@@ -43,7 +49,9 @@ export default function MarkdownContent({ content }) {
           }
 
           return (
-            <pre {...props} style={{ borderRadius: 8, padding: 12, overflowX: 'auto' }}>
+            // tabIndex : une zone défilante doit être atteignable au clavier (WCAG 2.1.1, axe scrollable-region-focusable).
+            // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex
+            <pre {...props} tabIndex={0} style={{ borderRadius: 8, padding: 12, overflowX: 'auto' }}>
               {children}
             </pre>
           );

@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
-import Link from 'next/link';
+import AnchorLink from '@/components/blog/AnchorLink';
 import MarkdownContent from '@/components/blog/MarkdownContent';
 import ArticleActions from '@/components/blog/ArticleActions';
 import { Container, Title, Text, Badge, Group, Anchor, Divider, Box } from '@mantine/core';
@@ -49,9 +49,9 @@ export default async function LocalArticlePage({ params }) {
 
   return (
     <Container size="md" py="xl" component="article" aria-labelledby="article-title" data-testid="article" data-slug={slug}>
-      <Anchor component={Link} href={`/${locale}/blog`} size="sm" data-testid="article-back">
+      <AnchorLink href={`/${locale}/blog`} size="sm" data-testid="article-back">
         <span aria-hidden="true">← </span>Blog
-      </Anchor>
+      </AnchorLink>
 
       <Title order={1} mt="md" mb="xs" id="article-title" data-testid="article-title">
         {article.title}
