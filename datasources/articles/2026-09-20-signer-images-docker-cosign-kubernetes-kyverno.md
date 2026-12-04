@@ -7,6 +7,9 @@ date: 2026-09-20
 categories: [DevSecOps, Kubernetes, Sécurité, Supply Chain]
 excerpt: "Scanner une image prouve qu'elle était saine au moment du build. Rien ne prouve que celle que le kubelet télécharge trois semaines plus tard est la même. Cosign comble ce trou — mais pas là où on le croit, et sa version 3 a changé un défaut qui compte pour les registres privés."
 lang: fr
+devto_series: Sécurité Docker en homelab
+devto_id: 5183101
+devto: https://dev.to/nkaurelien/signer-ses-images-avec-cosign-la-meme-crypto-que-ssh-un-probleme-completement-different-2cng-temp-slug-2035460
 ---
 
 # Signer ses Images avec Cosign : la Même Crypto que SSH, un Problème Complètement Différent

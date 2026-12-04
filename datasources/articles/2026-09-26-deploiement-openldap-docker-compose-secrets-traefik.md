@@ -8,6 +8,9 @@ categories: [DevSecOps, Docker, Sécurité, Identity Management]
 excerpt: "Comment déployer OpenLDAP et phpLDAPadmin de manière sécurisée avec Docker Compose : secrets Docker, init container idempotent, overlay memberOf, politique de mots de passe (ppolicy) et Traefik pour le TLS."
 lang: fr
 thumbnail: /img/blog/openldap/cover.png
+devto_series: Sécurité Docker en homelab
+devto_id: 5183098
+devto: https://dev.to/nkaurelien/deploiement-securise-dopenldap-avec-docker-compose-secrets-init-containers-et-traefik-707-temp-slug-7966566
 ---
 
 # Déploiement Sécurisé d'OpenLDAP avec Docker Compose : Secrets, Init Containers et Traefik

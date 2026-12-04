@@ -7,6 +7,9 @@ date: 2026-09-20
 categories: [Sécurité, Docker, DevSecOps, Homelab]
 excerpt: "Monter /var/run/docker.sock en lecture seule est un réflexe aussi répandu qu'illusoire : le suffixe :ro ne restreint rien de ce qui compte. Anatomie de l'évasion, mise en place d'un proxy de socket, et matrice de moindre privilège service par service."
 lang: fr
+devto_id: 5176954
+devto: https://dev.to/nkaurelien/le-socket-docker-pourquoi-votre-montage-ro-ne-protege-de-rien-52d
+devto_series: Sécurité Docker en homelab
 ---
 
 # Le Socket Docker : Pourquoi Votre Montage `:ro` Ne Protège de Rien
