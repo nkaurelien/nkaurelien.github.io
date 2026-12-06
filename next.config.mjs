@@ -49,6 +49,17 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  // @huggingface/transformers charge onnxruntime-node via createRequire : le traçage ne le voit
+  // pas et la fonction plante (« Cannot find module 'onnxruntime-node' »). On l'ajoute à la main,
+  // binaires Linux x64 seulement (Vercel), selon le hoisting du gestionnaire de paquets.
+  outputFileTracingIncludes: {
+    '/api/chat': ['./node_modules', './node_modules/@huggingface/transformers/node_modules'].flatMap(dir => [
+      `${dir}/onnxruntime-node/package.json`,
+      `${dir}/onnxruntime-node/dist/**/*`,
+      `${dir}/onnxruntime-node/bin/napi-v6/linux/x64/**/*`,
+      `${dir}/onnxruntime-common/**/*`,
+    ]),
+  },
   experimental: {
     // Politique de `next upgrade --agent` et des rappels de mise à jour (valeur par défaut, rendue explicite).
     agentUpgrade: 'security',
