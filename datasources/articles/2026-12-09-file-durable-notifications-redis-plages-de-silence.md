@@ -11,13 +11,13 @@ lang: fr
 
 # Une file durable pour les notifications : Redis, au moins une fois, plages de silence et supervision
 
-*Une notification perdue ne fait pas de bruit. Personne ne reçoit d'erreur, personne n'ouvre de ticket. Le patient ne vient simplement pas à son rendez-vous.*
+*Une notification perdue ne fait pas de bruit. Personne ne reçoit d'erreur, personne n'ouvre de ticket. Sur une plateforme de santé, on ne s'en aperçoit que lorsqu'un patient, faute de rappel, ne vient pas à son rendez-vous.*
 
 ---
 
 ## 🧩 Le contexte : un orchestrateur qui envoie tout seul
 
-Sur une plateforme de santé, tout passe par un orchestrateur de notifications unique. Le code métier appelle `notify(...)` avec un type de notification (rappel de rendez-vous, ordonnance disponible, invitation, alerte de sécurité…) et une liste de destinataires. L'orchestrateur fait le reste :
+Sur cette plateforme (dossier patient, rendez-vous, ordonnances, téléconsultation), tout passe par un orchestrateur de notifications unique. Le code métier appelle `notify(...)` avec un type de notification (rappel de rendez-vous, ordonnance disponible, invitation, alerte de sécurité…) et une liste de destinataires. L'orchestrateur fait le reste :
 
 - **déduplication** (une clé Redis `SET NX EX` par événement source, pour qu'un double clic ne produise pas deux e-mails) ;
 - **préférences** par catégorie et par canal, avec des couples obligatoires qu'un utilisateur ne peut pas couper (sécurité du compte, alertes de santé) ;
