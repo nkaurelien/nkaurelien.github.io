@@ -40,8 +40,8 @@ Il fallait une file. Pas pour faire joli sur un schéma, mais parce que trois pr
 
 Les schémas de référence d'un service de notifications montrent souvent Kafka en entrée, un routeur, un moteur de templates et une stratégie d'envoi par fournisseur. C'est juste à grande échelle. Notre volume se compte en milliers de messages par jour, pas en millions par heure, et la plateforme fait déjà tourner :
 
-- **Redis**, pour la déduplication, les quotas et une file SMS existante ;
-- **un worker** par environnement, qui exécute déjà les tâches planifiées.
+- **Redis**, pour la déduplication, les quotas, et déjà une petite file dédiée aux SMS (l'opérateur n'accepte qu'une connexion à la fois, donc un seul processus envoie et les autres déposent) ;
+- **un worker** par environnement : un processus séparé de l'API, qui exécute déjà les tâches planifiées.
 
 Les besoins réels (durabilité, délais, priorité, reprise après plantage) se couvrent avec trois structures Redis : une **liste** (la file), une **liste par consommateur** (les messages en cours), un **ensemble trié** (les échéances). Pas de nouveau composant à exploiter, sauvegarder et superviser.
 
@@ -52,8 +52,8 @@ flowchart LR
     M["Code métier"] -->|"notify()"| O["Orchestrateur (API)"]
     O -->|"dédup, préférences"| O
     O -->|"in-app"| RT["Base + WebSocket<br/>+ Web Push"]
-    O -->|"canal non basculé"| D["Envoi direct<br/>(historique)"]
-    O -->|"canal basculé :<br/>rendu + enveloppe v1"| Q[("Redis<br/>file par environnement")]
+    O -->|"canal non confié à la file"| D["Envoi direct<br/>(historique)"]
+    O -->|"canal confié à la file :<br/>message rendu + enveloppe"| Q[("Redis<br/>file par environnement")]
     Q --> C["Consommateur<br/>(worker)"]
     C --> E["E-mail"]
     C --> W["WhatsApp"]
@@ -69,7 +69,7 @@ flowchart LR
 
 Première décision structurante : **qui rend le message ?** Le rendu (choix du template, langue du destinataire, variables, pièce jointe) a besoin du modèle de données : le destinataire, sa langue préférée, le rendez-vous, le médecin. Le consommateur, lui, ne devrait avoir besoin de rien d'autre que du message.
 
-Chaque driver de canal a donc été coupé en deux :
+Chaque driver de canal (le code qui parle à un fournisseur : service d'e-mail, API WhatsApp, opérateur SMS) a donc été coupé en deux :
 
 ```python
 class EmailChannel:
@@ -124,6 +124,7 @@ L'orchestrateur rend chaque étape (principale et repli) **au moment de l'émiss
 
 Quelques choix méritent d'être expliqués :
 
+- **`origin`** identifie l'environnement émetteur (`production-fr` : la plateforme tourne dans deux pays, avec une recette et une production dans chacun). **`priority`** fait passer le message devant la file (voir plus bas). **`phase`** dit si l'on en est aux canaux principaux ou au repli.
 - **`meta` ne contient que des références opaques.** C'est ce qui part dans l'audit et dans les métriques. Le contenu (`message`) n'est jamais journalisé.
 - **`not_before` est par étape**, pas par enveloppe. C'est ce qui permet de différer le SMS d'une notification à 8 h tout en envoyant l'e-mail tout de suite.
 - **`expires_at`** : un rappel de rendez-vous livré après le rendez-vous est pire qu'un rappel perdu. Chaque type de notification peut déclarer sa péremption (`Notification.expires_at()` renvoie l'heure du rendez-vous pour un rappel) ; à défaut, un plafond de trois jours s'applique.
@@ -138,6 +139,7 @@ Contrepartie assumée : le contenu rendu (adresse, numéro, corps du message) s�
 Une file Redis naïve (`LPUSH` côté producteur, `BRPOP` côté consommateur) perd le message si le consommateur meurt entre la lecture et l'envoi. Le motif classique est **la liste de traitement** :
 
 ```python
+# base = préfixe des clés de l'environnement, ex. « notif:production-fr »
 raw = await redis.brpoplpush(queue, f"{base}:processing:{consumer_id}", timeout=5)
 try:
     await handle(json.loads(raw))
@@ -175,7 +177,7 @@ La fenêtre restante (envoi réussi, plantage avant le `SET`) existe toujours. E
 
 ## 💥 Le bug qu'on n'avait pas vu : l'envoi long
 
-Après la mise en place, la revue a trouvé un trou. Le signe de vie était rafraîchi **dans la boucle principale**, toutes les 5 s, entre deux messages. Pendant le traitement d'un message, rien ne le rafraîchit.
+Après la mise en place, une relecture du code a trouvé un trou. Le signe de vie était rafraîchi **dans la boucle principale**, toutes les 5 s, entre deux messages. Pendant le traitement d'un message, rien ne le rafraîchit.
 
 Or un traitement peut durer :
 
@@ -183,7 +185,7 @@ Or un traitement peut durer :
 - le plafond de débit qui fait patienter le consommateur ;
 - plusieurs canaux principaux tentés à la suite.
 
-Au-delà de 60 s, la clé expire. Un deuxième worker du même environnement passe, voit une liste de traitement sans propriétaire vivant, la remet en file, et la traite. Le premier finit son envoi. **Le destinataire reçoit deux fois le même message**, et la clé d'idempotence n'y peut rien : aucun des deux n'avait fini quand l'autre a commencé.
+Au-delà de 60 s, la clé expire. Or deux workers peuvent tourner en même temps sur un environnement (pendant un déploiement, ou avec un worker de secours). Le deuxième passe, voit une liste de traitement sans propriétaire vivant, la remet en file, et la traite. Le premier finit son envoi. **Le destinataire reçoit deux fois le même message**, et la clé d'idempotence n'y peut rien : aucun des deux n'avait fini quand l'autre a commencé.
 
 ```mermaid
 sequenceDiagram
@@ -237,6 +239,7 @@ except asyncio.TimeoutError as exc:
 Le test qui protège la régression simule l'expiration du signe de vie au milieu d'un envoi, fait passer un second consommateur, et vérifie qu'il ne reprend rien :
 
 ```python
+# Extrait simplifié : fixtures et second consommateur omis
 async def test_heartbeat_is_renewed_during_a_long_send(redis, monkeypatch):
     monkeypatch.setattr(notification_queue, "HEARTBEAT_RENEW_SECONDS", 0.01)
 
@@ -261,6 +264,7 @@ Une erreur transitoire (timeout, 5xx, 429) ne doit pas immobiliser le consommate
 ```python
 RETRY_SCHEDULE = [30, 120, 600, 1800, 7200]   # 30 s, 2 min, 10 min, 30 min, 2 h
 
+# Extrait de la tentative d'envoi d'une étape
 except TransientChannelError:
     if step["attempts"] >= len(RETRY_SCHEDULE):
         step["state"] = "failed"
@@ -270,7 +274,7 @@ except TransientChannelError:
 await redis.zadd(f"{base}:delayed", {json.dumps(envelope): next_due(envelope)})
 ```
 
-Toutes les 5 s, chaque consommateur promeut ce qui est arrivé à échéance. `ZREM` renvoie 1 à un seul appelant : deux consommateurs qui lisent la même échéance ne la remettent pas deux fois en file.
+Toutes les 5 s, chaque consommateur remet en file ce qui est arrivé à échéance. `ZREM` renvoie 1 à un seul appelant : deux consommateurs qui lisent la même échéance ne la remettent pas deux fois en file.
 
 ```python
 due = await redis.zrangebyscore(delayed, "-inf", now, start=0, num=100)
@@ -281,7 +285,7 @@ for raw in due:
 
 Le calendrier couvre un peu plus de 2 h 40. C'est volontaire : au-delà, une notification « ordonnance disponible » ou « nouveau message » a perdu l'essentiel de sa valeur, et un humain doit regarder.
 
-La classification transitoire / définitive vit dans le driver, pas dans le consommateur. Un template WhatsApp refusé (400) est définitif ; un 429 ou un 503 est transitoire. Un détail qui a compté pour l'e-mail : la bibliothèque d'envoi SMTP renvoyait `success=False` sans exception pour toutes les erreurs. Le driver inspecte maintenant le message d'erreur (`timeout`, `connection`, `temporarily`, `4.x.x`…) pour décider, au lieu de tout traiter comme définitif.
+La classification transitoire / définitive vit dans le driver, pas dans le consommateur. Un template WhatsApp refusé (400) est définitif ; un 429 ou un 503 est transitoire. Un détail qui a compté pour l'e-mail : la bibliothèque d'envoi SMTP renvoyait `success=False` sans exception pour toutes les erreurs. Le driver inspecte maintenant le message d'erreur (`timeout`, `connection`, `temporarily`, codes SMTP `4.x.x`, qui signifient « réessayez plus tard »…) pour décider, au lieu de tout traiter comme définitif.
 
 ---
 
@@ -327,11 +331,11 @@ Le cas qui justifie `not_before` par étape : un e-mail immédiat et un WhatsApp
 
 ## 🗑️ La file des abandons
 
-Ce qui a épuisé ses essais, ce qui est périmé, ce qui est illisible part dans une liste par canal (`dlq:email`, `dlq:whatsapp`, `dlq:sms`, `dlq:unknown`). Trois règles :
+Ce qui a épuisé ses essais, ce qui est périmé, ce qui est illisible part dans une liste par canal, la *dead letter queue* (`dlq:email`, `dlq:whatsapp`, `dlq:sms`, `dlq:unknown`). Trois règles :
 
 1. **Rien n'est supprimé automatiquement.** Les abandons attendent un humain.
 2. **Une alerte ops** (une notification sur un canal d'astreinte) part dès que la file des abandons n'est pas vide, dédupliquée tant que la situation ne redevient pas normale.
-3. **Le rejeu est une commande**, avec confirmation, qui remet les étapes en échec à zéro :
+3. **Le rejeu est une commande** de la CLI d'administration du backend, avec confirmation, qui remet les étapes en échec à zéro :
 
 ```bash
 cli notifications queue-stats
@@ -370,7 +374,7 @@ Une fenêtre fixe d'une seconde laisse passer jusqu'à deux fois la limite à la
 
 ## 🌙 Plages de silence : le cas qui justifie tout
 
-La capture d'écran du besoin tenait en une ligne : « Préférences utilisateur : Push, SMS, Email, plages de silence 22 h – 8 h ». Derrière, plusieurs décisions.
+Côté produit, le besoin tenait en une ligne : « Préférences utilisateur : push, SMS, e-mail, plages de silence 22 h – 8 h ». Derrière, plusieurs décisions.
 
 **Ce qui est différé, et ce qui ne l'est pas.** Ce qui *sonne* : SMS, WhatsApp, Web Push. Ce qui ne réveille personne part immédiatement : l'e-mail et la notification dans l'application.
 
@@ -389,7 +393,7 @@ def is_exempt(notification, forced: bool) -> bool:
     )
 ```
 
-**Le fuseau horaire est celui de l'utilisateur**, avec une valeur par défaut déduite du pays de l'instance. Et le calcul doit gérer deux pièges : la plage qui **traverse minuit** (22:00 → 08:00) et le **changement d'heure**.
+**Le fuseau horaire est celui de l'utilisateur**, avec une valeur par défaut déduite du pays où la plateforme est déployée (`Europe/Paris` ou `Africa/Tunis`). Et le calcul doit gérer deux pièges : la plage qui **traverse minuit** (22:00 → 08:00) et le **changement d'heure**.
 
 ```python
 def quiet_until(qh: dict, now: datetime) -> datetime | None:
@@ -436,7 +440,7 @@ steps = [
 
 Et c'est là que `expires_at` prend son sens : un rappel « votre rendez-vous est à 8 h 30 » différé par une plage qui finit à 8 h part à 8 h. S'il avait été différé jusqu'à 9 h, il serait mort dans la file des abandons avec la raison `expired`, plutôt qu'envoyé trop tard.
 
-Côté interface, une carte « Réception » dans le centre de préférences porte deux réglages : un interrupteur pour les notifications push, et la plage (activée ou non, début, fin, fuseau), avec la liste des exceptions affichée en clair. Le bouton d'enregistrement reste grisé tant que la plage est invalide : l'erreur 422 du serveur ne devrait jamais être la première validation qu'un utilisateur rencontre.
+Côté interface, une carte « Réception » dans la page des préférences de notification porte deux réglages : un interrupteur pour les notifications push, et la plage (activée ou non, début, fin, fuseau), avec la liste des exceptions affichée en clair. Le bouton d'enregistrement reste grisé tant que la plage est invalide : l'erreur 422 du serveur ne devrait jamais être la première validation qu'un utilisateur rencontre.
 
 ---
 
@@ -444,9 +448,9 @@ Côté interface, une carte « Réception » dans le centre de préférences por
 
 Une file mal configurée peut faire taire toutes les notifications d'une plateforme. La bascule a donc été pensée avant le code.
 
-**Canal par canal.** Une variable `NOTIFICATION_QUEUE_CHANNELS` liste les canaux confiés à la file (`email`, puis `email,whatsapp`…). Vide, rien ne change. Si au moins un canal concerné par une notification est basculé, **toute** la partie externe de cette notification passe par la file, pour que la sémantique de repli reste au même endroit.
+**Canal par canal.** Une variable `NOTIFICATION_QUEUE_CHANNELS` liste les canaux confiés à la file (`email`, puis `email,whatsapp`…). Vide, rien ne change. Si au moins un canal concerné par une notification est confié à la file, **toute** la partie externe de cette notification passe par la file, pour que la sémantique de repli reste au même endroit.
 
-**Redis indisponible = envoi direct.** Le dépôt renvoie `False` au lieu de lever :
+**Redis indisponible = envoi direct.** La fonction qui dépose dans la file renvoie `False` au lieu de lever une exception, et l'orchestrateur reprend le chemin historique :
 
 ```python
 async def _dispatch_external(self, notification, recipient, ...):
@@ -459,7 +463,7 @@ Pire cas : on perd les avantages de la file pendant la panne, pas les notificati
 
 **Le consommateur reste allumé partout.** Si on retire un canal de la liste, il reste peut-être des messages en file. Le consommateur les vide ; il ne coûte rien quand la file est vide (une attente bloquante de 5 s).
 
-**Par environnement, dans l'IaC.** Le dictionnaire `notification_queue_channels_by_env` écrit la variable à chaque déploiement. Ordre suivi : dev en e-mail seul, observation, puis WhatsApp, puis SMS, puis recette, puis production. Retour arrière : retirer le canal et redéployer.
+**Par environnement, dans l'infrastructure as code.** Un dictionnaire Ansible (`notification_queue_channels_by_env`) écrit la variable à chaque déploiement. Ordre suivi : dev en e-mail seul, observation, puis WhatsApp, puis SMS, puis recette (préproduction), puis production. Retour arrière : retirer le canal et redéployer.
 
 **Une clé par environnement.** Les clés sont préfixées par `<environnement>-<pays>`. Un Redis partagé par erreur entre la recette et la production reste étanche : la recette ne consommera jamais un e-mail de production.
 
@@ -469,7 +473,7 @@ Pire cas : on perd les avantages de la file pendant la panne, pas les notificati
 
 La première idée était d'afficher les métriques dans la console d'administration interne. La deuxième était meilleure : la plateforme a déjà **Grafana**, et **Loki** collecte déjà les logs de tous les conteneurs. Pas besoin de Prometheus ni d'un endpoint `/metrics` à protéger.
 
-Un obstacle : les logs applicatifs sortent avec le rendu console de structlog, coloré, lisible par un humain et pénible à analyser dans LogQL (codes ANSI au milieu des valeurs). Plutôt que de changer le format de tous les logs, le consommateur écrit ses métriques sur un **logger dédié**, qui sort une ligne JSON brute sur la sortie standard :
+Un obstacle : les logs applicatifs sortent avec le rendu console de structlog (la bibliothèque de logs du backend), coloré, lisible par un humain et pénible à analyser dans LogQL (codes ANSI au milieu des valeurs). Plutôt que de changer le format de tous les logs, le consommateur écrit ses métriques sur un **logger dédié**, qui sort une ligne JSON brute sur la sortie standard :
 
 ```python
 class _StdoutHandler(logging.StreamHandler):
@@ -501,7 +505,7 @@ Deux types de lignes :
  "notification_type": "AppointmentReminder", "category": "appointment_reminder"}
 ```
 
-Un instantané par minute, une ligne par tentative. Aucune adresse, aucun numéro, aucun contenu : le test unitaire vérifie qu'aucune clé `to` n'apparaît dans les lignes émises. Les valeurs sont **à plat et numériques**, pour pouvoir les extraire avec `unwrap` :
+Un instantané par minute, une ligne par tentative. Aucune adresse, aucun numéro, aucun contenu : le test unitaire vérifie qu'aucune clé `to` n'apparaît dans les lignes émises. Les valeurs sont **à plat et numériques**, pour pouvoir les extraire avec `unwrap`, l'opérateur LogQL qui transforme un champ en valeur à agréger. Les conteneurs de l'application s'appellent ici `app_*` :
 
 ```logql
 # Profondeur de la file par environnement
@@ -530,7 +534,7 @@ Le tableau de bord, versionné en JSON et provisionné avec le reste de Grafana,
 
 L'alerte ops et le tableau de bord lisent les mêmes seuils : quand le canal d'astreinte sonne pour « plus vieux message en attente depuis 900 s », le panneau correspondant est rouge.
 
-Limite à connaître : chaque serveur pousse ses logs dans son Loki local. Un Grafana régional ne voit que les environnements de sa région. Pour une vue unique, il faut fédérer les sources ou centraliser Loki, ce qui pose d'autres questions (souveraineté des données, bande passante).
+Limite à connaître : chaque pays a son serveur, et chaque serveur pousse ses logs dans son Loki local. Le Grafana d'un pays ne voit donc que les environnements de ce pays. Pour une vue unique, il faut fédérer les sources ou centraliser Loki, ce qui pose d'autres questions (souveraineté des données, bande passante).
 
 ---
 
@@ -565,8 +569,8 @@ L'horloge injectée a sauvé un test : le premier essai du test d'envoi long éc
 
 - **« Livré au fournisseur » n'est pas « lu ».** `success` signifie que l'API d'envoi a accepté le message. Les rebonds e-mail, les accusés de réception SMS et les statuts WhatsApp arrivent par d'autres chemins (webhooks), et ne sont pas encore rapprochés des tentatives.
 - **La fenêtre d'idempotence n'est pas nulle.** Plantage entre la réponse du fournisseur et le `SET` de la clé = un doublon possible. Rare, mesurable, pas impossible.
-- **Une file Redis n'est pas un journal.** Si Redis perd ses données (pas de persistance AOF, ou une restauration ancienne), les messages en attente sont perdus. Pour des notifications, l'audit permet de retrouver ce qui n'a pas été tenté ; pour des transactions, il faudrait un vrai journal.
-- **Les jetons push expirés** (abonnements Web Push qui renvoient 404 / 410) sont nettoyés à l'envoi, mais pas encore comptés dans le tableau de bord.
+- **Une file Redis n'est pas un journal.** Si Redis perd ses données (pas de persistance AOF, ou une restauration ancienne), les messages en attente sont perdus. Pour des notifications, avec la persistance Redis activée, le risque est acceptable ; pour des transactions, il faudrait un vrai journal.
+- **Les notifications push du navigateur restent hors de cette supervision.** Pour recevoir une notification push, chaque navigateur s'abonne une fois auprès du service push de son éditeur (Google, Mozilla, Apple) ; le serveur garde cet abonnement et s'en sert à chaque envoi. Un abonnement meurt sans prévenir : l'utilisateur désinstalle le navigateur, efface ses données, révoque la permission. Le service push répond alors `404` ou `410` au prochain envoi, et le serveur supprime l'abonnement. Le nettoyage est fait ; ce qui manque, c'est la mesure. Le push ne passe pas par la file (il part avec la notification dans l'application), donc le tableau de bord Grafana décrit plus haut n'en voit rien. Si une mise à jour de navigateur invalide des milliers d'abonnements dans la nuit, des utilisateurs cessent de recevoir leurs alertes et aucun graphique ne bouge. Il faudrait émettre une ligne JSON du même type à chaque abonnement supprimé, et suivre le nombre d'abonnements actifs.
 - **Le plafond de débit est une fenêtre fixe**, pas un seau à jetons : jusqu'à deux fois la limite à la frontière de deux secondes.
 - **L'interface ne propose qu'une plage par jour.** Pas de plage le week-end, pas de « ne pas déranger jusqu'à demain ». Le modèle le permettrait ; le besoin n'est pas encore là.
 
