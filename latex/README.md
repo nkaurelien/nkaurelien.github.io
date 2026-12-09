@@ -40,6 +40,9 @@ latex/
 > **Confidentialité** : le dépôt est public. Ne jamais committer une lettre nominative
 > (entreprise, adresse, poste précis) ni un numéro de téléphone secondaire : personnaliser
 > `lettre-de-motivation.tex` en local, sans committer le résultat.
+> Les lettres par candidature vont dans `lettre-de-motivation/candidatures/<AAAA-MM_Entreprise_Poste>/`
+> (ignoré par git) et se synchronisent avec le NAS : `make nas-push`, `make nas-pull`, `make nas-sync`, `make nas-list`
+> (push/sync copient aussi dans `~/Documents/Candidatures`, `make nas-open` l'ouvre dans le Finder).
 
 Toute la chaîne se recompile avec `yarn pdf` (`scripts/build-pdf.js`, requiert `pdflatex`).
 

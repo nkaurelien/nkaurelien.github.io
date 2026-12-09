@@ -12,7 +12,7 @@ Paris / Cergy (Mobile France entière & Remote) | +33 7 44 58 45 62 | nkumbeaure
 ---
 
 ### 💡 PROFIL SYNTHÉTIQUE
-Ingénieur Développeur Fullstack et Lead Tech avec **7+ ans d'expérience**. Spécialiste des architectures web/mobiles (Next.js, FastAPI, Laravel, Angular), de l'IA appliquée (RAG, LangChain), de la santé connectée (normes FHIR/HL7, HDS) et du DevSecOps (Docker, Swarm, GitLab CI, Ansible).
+Ingénieur Développeur Fullstack et Lead Tech avec **8+ ans d'expérience**. Spécialiste des architectures web/mobiles (Next.js, FastAPI, Laravel, Angular), de l'IA appliquée (RAG, LangChain), de la santé connectée (normes FHIR/HL7, HDS) et du DevSecOps (Docker, Swarm, GitLab CI, Ansible).
 
 ---
 
@@ -29,7 +29,7 @@ Ingénieur Développeur Fullstack et Lead Tech avec **7+ ans d'expérience**. Sp
 **DATA2INNOV — Lead Tech & Fullstack Engineer** *(05/2025 – Présent)*
 - Développement Fullstack (Next.js / FastAPI) d'applications patient & médecin pour la santé connectée (normes FHIR/HL7, HDS).
 - Collecte et traitement temps réel de métriques physiologiques (IoT Withings, EmotiBit, ESP32) et POC mobile Flutter.
-- Pipeline CI/CD GitLab, déploiement Docker Swarm, Kafka, SigNoz et accompagnement technique de l'équipe.
+- Pipeline CI/CD GitLab, déploiement Docker Swarm, Kafka, OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip et documentation technique.
 
 **YSO Conseils / KAZAC — Fullstack Engineer & MOE IA** *(10/2023 – 09/2024)*
 - Conception d'un Chatbot RAG (Next.js, LangChain, OpenAI, Ollama) et ETL d'indexation vectorielle (+500 docs RH/Paie).

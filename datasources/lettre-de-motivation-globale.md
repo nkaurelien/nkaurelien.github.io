@@ -26,7 +26,7 @@ Région Parisienne (Cergy / Paris) — Mobile & Remote
 
 Madame, Monsieur,
 
-Ingénieur logiciel et Lead Tech cumulant plus de 7 années d’expérience, je conçois et industrialise des architectures logicielles distribuées, Cloud et IA. Mon approche d'ingénierie repose sur une conviction claire : la technologie doit servir le produit avec vélocité, robustesse et sécurité, en créant un cadre où les développeurs s'épanouissent et délivrent sereinement.
+Ingénieur logiciel et Lead Tech cumulant plus de 8 années d’expérience, je conçois et industrialise des architectures logicielles distribuées, Cloud et IA. Mon approche d'ingénierie repose sur une conviction claire : la technologie doit servir le produit avec vélocité, robustesse et sécurité, en créant un cadre où les développeurs s'épanouissent et délivrent sereinement.
 
 ### Ce qui m'anime : Mes 3 piliers d'expertise
 

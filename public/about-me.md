@@ -18,7 +18,7 @@ lang: fr
 - Nom complet : **Astrid-Aurélien NKUMBE ENONGENE**, connu en ligne sous **nkaurelien**.
 - Origine : né à **Douala, Cameroun** ; formation en **génie logiciel à l'IAI**.
 - Titres : **Senior Software Engineer · Backend · DevSecOps · Technical Lead (MOE / AMOE)**.
-- Expérience : **plus de 7 ans**. Développeur **full-stack polyvalent**, à l'aise en autonomie comme en équipe.
+- Expérience : **plus de 8 ans**. Développeur **full-stack polyvalent**, à l'aise en autonomie comme en équipe.
 - Disponibilité : ouvert aux opportunités, flexible et **mobile dans toute la France**, missions longue durée et relocalisation possibles.
 - Contact : **nkumbeaurelien@hotmail.com**.
 
@@ -53,7 +53,7 @@ Au confluent du développement logiciel, de l'infrastructure et de l'intelligenc
 
 2. **Platform Engineer (IA / Cloud & DevSecOps) — Mon terrain d'industrialisation** :
    - Bâtir des plateformes internes (*Internal Developer Platforms - IDP*) offrant des services et briques d'infrastructure prêtes à l'emploi.
-   - Industrialiser les solutions d'IA agentique et de RAG sur le Cloud (Azure, GCP, AWS) avec gouvernance, observabilité (SigNoz, ELK) et automatisation CI/CD (GitLab, GitHub, Docker, Kubernetes, Ansible, Terraform).
+   - Industrialiser les solutions d'IA agentique et de RAG sur le Cloud (Azure, GCP, AWS) avec gouvernance, observabilité (OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, ELK) et automatisation CI/CD (GitLab, GitHub, Docker, Kubernetes, Ansible, Terraform).
 
 3. **Architecte Solutions & Logiciel — Ma vision système** :
    - Concevoir des architectures distribuées et microservices robustes, scalables et sécurisées.
@@ -78,7 +78,7 @@ Selon la taille de votre organisation, votre maturité technique et vos défis a
 > *« Un bâtisseur de socles techniques robustes, sécurisés et conformes aux exigences d'entreprise. »*
 - **Vos enjeux** : Vous souhaitez industrialiser vos plateformes internes, outiller vos équipes produit pour qu'elles déploient vite, et intégrer l'IA de manière souveraine, gouvernée et conforme.
 - **Ce que je vous apporte** :
-  - **Construction d'Internal Developer Platforms (IDP)** : Services partagés, templates IaC (Terraform, Ansible), pipelines CI/CD standardisés et observabilité unifiée (SigNoz, ELK, Sentry).
+  - **Construction d'Internal Developer Platforms (IDP)** : Services partagés, templates IaC (Terraform, Ansible), pipelines CI/CD standardisés et observabilité unifiée (OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, ELK, Sentry).
   - **Industrialisation de l'IA Agentique & RAG** : Déploiement de socles IA sécurisés sur Azure (Azure OpenAI), GCP ou AWS, avec respect strict du RGPD et réduction des hallucinations (RAG, garde-fous, évaluation).
   - **Conformité & Normes critiques** : Expérience concrète des environnements régulés (normes de santé FHIR/HL7, **HDS**, protocoles bancaires, API Gateway Kong, audits de sécurité Snyk).
 
@@ -92,7 +92,7 @@ Selon la taille de votre organisation, votre maturité technique et vos défis a
 - **Frontend** : Next.js, React, Angular, Vue.js, Flutter, Electron.
 - **DevOps & Cloud** : Docker, GitLab CI, Ansible, Terraform, Kubernetes, Nginx, Traefik, AWS, GCP, Azure, Snyk.
 - **Data, IA & IoT** : LangChain, OpenAI, Ollama, LiteLLM, Kafka, PySpark, Arduino/IoT, Streamlit.
-- **Observabilité** : Grafana, Loki, Alloy, Netdata, Prometheus, SigNoz, ELK Stack, Sentry.
+- **Observabilité** : Alloy, Netdata, OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, ELK Stack, Sentry.
 - **Bases de données** : PostgreSQL, MySQL, MongoDB, CouchDB, Oracle, Supabase, Firebase.
 
 ## Blog technique sur Medium

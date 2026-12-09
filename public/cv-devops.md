@@ -17,7 +17,7 @@ lang: fr
 
 ## 💡 Profil
 
-Ingénieur DevSecOps et Architecte Cloud avec **7+ ans d'expérience, dont ~5 ans en DevSecOps / Cloud / Platform**, spécialisé dans l'automatisation des pipelines CI/CD, l'orchestration de conteneurs (Docker Swarm, Kubernetes, Argo CD) et la sécurité applicative (SAST, Snyk, API Gateways). Solide double compétence en développement software (Python, Node.js, PHP) et en observabilité avancée (SigNoz, Grafana, ELK Stack, Prometheus).
+Ingénieur DevSecOps et Architecte Cloud avec **8+ ans d'expérience, dont ~5 ans en DevSecOps / Cloud / Platform**, spécialisé dans l'automatisation des pipelines CI/CD, l'orchestration de conteneurs (Docker Swarm, Kubernetes, Argo CD) et la sécurité applicative (SAST, Snyk, API Gateways). Solide double compétence en développement software (Python, Node.js, PHP) et en observabilité avancée (OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, ELK Stack).
 
 ---
 
@@ -26,7 +26,7 @@ Ingénieur DevSecOps et Architecte Cloud avec **7+ ans d'expérience, dont ~5 an
 - **Conteneurs & Orchestration** : Docker, Docker Swarm, Kubernetes (K8s), Argo CD, Portainer.
 - **CI/CD & Automatisation** : GitLab CI/CD, GitHub Actions, Azure DevOps, Ansible, Terraform, Shell/Bash scripting.
 - **Sécurité Applicative (SecOps)** : Snyk (SAST/SCA), Kong API Gateway, Reverse Proxies (Nginx, Traefik), LDAP/Active Directory, Auth0, SSL/Certbot, RBAC, JWT.
-- **Observabilité & Monitoring** : SigNoz, Grafana, Loki, Alloy, Netdata, Prometheus, ELK Stack (Elasticsearch, Logstash, Kibana), Sentry.
+- **Observabilité & Monitoring** : OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, Alloy, Netdata, ELK Stack (Elasticsearch, Logstash, Kibana), Sentry.
 - **Cloud & Providers** : AWS (EC2, S3, SQS, SNS), GCP (VMs, Clusters K8s), Azure, Supabase, Plesk.
 - **Administration Système** : Linux (Ubuntu, Debian), Serveurs webMethods 10.x, Oracle 23ai, Postfix (SMTP Relay), PM2, Supervisor.
 
@@ -34,14 +34,14 @@ Ingénieur DevSecOps et Architecte Cloud avec **7+ ans d'expérience, dont ~5 an
 
 ## 💼 Expériences DevSecOps & Infrastructures
 
-### **DATA2INNOV** — Lead DevSecOps & Fullstack Architect
+### **DATA2INNOV** — Lead Tech DevSecOps & Fullstack
 *Mai 2025 – Présent | France*
 - **Réalisations** :
   - Conception de l'infrastructure de déploiement en conteneurs avec Docker Swarm et Ansible.
   - Mise en place du pipeline CI/CD complet sous GitLab CI : exécution automatisée des tests, build d'images Docker multi-arch et push vers GitLab Container Registry.
-  - Déploiement du stack de métrologie et d'observabilité en temps réel : SigNoz, Kafka et pipelines Logstash.
+  - Déploiement du stack de métrologie et d'observabilité en temps réel : OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, Kafka et pipelines Logstash.
   - Sécurisation du réseau IoT (acquisition sécurisée BLE / Wi-Fi) et intégration de proxies Nginx.
-- **Environnement** : Docker Swarm, GitLab CI, Ansible, SigNoz, Kafka, Logstash, Nginx, Ubuntu, Python.
+- **Environnement** : Docker Swarm, GitLab CI, Ansible, OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, Kafka, Logstash, Nginx, Ubuntu, Python.
 
 ### **YSO Conseils / KAZAC** — DevSecOps & Cloud Infrastructure
 *Octobre 2023 – Septembre 2024 | France*
