@@ -54,3 +54,8 @@ Après envoi confirmé : statut `envoyée`, date de relance, `make nas-sync`.
 
 Recherche et candidatures simplifiées automatiques : suivre [veille.md](veille.md).
 Critères privés : `candidatures/criteres-recherche.yml` ; rapports : `candidatures/rapports/AAAA-MM-JJ.md`.
+
+## 8. Veille technique hebdomadaire
+
+Résumé du dimanche (nouveautés de la stack cible + exercice + question d'entretien) : suivre [veille-tech.md](veille-tech.md).
+Rapports : `candidatures/veille-tech/AAAA-MM-JJ.md`.
