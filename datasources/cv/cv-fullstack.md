@@ -17,7 +17,7 @@ lang: fr
 
 ## 💡 Profil
 
-Ingénieur Développeur Fullstack avec **plus de 7 ans d'expérience** dans la construction d'applications web et mobiles modernes, réactives et hautement évolutives. Expertise approfondie de l'écosystème JavaScript/TypeScript (**Next.js, React, Node.js, NestJS**) et Python (**FastAPI, RAG/LLM, PySpark**). Spécialiste des architectures orientées API, du temps réel (WebSockets, Kafka) et de l'intégration d'intelligences artificielles.
+Ingénieur Développeur Fullstack avec **plus de 8 ans d'expérience** dans la construction d'applications web et mobiles modernes, réactives et hautement évolutives. Expertise approfondie de l'écosystème JavaScript/TypeScript (**Next.js, React, Node.js, NestJS**) et Python (**FastAPI, RAG/LLM, PySpark**). Spécialiste des architectures orientées API, du temps réel (WebSockets, Kafka) et de l'intégration d'intelligences artificielles.
 
 ---
 
@@ -34,14 +34,14 @@ Ingénieur Développeur Fullstack avec **plus de 7 ans d'expérience** dans la c
 
 ## 💼 Expériences Fullstack
 
-### **DATA2INNOV** — Ingénieur Développeur Fullstack & Lead Tech
+### **DATA2INNOV** — Lead Tech & Ingénieur Développeur Fullstack
 *Mai 2025 – Présent | France*
 - **Projet** : Plateforme Fullstack de santé connectée et gestion d'équipements IoT (FHIR/HL7, HDS).
 - **Réalisations** :
   - Conception et développement de l'application Web Patient & Docteur avec Next.js et FastAPI.
   - Traitement et affichage en temps réel de données physiologiques (WebSockets, CouchDB, Logstash).
   - Développement d'une application mobile Flutter pour la collecte IoT (BLE & Wi-Fi).
-  - Déploiement et conteneurisation Docker Swarm, Kafka, SigNoz.
+  - Déploiement et conteneurisation Docker Swarm, Kafka, OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip.
 - **Environnement** : Next.js, React, FastAPI, Python, Mantine UI, Flutter, WebSockets, CouchDB, Logstash, Docker Swarm.
 
 ### **YSO Conseils / KAZAC** — Fullstack Developer & IA Architect

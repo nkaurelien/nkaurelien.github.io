@@ -1,4 +1,4 @@
-.PHONY: dev build format pdf db-schema db-seed db-reseed db-query db-studio db-pull db-generate db-up db-down db-migrate
+.PHONY: dev build format pdf db-schema db-seed db-reseed db-query db-studio db-pull db-generate db-up db-down db-migrate nas-push nas-pull nas-sync nas-list nas-open
 
 # Start the local development server
 dev:
@@ -63,3 +63,26 @@ db-up:
 # Stop the local Postgres + pgvector database (data kept in the pgdata volume)
 db-down:
 	docker compose stop db
+
+# --- Lettres de motivation nominatives ↔ NAS (jamais versionnées) ---
+# latex/lettre-de-motivation/candidatures/ ↔ nas:~/Documents/Candidatures (archives datées dans .history/)
+
+# Envoie les lettres locales sur le NAS (+ copie dans ~/Documents/Candidatures)
+nas-push:
+	@bash scripts/nas-candidatures.sh push
+
+# Récupère les lettres du NAS (sans écraser un fichier local plus récent)
+nas-pull:
+	@bash scripts/nas-candidatures.sh pull
+
+# Pull puis push : chaque côté obtient la version la plus récente
+nas-sync:
+	@bash scripts/nas-candidatures.sh sync
+
+# Liste les fichiers que nas-push enverrait
+nas-list:
+	@bash scripts/nas-candidatures.sh list
+
+# Copie les lettres dans ~/Documents/Candidatures et ouvre ce dossier dans le Finder
+nas-open:
+	@bash scripts/nas-candidatures.sh open

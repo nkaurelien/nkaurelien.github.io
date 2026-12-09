@@ -1,0 +1,58 @@
+# Veille du soir : chercher, proposer, postuler (candidatures simplifiées)
+
+Exécutée chaque soir par une automation Orca. Toutes les données personnelles viennent de
+`latex/lettre-de-motivation/candidatures/criteres-recherche.yml` (privé) : ne jamais les recopier dans le dépôt.
+
+## 0. Préparer
+
+1. `make nas-pull` (récupère critères, suivi et rapports depuis le NAS).
+2. Lire `criteres-recherche.yml`, `suivi-candidatures.csv` et les CV (`datasources/cv.md`, `datasources/cv/*.md`).
+3. Lire le guide `ego-browser skill` et créer un TaskSpace « Veille candidatures AAAA-MM-JJ ».
+   Si LinkedIn n'est pas connecté : ne rien contourner, écrire le rapport « connexion requise », notifier, terminer.
+
+## 1. Chercher
+
+Pour chaque mot-clé de `mots_cles_recherche`, ouvrir la recherche d'offres LinkedIn :
+`https://www.linkedin.com/jobs/search/?keywords=<mot-clé>&location=France&f_TPR=r86400&f_JT=F`
+(ajouter `&f_WT=2` pour le télétravail, et une recherche `location=Luxembourg`).
+Collecter pour chaque offre : id (`currentJobId`), titre, entreprise, lieu, mode, « Candidature simplifiée » ou non, lien.
+Ignorer les offres déjà présentes dans `suivi-candidatures.csv` (même id ou même entreprise + poste).
+Aller doucement : une page à la fois, pauses de quelques secondes, pas plus d'environ 60 offres lues.
+
+## 2. Évaluer
+
+Ouvrir la description des offres plausibles et noter sur 100 :
+- adéquation des compétences **requises** avec le CV (50) — pénaliser fortement une techno principale jamais pratiquée ;
+- type de poste selon l'ordre de `postes` (20) ;
+- lieu selon `lieux.priorite` (20) ;
+- CDI temps plein confirmé (10) — sinon exclure.
+Ajouter les points de `bonus_score` (santé numérique, stack TypeScript/Python), score plafonné à 100.
+Appliquer la règle `management` (offres exigeant d'encadrer une équipe : score ≤ 70, rapport seulement).
+Respecter les notes de `lieux` (métropoles seulement si score ≥ 90, Luxembourg jamais envoyé seul).
+
+## 3. Postuler seul (candidature simplifiée uniquement)
+
+Pour les offres « Candidature simplifiée » avec score ≥ `seuil_pertinence`, des meilleures aux moins bonnes,
+jusqu'à `plafond_envois_par_soir` :
+1. Ouvrir le formulaire. Vérifier e-mail et téléphone préremplis.
+2. CV : choisir dans `cv_a_joindre` le PDF le plus proche de l'offre (le téléverser s'il n'est pas déjà proposé).
+3. Questions : répondre **uniquement** avec `reponses_formulaire` et des faits du CV (années arrondies vers le bas).
+   Salaire facultatif → laisser vide ; obligatoire → valeur `saisir` de la zone (jamais le `minimum`). Lettre facultative → ne rien joindre.
+   Question sans réponse factuelle, ou `a_confirmer` (ex. parrainage de visa) → fermer sans envoyer (« Ignorer »),
+   classer l'offre « à compléter » dans le rapport avec la question exacte.
+4. Avant le dernier clic, relire l'écran de vérification ; envoyer ; confirmer le message « Candidature envoyée ».
+5. Ajouter la ligne au CSV : statut `envoyée`, source `LinkedIn (candidature simplifiée)`, date de relance = J+10,
+   notes = score + CV joint.
+Ne jamais postuler à une offre externe (site de l'entreprise) : la proposer dans le rapport.
+
+## 4. Rapport et synchro
+
+Écrire `candidatures/rapports/AAAA-MM-JJ.md` :
+- **Envoyées** (entreprise, poste, lieu, score, lien, CV joint) ;
+- **À compléter** (question bloquante) ;
+- **Proposées** : meilleures offres hors candidature simplifiée ou sous le seuil (max 10, avec score et raison) ;
+- **Relances** : lignes du CSV dont `date_relance` est atteinte.
+Ajouter les offres proposées au CSV avec le statut `proposée`.
+Puis `make nas-sync`, fermer le TaskSpace (`finish({ keep: [] })`) et notifier :
+`osascript -e 'display notification "<n> envoyées, <m> proposées" with title "Veille candidatures"'`.
+Réponse finale : 3 lignes maximum (compteurs + chemin du rapport).

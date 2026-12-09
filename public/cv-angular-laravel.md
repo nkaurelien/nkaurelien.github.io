@@ -17,7 +17,7 @@ lang: fr
 
 ## 💡 Profil
 
-Développeur Senior avec **plus de 7 ans d'expertise spécialisée sur Laravel (PHP 8.x) et Angular (TypeScript)**. Expert dans la construction d'architectures orientées services, la refonte d'interfaces complexes (RxJS, Design Systems), le développement de back-offices modernes (Filament PHP, Livewire, AlpineJS, Inertia.js) et la création d'APIs RESTful/GraphQL performantes.
+Développeur Senior avec **8 ans d'expérience, dont plus de 6 ans sur Laravel (PHP 8.x) et 3 ans sur Angular (TypeScript)**. Expert dans la construction d'architectures orientées services, la refonte d'interfaces complexes (RxJS, Design Systems), le développement de back-offices modernes (Filament PHP, Livewire, AlpineJS, Inertia.js) et la création d'APIs RESTful/GraphQL performantes.
 
 ---
 

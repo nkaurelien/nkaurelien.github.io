@@ -17,7 +17,7 @@ lang: fr
 
 ## 💡 Profil
 
-Ingénieur Développeur Fullstack Senior avec **plus de 7 ans d'expérience**, spécialisé sur l'alliance de la robustesse frontend avec **Angular (TypeScript, RxJS)** et de la puissance backend / data avec **Python (FastAPI, AsyncIO, architectures RAG/IA)**. Expert dans la construction d'architectures applicatives orientées services, le traitement temps réel (WebSockets, flux asynchrones), l'interopérabilité des APIs et l'intégration de modèles d'intelligence artificielle.
+Ingénieur Développeur Fullstack Senior avec **plus de 8 ans d'expérience**, spécialisé sur l'alliance de la robustesse frontend avec **Angular (TypeScript, RxJS)** et de la puissance backend / data avec **Python (FastAPI, AsyncIO, architectures RAG/IA)**. Expert dans la construction d'architectures applicatives orientées services, le traitement temps réel (WebSockets, flux asynchrones), l'interopérabilité des APIs et l'intégration de modèles d'intelligence artificielle.
 
 ---
 
@@ -34,16 +34,16 @@ Ingénieur Développeur Fullstack Senior avec **plus de 7 ans d'expérience**, s
 
 ## 💼 Expériences Récentes Angular & Python
 
-### **DATA2INNOV** — Lead Développeur Python / FastAPI & Architecte Données
+### **DATA2INNOV** — Lead Tech Python / FastAPI
 *Mai 2025 – Présent | France*
 - **Projet** : Plateforme de santé connectée IoT et traitement de constantes physiologiques en temps réel (normes FHIR/HL7, hébergement HDS).
 - **Réalisations** :
   - Conception et développement de l'architecture backend asynchrone sous **FastAPI** et Python 3.11.
   - Normalisation et validation stricte des flux biomédicaux au format FHIR / HL7 avec Pydantic.
   - Ingestion haute fréquence et diffusion temps réel via WebSockets, CouchDB et pipelines Logstash.
-  - Conteneurisation de la stack sous Docker Swarm et supervision de métrologie avec SigNoz.
+  - Conteneurisation de la stack sous Docker Swarm et supervision de métrologie avec OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip.
   - Mise à jour du support et auteur des fiches pratiques (TP) et fichiers d'évaluation --- Formation **Cloud Computing & Conteneurisation**.
-- **Environnement** : Python, FastAPI, Pydantic, WebSockets, CouchDB, Logstash, Docker Swarm, SigNoz.
+- **Environnement** : Python, FastAPI, Pydantic, WebSockets, CouchDB, Logstash, Docker Swarm, OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip.
 
 ### **YSO Conseils / KAZAC** — Développeur Python & Architecte IA
 *Octobre 2023 – Septembre 2024 | France*

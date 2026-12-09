@@ -21,7 +21,7 @@ lang: fr
 
 ## 💡 Profil
 
-Senior Fullstack Engineer et Technical Lead avec **plus de 7 ans d'expérience** dans la conception, l'architecture et le déploiement d'applications web, mobiles, IoT et IA. Spécialisé en **DevSecOps**, architectures logicielles propres (Clean Code, SOLID), intégration d'intelligences artificielles (RAG, LLM agentique, LangChain) et systèmes de santé connectés aux normes **FHIR / HL7, HDS**.
+Senior Fullstack Engineer et Technical Lead avec **plus de 8 ans d'expérience** dans la conception, l'architecture et le déploiement d'applications web, mobiles, IoT et IA. Spécialisé en **DevSecOps**, architectures logicielles propres (Clean Code, SOLID), intégration d'intelligences artificielles (RAG, LLM agentique, LangChain) et systèmes de santé connectés aux normes **FHIR / HL7, HDS**.
 
 ---
 
@@ -34,24 +34,25 @@ Senior Fullstack Engineer et Technical Lead avec **plus de 7 ans d'expérience**
 - **IA & Data Engineering** : RAG (Retrieval-Augmented Generation), OpenAI API, Ollama, LangChain, LiteLLM, PySpark, Bases Vectorielles (Embeddings), ELK (Elasticsearch, Logstash, Kibana).
 - **IoT & Santé** : Normes FHIR / HL7, EmotiBit, ESP32, Bangle.js, Withings API Cloud, BLE / Wi-Fi, Arduino IDE.
 - **Bases de Données** : PostgreSQL, MySQL, CouchDB, MongoDB, Elasticsearch, Oracle 23ai, Supabase, Airtable.
-- **Observabilité** : SigNoz, Grafana, Loki, Alloy, Netdata, Prometheus, Sentry, Bugsnag.
+- **Observabilité** : OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, Alloy, Netdata, Sentry, Bugsnag.
 - **Méthodologies** : Agile / Scrum, MOE / AMOE, Design Thinking, UML / 2TUP / Merise, SDD (Spec-Driven Development).
 
 ---
 
 ## 💼 Expériences Professionnelles
 
-### **DATA2INNOV** — Ingénieur Développeur Fullstack & Lead Tech
+### **DATA2INNOV** — Lead Tech & Ingénieur Développeur Fullstack
 *Mai 2025 – Présent | France*
+- **Rôle** : Lead Tech, référent technique de la plateforme (architecture, développement, CI/CD, exploitation).
 - **Contexte** : Conception et refonte d'une plateforme de santé connectée et collecte de données physiologiques conforme aux normes FHIR/HL7, HDS.
 - **Réalisations** :
   - Architecture et développement Fullstack (Next.js 15 / FastAPI) d'applications patient et médecin.
   - Collecte, traitement et restitution temps réel de métriques physiologiques issues d'objets connectés (Withings Cloud API, EmotiBit, ESP32).
-  - Définition d'architectures robustes & observabilité : JSON-RPC, Kafka, SigNoz, Docker Swarm.
+  - Définition d'architectures robustes & observabilité : JSON-RPC, Kafka, OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, Docker Swarm.
   - Développement d'un POC d'application mobile Flutter pour l'acquisition BLE/Wi-Fi et la synchronisation continue vers Logstash.
   - Mise à jour du support et auteur des fiches pratiques (TP) et fichiers d'évaluation — Formation **Cloud Computing & Conteneurisation**.
-  - Mise en place du pipeline CI/CD GitLab (tests, builds, registre d'images Docker, déploiement Ansible / Docker Compose) et mentorat d'équipe.
-- **Environnement** : FastAPI, Python, Next.js, FHIR/HL7, Mantine UI, Flutter, WebSockets, CouchDB, Logstash, Kafka, Docker Swarm, SigNoz, Ansible, GitLab CI.
+  - Mise en place du pipeline CI/CD GitLab (tests, builds, registre d'images Docker, déploiement Ansible / Docker Compose) et documentation technique.
+- **Environnement** : FastAPI, Python, Next.js, FHIR/HL7, Mantine UI, Flutter, WebSockets, CouchDB, Logstash, Kafka, Docker Swarm, OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, Ansible, GitLab CI.
 
 ### **YSO Conseils / KAZAC** — Ingénieur Développeur Fullstack, IA & MOE
 *Octobre 2023 – Septembre 2024 | France*

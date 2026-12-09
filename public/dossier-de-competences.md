@@ -14,7 +14,7 @@ lang: fr
 ## 📌 FICHE SIGNALÉTIQUE & PROFIL
 
 - **Rôle principal** : Senior Fullstack Engineer / Tech Lead / Architecte Cloud & DevSecOps
-- **Expérience globale** : 7+ années d'expérience en ingénierie logicielle & gestion de projet MOE/AMOE
+- **Expérience globale** : 8+ années d'expérience en ingénierie logicielle & gestion de projet MOE/AMOE
 - **Domaines de spécialisation** : Télésanté & IoT (FHIR/HL7), FinTech & Banque (Conformité/Monétique), IA applicative (RAG / LLM fine-tuning), SaaS & E-Commerce
 - **Mobilité & Disponibilité** : Région Parisienne (Cergy / Paris) — Mobile France entière & Remote
 - **Contact** : nkumbeaurelien@hotmail.com | +33 7 44 58 45 62
@@ -25,7 +25,7 @@ lang: fr
 
 ## 🚀 SYNTHÈSE DES COMPÉTENCES & ENGAGEMENT LEADER TECH
 
-Ingénieur et Technical Lead diplômé d'un **MSc (Master of Science) en IA & Management (RNCP Niveau 7)** et d'un diplôme d'Ingénieur des Travaux Informatiques (IAI). Cumulant plus de 7 ans d'expérience, j'interviens sur l'ensemble de la chaîne de valeur d'un projet informatique :
+Ingénieur et Technical Lead diplômé d'un **MSc (Master of Science) en IA & Management (RNCP Niveau 7)** et d'un diplôme d'Ingénieur des Travaux Informatiques (IAI). Cumulant plus de 8 ans d'expérience, j'interviens sur l'ensemble de la chaîne de valeur d'un projet informatique :
 
 1. **Architecture & Développement Fullstack** : Conception d'architectures distribuées, microservices et monolithiques modulaires (Next.js 15, FastAPI, Laravel, Angular, React, Flutter, Electron.js).
 2. **Industrialisation & DevSecOps** : Pipelines CI/CD automatisés (GitLab CI, GitHub Actions, Azure DevOps), conteneurisation (Docker, Kubernetes, Argo CD, Docker Swarm), automatisation (Ansible, Terraform) et audit de sécurité applicative (Snyk, KONG Gateway, SAST/DAST).
@@ -39,14 +39,14 @@ Ingénieur et Technical Lead diplômé d'un **MSc (Master of Science) en IA & Ma
 
 | Domaine / Stratum | Technologies, Frameworks & Outillage | Années / Niveau |
 | :--- | :--- | :--- |
-| **Architectures Backend** | Python (FastAPI), PHP 8.x (Laravel, Filament PHP, Inertia.js), Node.js, NestJS, RESTful APIs, GraphQL, WebSockets, JSON-RPC, Asyncio | **7+ ans (Expert)** |
-| **Frontend & Applications** | Next.js 15, React, Angular 10-14+, Vue.js, Mantine UI, Tailwind CSS, AlpineJS, Flutter (Dart), Electron.js | **7+ ans (Expert)** |
+| **Architectures Backend** | Python (FastAPI), PHP 8.x (Laravel, Filament PHP, Inertia.js), Node.js, NestJS, RESTful APIs, GraphQL, WebSockets, JSON-RPC, Asyncio | **8+ ans (Expert)** |
+| **Frontend & Applications** | Next.js 15, React, Angular 10-14+, Vue.js, Mantine UI, Tailwind CSS, AlpineJS, Flutter (Dart), Electron.js | **8+ ans (Expert)** |
 | **DevSecOps & Cloud** | Docker, Docker Compose, Docker Swarm, Kubernetes, Argo CD, Ansible, Terraform, GitLab CI/CD, Nginx, Traefik, Snyk, KONG Gateway, NetData, Sentry | **5+ ans (Expert)** |
 | **Cloud Providers & Platform** | AWS (EC2, S3, SQS, SNS, ECS, RDS), Google Cloud Platform (GCP Cloud Run, App Engine, Vertex AI, Cloud Storage), Azure (App Services, Container Instances), Firebase | **5+ ans (Avancé)** |
-| **IA & Data Engineering** | RAG (Retrieval-Augmented Generation), Fine-tuning LLM, OpenAI API, Ollama, LangChain, LiteLLM, PySpark 3, ELK (Logstash, Elasticsearch, Kibana), SigNoz, BeautifulSoup | **3+ ans (Avancé)** |
+| **IA & Data Engineering** | RAG (Retrieval-Augmented Generation), Fine-tuning LLM, OpenAI API, Ollama, LangChain, LiteLLM, PySpark 3, ELK (Logstash, Elasticsearch, Kibana), OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, BeautifulSoup | **3+ ans (Avancé)** |
 | **IoT & Normes Santé** | Normes FHIR / HL7, EmotiBit, ESP32, Bangle.js, Withings Cloud API, Bluetooth Low Energy (BLE), Wi-Fi, Arduino IDE | **2+ ans (Avancé)** |
-| **Bases de Données & Data** | PostgreSQL, MySQL, CouchDB, MongoDB Atlas, Elasticsearch, Oracle 23ai, Supabase (pgvector), Airtable, Redis, Qdrant, Milvus | **7+ ans (Expert)** |
-| **Méthodes, Doc & Qualité** | Clean Code, SOLID, POO, Design Patterns, UML, 2TUP, Merise, Documentation technique (MkDocs, OpenAPI / Swagger, Postman), TDD (PEST, PHPUnit, Cypress), SAST/DAST, GitFlow, Agile (Scrum/Kanban) | **7+ ans (Expert)** |
+| **Bases de Données & Data** | PostgreSQL, MySQL, CouchDB, MongoDB Atlas, Elasticsearch, Oracle 23ai, Supabase (pgvector), Airtable, Redis, Qdrant, Milvus | **8+ ans (Expert)** |
+| **Méthodes, Doc & Qualité** | Clean Code, SOLID, POO, Design Patterns, UML, 2TUP, Merise, Documentation technique (MkDocs, OpenAPI / Swagger, Postman), TDD (PEST, PHPUnit, Cypress), SAST/DAST, GitFlow, Agile (Scrum/Kanban) | **8+ ans (Expert)** |
 
 ---
 
@@ -65,11 +65,11 @@ DATA2INNOV conçoit une plateforme de télésanté innovante destinée aux méde
 - **Conception & Architecture Fullstack** : Développement sous Next.js 15 (Mantine UI) pour l'interface docteur/patient et sous FastAPI (Python 3.12) pour les microservices de données à haute performance.
 - **Pipeline IoT & Flux Temps Réel** : Intégration des APIs Cloud de santé (Withings Cloud API) et traitement des signaux issus des modules EmotiBit (ESP32) et Bangle.js via WebSockets, Logstash et Kafka.
 - **Développement Mobile POC** : Création d'une application mobile Flutter (Android/iOS) gérant l'appairage BLE / Wi-Fi des objets connectés et la synchronisation continue vers les serveurs.
-- **Observabilité & Conteneurisation** : Déploiement d'un cluster Docker Swarm avec monitoring distribué SigNoz et gestionnaires de logs ELK.
+- **Observabilité & Conteneurisation** : Déploiement d'un cluster Docker Swarm avec monitoring distribué OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip et gestionnaires de logs ELK.
 - **Pipeline DevSecOps** : Automatisation des tests et builds dans GitLab CI avec création automatique des images Docker et déploiement continu via Ansible.
 - **Lead & Mentorat** : Encadrement et accompagnement technique des équipes de développement web basées en Tunisie.
 
-- **Environnement technique** : FastAPI, Python 3.12, Next.js 15, Mantine UI, FHIR/HL7, Flutter (Dart), WebSockets, CouchDB, Kafka, Logstash, SigNoz, Docker Swarm, Ansible, GitLab CI, Arduino IDE.
+- **Environnement technique** : FastAPI, Python 3.12, Next.js 15, Mantine UI, FHIR/HL7, Flutter (Dart), WebSockets, CouchDB, Kafka, Logstash, OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, Docker Swarm, Ansible, GitLab CI, Arduino IDE.
 
 ---
 

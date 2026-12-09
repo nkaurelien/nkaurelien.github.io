@@ -56,3 +56,5 @@ next-env.d.ts
 *.synctex.gz
 *.fls
 *.fdb_latexmk
+# Lettres de motivation nominatives (jamais versionnées, archivées sur le NAS)
+latex/lettre-de-motivation/candidatures/
