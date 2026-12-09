@@ -1,7 +1,7 @@
 ---
 id: file-durable-notifications-redis-plages-de-silence
 status: published
-title: "Une file durable pour les notifications : Redis, au moins une fois, plages de silence et supervision"
+title: "Ne plus perdre de notifications : une file Redis durable, des nouveaux essais et des plages de silence"
 date: 2026-12-09
 categories: [Architecture, Backend, Python, Production]
 tags: notifications, redis, file-de-messages, idempotence, retry, dead-letter-queue, rate-limiting, quiet-hours, web-push, loki, grafana, fastapi
@@ -9,7 +9,7 @@ excerpt: "Envoyer un e-mail ou un WhatsApp depuis la requête HTTP qui le décle
 lang: fr
 ---
 
-# Une file durable pour les notifications : Redis, au moins une fois, plages de silence et supervision
+# Ne plus perdre de notifications : une file Redis durable, des nouveaux essais et des plages de silence
 
 *Une notification perdue ne fait pas de bruit. Personne ne reçoit d'erreur, personne n'ouvre de ticket. Sur une plateforme de santé, on ne s'en aperçoit que lorsqu'un patient, faute de rappel, ne vient pas à son rendez-vous.*
 
