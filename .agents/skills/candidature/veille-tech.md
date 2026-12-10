@@ -1,11 +1,12 @@
 # Résumé de veille technique hebdomadaire
 
 Exécuté chaque dimanche par une automation Orca. But : rester à niveau sur le cœur de cible
-(fullstack TypeScript + Python orienté produit, santé numérique), en 15 minutes de lecture.
+(fullstack Angular / Next.js + Python orienté produit, santé numérique), en 15 minutes de lecture.
 
 ## Sources (7 derniers jours)
 
 Chercher sur le web (recherche standard, puis lecture des pages utiles) :
+- **Angular** : notes de version et blog officiel (signals, SSR, zoneless…), écosystème Nx.
 - **TypeScript / Node / Next.js / React** : notes de version et blogs officiels (TypeScript, Node.js, Next.js, React).
 - **Python / FastAPI / Pydantic** : notes de version, PEP marquantes.
 - **AI SDK / LLM appliqué** : changelog du Vercel AI SDK, nouveautés RAG / agents utiles en production.

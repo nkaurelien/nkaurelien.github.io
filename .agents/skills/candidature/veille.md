@@ -26,7 +26,8 @@ Ouvrir la description des offres plausibles et noter sur 100 :
 - type de poste selon l'ordre de `postes` (20) ;
 - lieu selon `lieux.priorite` (20) ;
 - CDI temps plein confirmé (10) — sinon exclure.
-Ajouter les points de `bonus_score` (santé numérique, stack TypeScript/Python), score plafonné à 100.
+Ajouter les points de `bonus_score` (santé numérique, front Angular ou Next.js, back Python/Node/PHP), score plafonné à 100.
+Offre exigeant Java ou .NET comme compétence principale : rapport seulement.
 Appliquer la règle `management` (offres exigeant d'encadrer une équipe : score ≤ 70, rapport seulement).
 Respecter les notes de `lieux` (métropoles seulement si score ≥ 90, Luxembourg jamais envoyé seul).
 
