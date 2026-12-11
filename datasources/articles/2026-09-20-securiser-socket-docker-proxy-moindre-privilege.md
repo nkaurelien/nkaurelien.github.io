@@ -9,7 +9,8 @@ excerpt: "Monter /var/run/docker.sock en lecture seule est un réflexe aussi ré
 lang: fr
 devto_id: 5176954
 devto: https://dev.to/nkaurelien/le-socket-docker-pourquoi-votre-montage-ro-ne-protege-de-rien-52d
-devto_series: Sécurité Docker en homelab
+series: Sécurité Docker en homelab
+series_part: 1
 ---
 
 # Le Socket Docker : Pourquoi Votre Montage `:ro` Ne Protège de Rien

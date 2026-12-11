@@ -9,7 +9,8 @@ import matter from 'gray-matter';
 //
 // Front matter (tout est optionnel) :
 //   id, status ('published' | 'unlisted' | 'hidden' | 'draft'),
-//   title, date, categories: [..], excerpt, thumbnail, medium: <url si migré>, author
+//   title, date, categories: [..], excerpt, thumbnail, medium: <url si migré>, author,
+//   series: <nom de la série>, series_part: <rang dans la série>, devto: <url dev.to>
 
 const ARTICLES_DIR = path.join(process.cwd(), 'datasources', 'articles');
 // Le préfixe de date est obligatoire : il délimite ce qui est un article de ce qui
@@ -103,6 +104,9 @@ function parseFile(filename) {
     excerpt: data.excerpt || toExcerpt(content),
     thumbnail: data.thumbnail || null,
     mediumUrl: data.medium || null, // renseigné après migration manuelle vers Medium
+    devtoUrl: data.devto || null, // renseigné par scripts/crosspost-devto.mjs
+    series: data.series ? String(data.series).trim() : null,
+    seriesPart: Number(data.series_part) || null,
     author: data.author || 'CODEUR SENIOR',
     content,
   };
@@ -145,6 +149,27 @@ export function getLocalArticle(slug) {
   } catch {
     return null;
   }
+}
+
+/**
+ * Ordonne les articles d'une série : rang `series_part` d'abord, puis date
+ * (les articles sans rang passent après ceux qui en ont un).
+ * @param {Array<{seriesPart?: number|null, date?: string}>} articles
+ */
+export function orderSeries(articles) {
+  return [...articles].sort((a, b) => {
+    const pa = a.seriesPart ?? Number.POSITIVE_INFINITY;
+    const pb = b.seriesPart ?? Number.POSITIVE_INFINITY;
+    if (pa !== pb) return pa - pb;
+    return String(a.date || '').localeCompare(String(b.date || ''));
+  });
+}
+
+/** Articles listés d'une série, dans l'ordre de lecture (vide si la série n'a qu'un article). */
+export function getSeriesArticles(series) {
+  if (!series) return [];
+  const items = orderSeries(getLocalArticles().filter(a => a.series === series));
+  return items.length > 1 ? items : [];
 }
 
 /** Fusion articles locaux + Medium, tri par date décroissante. */

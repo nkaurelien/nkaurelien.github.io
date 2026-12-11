@@ -7,7 +7,8 @@ date: 2026-09-20
 categories: [Sécurité, DevSecOps, Git, Kubernetes]
 excerpt: "Un audit de routine sur mon propre dépôt d'infrastructure a exhumé six identifiants en clair prêts à être committés. Récit du diagnostic, de la remédiation par réécriture d'historique, et des trois pièges qui font que la purge échoue le plus souvent."
 lang: fr
-devto_series: Sécurité Docker en homelab
+series: Sécurité Docker en homelab
+series_part: 2
 devto_id: 5183097
 devto: https://dev.to/nkaurelien/six-secrets-en-clair-dans-mes-propres-manifestes-detection-purge-et-prevention-4aia-temp-slug-395567
 ---

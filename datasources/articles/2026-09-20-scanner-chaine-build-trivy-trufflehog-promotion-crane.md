@@ -7,7 +7,8 @@ date: 2026-09-20
 categories: [DevSecOps, CI/CD, Sécurité, Kubernetes]
 excerpt: "La plupart des pipelines DevSecOps scannent leurs images après les avoir poussées, avec des jobs en allow_failure. Résultat : la vulnérabilité est déjà dans le registre, et la barrière ne barre rien. Remise en ordre de la séquence avec Kaniko, Trivy et une promotion par digest."
 lang: fr
-devto_series: Sécurité Docker en homelab
+series: Sécurité Docker en homelab
+series_part: 4
 devto_id: 5183099
 devto: https://dev.to/nkaurelien/entre-le-build-et-le-push-scanner-vraiment-et-pas-pour-la-forme-p0k-temp-slug-1193200
 ---

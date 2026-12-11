@@ -18,7 +18,7 @@
  *   --out <dossier>     écrit l'aperçu transformé de chaque article dans ce dossier
  *
  * Clé : DEVTO_API_KEY, lue dans l'environnement ou dans .env.local (jamais affichée).
- * Série dev.to : champ `devto_series:` dans l'en-tête de l'article.
+ * Série dev.to : champ `series:` de l'en-tête (le même que pour les séries du site).
  * Après un envoi, l'en-tête de l'article reçoit `devto_id:` et `devto:` (URL), ce qui
  * évite les doublons et permet --update.
  */
@@ -122,7 +122,7 @@ export function buildArticle(file, { site = DEFAULT_SITE, locale = 'fr', mermaid
     canonical_url: canonicalUrl(file.slug, { site, locale }),
     tags: toDevtoTags(data.tags).join(', '),
   };
-  if (data.devto_series) article.series = String(data.devto_series);
+  if (data.series) article.series = String(data.series);
   if (data.excerpt) article.description = String(data.excerpt).slice(0, 250);
   if (data.thumbnail) article.main_image = /^https?:/.test(data.thumbnail) ? data.thumbnail : `${site.replace(/\/$/, '')}${data.thumbnail}`;
   return article;

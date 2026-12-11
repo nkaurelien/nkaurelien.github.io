@@ -94,8 +94,8 @@ describe('buildArticle', () => {
 });
 
 describe('buildArticle (série)', () => {
-  it('reprend devto_series de l’en-tête', () => {
-    const raw = ['---', 'title: "T"', 'devto_series: Sécurité Docker en homelab', '---', '', 'Corps.'].join('\n');
+  it('reprend la série de l’en-tête', () => {
+    const raw = ['---', 'title: "T"', 'series: Sécurité Docker en homelab', '---', '', 'Corps.'].join('\n');
     expect(buildArticle({ slug: 's', raw }, { site }).series).toBe('Sécurité Docker en homelab');
   });
 
