@@ -7,6 +7,8 @@ date: 2026-09-15
 categories: [IA & Data, Lead Tech, DevSecOps, Carrières]
 excerpt: "Pourquoi utiliser des assistants IA et des workflows agentiques ne diminue en rien votre statut de Senior ou de Spécialiste — et comment l'IA redéfinit la valeur de l'ingénieur d'expérience en 2026."
 lang: fr
+devto_id: 5195389
+devto: https://dev.to/nkaurelien/senior-lead-tech-ia-peut-on-etre-un-veritable-specialiste-en-codant-avec-lia--5fo9-temp-slug-4961333
 ---
 
 # Senior Lead Tech & IA : Peut-on être un véritable spécialiste en codant avec l'IA ?
