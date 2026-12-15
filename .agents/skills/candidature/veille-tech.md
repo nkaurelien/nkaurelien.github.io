@@ -25,6 +25,6 @@ Ne retenir que ce qui a une date dans la semaine écoulée ; citer chaque source
 3. **Pour les entretiens (1 question)** : une question de conception système ou de tests à préparer, avec les points clés de la réponse.
 4. **Idée d'article** (facultatif) : un sujet de blog tiré de la semaine.
 
-Puis `make nas-sync` et notifier :
+Puis `make nas-sync` (s'il échoue, NAS injoignable : ignorer) et notifier :
 `osascript -e 'display notification "Résumé de veille prêt" with title "Veille tech"'`.
 Ne modifier aucun fichier versionné, ne rien committer. Réponse finale : 2 lignes (titre des 3 points majeurs + chemin).

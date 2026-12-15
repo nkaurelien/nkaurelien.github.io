@@ -6,18 +6,18 @@ lang: fr
 ---
 
 # Astrid-Aurélien NKUMBE ENONGENE
-**Ingénieur Full-Stack Expérimenté (Angular / TypeScript & Python / FastAPI)**
+**Ingénieur full-stack expérimenté — Angular (TypeScript) & Python/FastAPI**
 
 - **Téléphone** : +33 7 44 58 45 62
 - **Email** : nkumbeaurelien@hotmail.com
-- **Localisation** : Région Parisienne (Cergy / Paris) — Mobile France entière & Remote
+- **Localisation** : Région Parisienne (Cergy / Paris) — Île-de-France en priorité, hybride
 - **Portfolio** : [nkaurelien.kamitbrains.fr](https://nkaurelien.kamitbrains.fr) | [LinkedIn](https://www.linkedin.com/in/nkaurelien/) | [GitHub](https://github.com/nkaurelien)
 
 ---
 
 ## 💡 Profil
 
-Ingénieur développeur full-stack expérimenté, **8 ans d'expérience au total**, à l'aise sur l'alliance de la robustesse frontend avec **Angular (TypeScript, RxJS)** et de la puissance backend / data avec **Python (FastAPI, AsyncIO, architectures RAG/IA)**. Expérimenté dans la construction d'architectures applicatives orientées services, le traitement temps réel (WebSockets, flux asynchrones), l'interopérabilité des APIs et l'intégration de modèles d'intelligence artificielle.
+Ingénieur full-stack avec **8 ans d'expérience au total, dont plus de 3 ans en France** (deux alternances pendant mon master, puis premier CDI), centré sur l'alliance de la robustesse frontend avec **Angular (TypeScript, RxJS)** et de la puissance backend / data avec **Python (FastAPI, AsyncIO, architectures RAG/IA)**. Expérience de la construction d'architectures applicatives orientées services, le traitement temps réel (WebSockets, flux asynchrones), l'interopérabilité des APIs et l'intégration de modèles d'intelligence artificielle.
 
 ---
 
@@ -26,27 +26,27 @@ Ingénieur développeur full-stack expérimenté, **8 ans d'expérience au total
 - **Angular & Écosystème Frontend** : Angular (v12 à v18), TypeScript, RxJS, NgRx, Angular Signals, Angular CLI, Design Systems, HTML5, CSS3/SCSS.
 - **Python & Frameworks Backend** : Python 3.10+, FastAPI, Pydantic, SQLAlchemy, Alembic, Uvicorn, Gunicorn, AsyncIO, PySpark.
 - **IA & Écosystème Data** : RAG (Retrieval-Augmented Generation), LangChain, LiteLLM, OpenAI API, Ollama, Vector DBs (pgvector), ELK Stack.
-- **APIs, Protocoles & Sécurité** : RESTful APIs, WebSockets, OpenAPI / Swagger, JSON-RPC, normes médicales FHIR/HL7, JWT, OAuth2, Auth0.
+- **APIs, Protocoles & Sécurité** : RESTful APIs, WebSockets, OpenAPI / Swagger, JSON-RPC, HL7 / FHIR (en mission), JWT, OAuth2, Auth0.
 - **Bases de Données** : PostgreSQL, MySQL, CouchDB, MongoDB, Elasticsearch, Redis, Supabase.
-- **DevOps, Tests & Qualité** : Docker, Docker Compose, GitLab CI/CD, Azure DevOps, Nginx, Pytest, Git, ESLint.
+- **DevOps, CI/CD & Qualité (complément)** : Docker, Docker Compose, GitLab CI/CD, Azure DevOps, Nginx, Pytest, Git, ESLint.
 
 ---
 
 ## 💼 Expériences Récentes Angular & Python
 
 ### **DATA2INNOV** — Lead Tech Python / FastAPI
-*Mai 2025 – Présent | France*
-- **Projet** : Plateforme de santé connectée IoT et traitement de constantes physiologiques en temps réel (normes FHIR/HL7, hébergement HDS).
+*Mai 2025 – Présent | France | CDI*
+- **Projet** : Plateforme de santé connectée IoT et traitement de constantes physiologiques en temps réel (interopérabilité HL7/FHIR).
 - **Réalisations** :
   - Conception et développement de l'architecture backend asynchrone sous **FastAPI** et Python 3.11.
-  - Normalisation et validation stricte des flux biomédicaux au format FHIR / HL7 avec Pydantic.
+  - Validation des flux biomédicaux avec Pydantic et mise en forme HL7/FHIR.
   - Ingestion haute fréquence et diffusion temps réel via WebSockets, CouchDB et pipelines Logstash.
   - Conteneurisation de la stack sous Docker Swarm et supervision de métrologie avec OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip.
   - Mise à jour du support et auteur des fiches pratiques (TP) et fichiers d'évaluation --- Formation **Cloud Computing & Conteneurisation**.
 - **Environnement** : Python, FastAPI, Pydantic, WebSockets, CouchDB, Logstash, Docker Swarm, OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip.
 
-### **YSO Conseils / KAZAC** — Développeur Python & Architecte IA
-*Octobre 2023 – Septembre 2024 | France*
+### **YSO Conseils / KAZAC** — Développeur Python & IA (RAG)
+*Octobre 2023 – Septembre 2024 | France | Alternance*
 - **Projet** : Moteur RAG d'entreprise (SmartDataPay) et automatisation de pipelines documentaires RH.
 - **Réalisations** :
   - Conception du moteur RAG en Python avec LangChain, LiteLLM, OpenAI API et Ollama pour interroger plus de 500 documents complexes.
@@ -54,8 +54,8 @@ Ingénieur développeur full-stack expérimenté, **8 ans d'expérience au total
   - Développement d'APIs REST modulaires pour l'intégration avec les applications web clientes.
 - **Environnement** : Python, FastAPI, LangChain, LiteLLM, pgvector, PostgreSQL, Docker, Azure.
 
-### **SYLEN-IT SERVICES** — Développeur Angular / TypeScript (Indépendant)
-*Novembre 2022 – Juillet 2023 | France*
+### **SYLEN-IT SERVICES** — Développeur Angular / TypeScript
+*Novembre 2022 – Juillet 2023 | France | Alternance*
 - **Projet** : Refonte UX/UI et moteur de recherche documentaire pour l'application Coface (groupe BPCE).
 - **Réalisations** :
   - Refonte complète des interfaces et de l'architecture composant avec **Angular**, TypeScript et SCSS.
@@ -93,5 +93,5 @@ Ingénieur développeur full-stack expérimenté, **8 ans d'expérience au total
 
 ## 🎓 Formations & Diplômes
 
-- **2022 – 2024** : Master of Science (MSc) IA & Management / Expert en Ingénierie Informatique (RNCP 7) — Ionis-STM France.
+- **2022 – 2024** : Master of Science (MSc) IA & Management / Expert en Ingénierie Informatique (RNCP 7) — Ionis-STM France, en alternance.
 - **2014 – 2017** : Ingénieur des Travaux en Analyse & Conception SI — Institut Africain de l'Informatique (IAI).

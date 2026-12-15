@@ -5,65 +5,31 @@
     "url": "img/me/face-1.png",
     "alt": "Astrid-Aurélien NKUMBE"
   },
-  "bio": "Experienced full-stack engineer (Angular/TypeScript, Laravel/PHP, Python/FastAPI), I have spent 8 years in total building web and mobile applications, from spec to production, with DevOps and CI/CD as a complement (Docker, Kubernetes, GitLab CI, secret scanning, formatting and code quality). My latest assignment had me touch healthcare interoperability (HL7/FHIR), without it being my core craft. I bring applied AI (RAG, LangChain, pgvector) as support to development. Born in Douala, trained in software engineering at IAI, I focus first on a permanent role in Île-de-France, hybrid, to settle in for the long term and prove myself, with possible growth toward more technical leadership in SMBs.",
+  "bio": "Experienced full-stack engineer (Angular/TypeScript, Laravel/PHP, Python/FastAPI), I have spent 8 years in total, including more than 3 years in France, building web and mobile applications, from spec to production, with DevOps and CI/CD as a complement (Docker, Kubernetes, GitLab CI, secret scanning, formatting and code quality). My latest assignment had me touch healthcare interoperability (HL7/FHIR), without it being my core craft. I bring applied AI (RAG, LangChain, pgvector) as support to development. Born in Douala, trained in software engineering at IAI, I focus first on a permanent role in Île-de-France, hybrid, to settle in for the long term and prove myself, with possible growth toward more technical leadership in SMBs.",
   "groups": [
     {
       "title": "Leadership",
-      "items": [
-        "Technical choices",
-        "Architecture",
-        "Team growth",
-        "Code review",
-        "Project management"
-      ]
+      "items": ["Technical choices", "Architecture", "Team growth", "Code review", "Project management"]
     },
     {
       "title": "Frontend",
-      "items": [
-        "Angular",
-        "Next.js",
-        "React",
-        "Flutter"
-      ]
+      "items": ["Angular", "Next.js", "React", "Flutter"]
     },
     {
       "title": "Languages",
-      "items": [
-        "TypeScript",
-        "Python",
-        "PHP",
-        "Dart"
-      ]
+      "items": ["TypeScript", "Python", "PHP", "Dart"]
     },
     {
       "title": "DevOps & CI/CD (complementary)",
-      "items": [
-        "Kubernetes",
-        "Docker",
-        "GitLab CI",
-        "Terraform",
-        "Ansible",
-        "Argo CD"
-      ]
+      "items": ["Kubernetes", "Docker", "GitLab CI", "Terraform", "Ansible", "Argo CD"]
     },
     {
       "title": "AI & Data",
-      "items": [
-        "Claude",
-        "RAG",
-        "pgvector",
-        "LangChain",
-        "Genkit",
-        "SpecKit"
-      ]
+      "items": ["Claude", "RAG", "pgvector", "LangChain", "Genkit", "SpecKit"]
     },
     {
       "title": "Interoperability & Compliance",
-      "items": [
-        "HL7 / FHIR (on assignment)",
-        "GDPR",
-        "OAuth2"
-      ]
+      "items": ["HL7 / FHIR (on assignment)", "GDPR", "OAuth2"]
     }
   ]
 }

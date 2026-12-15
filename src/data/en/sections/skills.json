@@ -4,30 +4,12 @@
   "groups": [
     {
       "title": "Backend Languages & Frameworks",
-      "items": [
-        "Python 3.12",
-        "FastAPI",
-        "PHP 8.x (Laravel)",
-        "Filament PHP",
-        "TypeScript",
-        "Node.js",
-        "NestJS",
-        "Livewire & AlpineJS"
-      ],
+      "items": ["Python 3.12", "FastAPI", "PHP 8.x (Laravel)", "Filament PHP", "TypeScript", "Node.js", "NestJS", "Livewire & AlpineJS"],
       "active": true
     },
     {
       "title": "Frontend & Mobile",
-      "items": [
-        "Angular 14+",
-        "Next.js 15",
-        "React",
-        "Vue.js",
-        "Flutter (Dart)",
-        "Electron.js",
-        "Mantine UI",
-        "Tailwind CSS"
-      ],
+      "items": ["Angular 14+", "Next.js 15", "React", "Vue.js", "Flutter (Dart)", "Electron.js", "Mantine UI", "Tailwind CSS"],
       "active": true
     },
     {
@@ -77,17 +59,7 @@
     },
     {
       "title": "Databases & Vector DBs",
-      "items": [
-        "PostgreSQL",
-        "Supabase (pgvector)",
-        "Qdrant",
-        "Elasticsearch",
-        "MySQL",
-        "CouchDB",
-        "MongoDB Atlas",
-        "Oracle 23ai",
-        "Airtable"
-      ],
+      "items": ["PostgreSQL", "Supabase (pgvector)", "Qdrant", "Elasticsearch", "MySQL", "CouchDB", "MongoDB Atlas", "Oracle 23ai", "Airtable"],
       "active": true
     },
     {
@@ -104,13 +76,7 @@
     },
     {
       "title": "Observability & Monitoring",
-      "items": [
-        "SigNoz (APM)",
-        "ELK (Logstash, Elasticsearch, Kibana)",
-        "Grafana & Loki",
-        "Prometheus",
-        "Sentry & Netdata"
-      ],
+      "items": ["OpenTelemetry", "GlitchTip", "ELK (Logstash, Elasticsearch, Kibana)", "Grafana & Loki", "Prometheus", "Sentry & Netdata"],
       "active": true
     },
     {
