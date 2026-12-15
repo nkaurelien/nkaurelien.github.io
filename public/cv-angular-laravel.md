@@ -51,7 +51,7 @@ Ingénieur full-stack avec **8 ans d'expérience au total, dont plus de 3 ans en
 - **Environnement** : Angular, TypeScript, RxJS, Elasticsearch, Git, Azure DevOps, ESLint, Pnpm.
 
 ### **Korée** — Lead Développeur Backend Laravel & API REST
-*Décembre 2021 – Juin 2022 | Remote*
+*Décembre 2021 – Juin 2022 | Remote (freelance)*
 - **Réalisations** :
   - Architecture complète et développement de l'API RESTful du produit Fintech (PHP 8.1 / Laravel).
   - Mise en place de l'authentification JWT, des ApiResources et de serveurs Mocks Postman.
@@ -67,7 +67,7 @@ Ingénieur full-stack avec **8 ans d'expérience au total, dont plus de 3 ans en
 - **Environnement** : Laravel, Vue.js, MySQL, LDAP, Kong API Gateway, Docker.
 
 ### **MCS IT** — Développeur Full Stack Laravel & Angular
-*Juin 2018 – Octobre 2020 | Remote*
+*Juin 2018 – Octobre 2020 | Douala, Cameroun*
 - **Réalisations** :
   - Développement de la plateforme e-commerce Frontend avec Angular et Bootstrap.
   - Développement du Backoffice POS et de la gestion de livraison avec Laravel, Vue.js et Inertia.js.
