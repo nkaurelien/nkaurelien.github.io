@@ -28,7 +28,7 @@ Ouvrir la description des offres plausibles et noter sur 100 :
 - CDI temps plein confirmé (10) — sinon exclure.
 Ajouter les points de `bonus_score` (santé numérique, front Angular ou Next.js, back Python/Node/PHP), score plafonné à 100.
 Offre exigeant Java ou .NET comme compétence principale, ou poste listé dans `hors_cible` (data, MLOps, DevOps à temps plein) : rapport seulement.
-Appliquer la règle `seniorite` (cible « confirmé », pénalité sur les postes très seniors) et la règle `management` (offres exigeant d'encadrer une équipe : score ≤ 70, rapport seulement).
+Appliquer les règles `anglais_courant` et `seniorite` (cible « confirmé », pénalité sur les postes très seniors) et la règle `management` (offres exigeant d'encadrer une équipe : score ≤ 70, rapport seulement).
 Respecter les notes de `lieux` (métropoles seulement si score ≥ 90, Luxembourg jamais envoyé seul).
 
 ## 3. Postuler seul (candidature simplifiée uniquement)
