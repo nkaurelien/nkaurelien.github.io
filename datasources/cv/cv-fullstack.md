@@ -6,7 +6,7 @@ lang: fr
 ---
 
 # Astrid-Aurélien NKUMBE ENONGENE
-**Senior Fullstack Engineer (Python / Next.js / React / Node.js)**
+**Ingénieur Full-Stack Expérimenté (Python / Next.js / React / Node.js)**
 
 - **Téléphone** : +33 7 44 58 45 62
 - **Email** : nkumbeaurelien@hotmail.com
@@ -61,7 +61,7 @@ Ingénieur Développeur Fullstack avec **plus de 8 ans d'expérience** dans la c
   - Intégration de l'API REST Elasticsearch pour la recherche instantanée de documents.
 - **Environnement** : Angular, TypeScript, RxJS, Elasticsearch, Azure DevOps.
 
-### **Korée** — Senior Backend & Fullstack Developer
+### **Korée** — Lead Développeur Backend Laravel & Mobile Flutter
 *Décembre 2021 – Juin 2022 | Remote*
 - **Projet** : Plateforme Fintech de cashback & fidélisation.
 - **Réalisations** :

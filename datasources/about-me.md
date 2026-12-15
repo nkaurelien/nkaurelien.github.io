@@ -9,22 +9,22 @@ lang: fr
 
 **Je conçois l'archi sécurisée — et je fais avancer l'équipe.**
 
-*DevSecOps & Platform Engineer / Tech Lead : j'industrialise des architectures sécurisées et conformes (santé/HDS, RGPD, FHIR/HL7), de la spec à la production — en faisant monter l'équipe.*
+*Ingénieur full-stack expérimenté : Angular/TypeScript, Laravel/PHP et Python/FastAPI, IA applicative et DevOps en appui, de la spec à la production.*
 
-> Fiche profil factuelle et structurée d'Astrid-Aurélien NKUMBE ENONGENE (alias « nkaurelien »), DevSecOps / Platform Engineer & Tech Lead full-stack. Complète le récit « Mon histoire ».
+> Fiche profil factuelle et structurée d'Astrid-Aurélien NKUMBE ENONGENE (alias « nkaurelien »), ingénieur full-stack expérimenté. Complète le récit « Mon histoire ».
 
 ## Identité
 
 - Nom complet : **Astrid-Aurélien NKUMBE ENONGENE**, connu en ligne sous **nkaurelien**.
 - Origine : né à **Douala, Cameroun** ; formation en **génie logiciel à l'IAI**.
-- Titres : **Senior Software Engineer · Backend · DevSecOps · Technical Lead (MOE / AMOE)**.
+- Titres : **Ingénieur Full-Stack Expérimenté · Angular, Laravel/PHP, Python/FastAPI**.
 - Expérience : **plus de 8 ans**. Développeur **full-stack polyvalent**, à l'aise en autonomie comme en équipe.
 - Disponibilité : ouvert aux opportunités, flexible et **mobile dans toute la France**, missions longue durée et relocalisation possibles.
 - Contact : **nkumbeaurelien@hotmail.com**.
 
 ## Manifeste & Philosophie de l'Ingénieur Augmenté par l'IA
 
-> *« L'IA est pour moi ce que la calculatrice ou l'IDE a été pour les générations précédentes : un accélérateur de productivité. Mon rôle de Senior / Lead n'est pas de mémoriser de la syntaxe au caractère près, mais d'orchestrer des architectures robustes, de garantir la sécurité, la conformité métier (FHIR/HL7, DevSecOps) et la qualité globale. L'IA me permet de me concentrer sur ce qui apporte la vraie valeur intellectuelle : la conception système, la résolution de problèmes complexes et l'accompagnement des équipes. »*
+> *« L'IA est pour moi ce que la calculatrice ou l'IDE a été pour les générations précédentes : un accélérateur de productivité. Mon rôle d'ingénieur expérimenté n'est pas de mémoriser de la syntaxe au caractère près, mais d'orchestrer des architectures robustes, de garantir la sécurité, la conformité métier (FHIR/HL7, DevSecOps) et la qualité globale. L'IA me permet de me concentrer sur ce qui apporte la vraie valeur intellectuelle : la conception système, la résolution de problèmes complexes et l'accompagnement des équipes. »*
 
 ## Situation actuelle
 
@@ -46,7 +46,7 @@ lang: fr
 
 Au confluent du développement logiciel, de l'infrastructure et de l'intelligence artificielle, mes appétences se concentrent sur 3 rôles à fort impact technique et humain :
 
-1. **Lead Tech (Fullstack, Cloud & IA) — Mon cœur de métier** :
+1. **Développement full-stack expérimenté — Mon cœur de métier** :
    - Piloter la conception d'applications de bout en bout (de la spec à la production).
    - Accompagner et faire grandir les développeurs par le mentorat, les revues de code, le Clean Code / SOLID et les méthodologies Agiles (Scrum/Kanban).
    - Faire le pont entre la vision produit/métier (MOA) et l'excellence technique (MOE).
@@ -66,7 +66,7 @@ Au confluent du développement logiciel, de l'infrastructure et de l'intelligenc
 
 Selon la taille de votre organisation, votre maturité technique et vos défis actuels, voici comment mon profil s'articule pour maximiser votre retour sur investissement :
 
-### 1. Pour les Startups, Scale-ups et PME innovantes : **Lead Tech Fullstack & IA**
+### 1. Pour les Startups, Scale-ups et PME innovantes : **Ingénieur full-stack expérimenté**
 > *« Un pilote technique polyvalent capable de tout faire avancer avec l'équipe. »*
 - **Vos enjeux** : Vous devez délivrer vite, sans accumuler de dette technique toxique, tout en intégrant les technologies d'avenir (IA générative, architectures modernes).
 - **Ce que je vous apporte** :
@@ -82,7 +82,7 @@ Selon la taille de votre organisation, votre maturité technique et vos défis a
   - **Industrialisation de l'IA Agentique & RAG** : Déploiement de socles IA sécurisés sur Azure (Azure OpenAI), GCP ou AWS, avec respect strict du RGPD et réduction des hallucinations (RAG, garde-fous, évaluation).
   - **Conformité & Normes critiques** : Expérience concrète des environnements régulés (normes de santé FHIR/HL7, **HDS**, protocoles bancaires, API Gateway Kong, audits de sécurité Snyk).
 
-### 3. Sur les plateformes de recrutement (LinkedIn, APEC, Chasseurs de têtes) : **Lead Tech · Senior Fullstack Engineer · Architecte IA & DevSecOps**
+### 3. Sur les plateformes de recrutement (LinkedIn, APEC, Chasseurs de têtes) : **Ingénieur Full-Stack Expérimenté · Angular, Laravel/PHP, Python/FastAPI**
 > *« Le profil hybride rare combinant excellence applicative, automatisation infrastructure et intelligence artificielle. »*
 - Une synthèse complète qui répond aux critères des comités de recrutement et recruteurs les plus exigeants, que ce soit pour une mission de transformation technique, un rôle d'encadrement ou la création d'un pôle d'ingénierie innovant.
 

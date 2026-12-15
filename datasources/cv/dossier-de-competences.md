@@ -7,13 +7,13 @@ lang: fr
 
 # DOSSIER DE COMPÉTENCES & D'EXPERTISE EXHAUSTIF
 **Astrid-Aurélien NKUMBE ENONGENE**  
-*DevSecOps / Platform Engineer · Tech Lead · Fullstack, IA/RAG*
+*Ingénieur Full-Stack Expérimenté · Angular, Laravel/PHP, Python/FastAPI, IA applicative*
 
 ---
 
 ## 📌 FICHE SIGNALÉTIQUE & PROFIL
 
-- **Rôle principal** : Senior Fullstack Engineer / Tech Lead / Architecte Cloud & DevSecOps
+- **Rôle principal** : Ingénieur full-stack expérimenté
 - **Expérience globale** : 8+ années d'expérience en ingénierie logicielle & gestion de projet MOE/AMOE
 - **Domaines de spécialisation** : Télésanté & IoT (FHIR/HL7), FinTech & Banque (Conformité/Monétique), IA applicative (RAG / LLM fine-tuning), SaaS & E-Commerce
 - **Mobilité & Disponibilité** : Région Parisienne (Cergy / Paris) — Mobile France entière & Remote
@@ -31,7 +31,7 @@ Ingénieur et Technical Lead diplômé d'un **MSc (Master of Science) en IA & Ma
 2. **Industrialisation & DevSecOps** : Pipelines CI/CD automatisés (GitLab CI, GitHub Actions, Azure DevOps), conteneurisation (Docker, Kubernetes, Argo CD, Docker Swarm), automatisation (Ansible, Terraform) et audit de sécurité applicative (Snyk, KONG Gateway, SAST/DAST).
 3. **Ingénierie des Données & Intégration IA (RAG)** : Création d'assistants intelligents alimentés par LLM (OpenAI, Ollama, LangChain, LiteLLM), fine-tuning de modèles, scraping/ingestion et pipelines d'indexation vectorielle (Supabase pgvector, Qdrant, Milvus, Elasticsearch, PySpark).
 4. **Normes & Conformité Métier** : Intégration des standards bancaires et de santé (projets réglementaires bancaires E-RELEVE / COLEPS, normes FHIR / HL7, protocoles IoT BLE/Wi-Fi, authentification centralisée Active Directory LDAP/RBAC/Auth0).
-5. **Accompagnement & Lead Tech** : Cadrage technico-fonctionnel (MOE/AMOE), modélisation (UML / 2TUP / Cloudcraft), rédaction des spécifications d'architecture, mentorat d'équipes pluridisciplinaires et animation des rituels Agiles (Scrum/Kanban).
+5. **Accompagnement technique** : Cadrage technico-fonctionnel (MOE/AMOE), modélisation (UML / 2TUP / Cloudcraft), rédaction des spécifications d'architecture, mentorat d'équipes pluridisciplinaires et animation des rituels Agiles (Scrum/Kanban).
 
 ---
 

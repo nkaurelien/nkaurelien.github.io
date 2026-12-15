@@ -2,11 +2,11 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Astrid-Aurélien NKUMBE ENONGENE",
-    "label": "DevSecOps / Platform Engineer & Tech Lead — Fullstack, IA/RAG",
+    "label": "Ingénieur Full-Stack Expérimenté — Angular, Laravel/PHP, Python/FastAPI, IA applicative",
     "email": "nkumbeaurelien@hotmail.com",
     "phone": "+33 7 44 58 45 62",
     "url": "https://nkaurelien.kamitbrains.fr",
-    "summary": "Senior Fullstack Engineer et Technical Lead avec plus de 8 ans d'expérience dans la conception, l'architecture et le déploiement d'applications web, mobiles, IoT et IA. Spécialisé en DevSecOps, architectures logicielles propres (Clean Code, SOLID), intégration d'intelligences artificielles (RAG, LLM agentique, LangChain) et systèmes de santé connectés aux normes FHIR / HL7, HDS.",
+    "summary": "Ingénieur full-stack expérimenté, 8 ans d'expérience au total, Angular/TypeScript côté front, Laravel/PHP et Python/FastAPI côté back. IA applicative en appui (RAG sourcé, LangChain, pgvector), DevOps en complément (CI/CD, Docker, qualité de code, scan de fuites de secrets). Actuellement en CDI chez DATA2INNOV, je recherche un CDI en Île-de-France, en hybride, pour m'inscrire dans la durée et faire mes preuves.",
     "location": {
       "city": "Cergy / Paris",
       "countryCode": "FR",

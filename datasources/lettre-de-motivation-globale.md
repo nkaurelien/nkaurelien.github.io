@@ -1,5 +1,5 @@
 ---
-title: "Lettre de Motivation Globale — Lead Tech & Platform Engineer"
+title: "Lettre de Motivation Globale — Ingénieur Full-Stack Expérimenté"
 description: "Lettre de motivation polyvalente et globale d'Astrid-Aurélien NKUMBE présentant son positionnement, ses appétences et sa valeur ajoutée pour l'entreprise"
 tags: lettre-de-motivation, cover-letter, lead-tech, platform-engineer, devsecops, fullstack
 lang: fr
@@ -8,7 +8,7 @@ lang: fr
 # Lettre de Motivation Globale
 
 **Astrid-Aurélien NKUMBE ENONGENE**  
-*Lead Tech · Platform Engineer · Architecte Fullstack & IA*  
+*Ingénieur Full-Stack Expérimenté · Angular, Laravel/PHP, Python/FastAPI*  
 Région Parisienne (Cergy / Paris) — Mobile & Remote  
 📞 +33 7 44 58 45 62  
 ✉️ [nkumbeaurelien@hotmail.com](mailto:nkumbeaurelien@hotmail.com)  
@@ -22,11 +22,11 @@ Région Parisienne (Cergy / Paris) — Mobile & Remote
 
 À Paris, le 15 septembre 2026  
 
-**Objet : Candidature spontanée — Lead Tech / Platform Engineer & Architecte Fullstack (H/F)**  
+**Objet : Candidature spontanée — Ingénieur Full-Stack Expérimenté (H/F)**  
 
 Madame, Monsieur,
 
-Ingénieur logiciel et Lead Tech cumulant plus de 8 années d’expérience, je conçois et industrialise des architectures logicielles distribuées, Cloud et IA. Mon approche d'ingénierie repose sur une conviction claire : la technologie doit servir le produit avec vélocité, robustesse et sécurité, en créant un cadre où les développeurs s'épanouissent et délivrent sereinement.
+Ingénieur full-stack expérimenté, 8 ans d’expérience au total, je conçois des applications web robustes, Angular/TypeScript côté front, Laravel/PHP et Python/FastAPI côté back, avec l’IA applicative et le DevOps en appui. Mon approche d'ingénierie repose sur une conviction claire : la technologie doit servir le produit avec vélocité, robustesse et sécurité, en créant un cadre où les développeurs s'épanouissent et délivrent sereinement.
 
 ### Ce qui m'anime : Mes 3 piliers d'expertise
 

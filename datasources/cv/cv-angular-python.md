@@ -6,7 +6,7 @@ lang: fr
 ---
 
 # Astrid-Aurélien NKUMBE ENONGENE
-**Senior Fullstack Engineer (Angular / TypeScript & Python / FastAPI)**
+**Ingénieur Full-Stack Expérimenté (Angular / TypeScript & Python / FastAPI)**
 
 - **Téléphone** : +33 7 44 58 45 62
 - **Email** : nkumbeaurelien@hotmail.com
@@ -17,7 +17,7 @@ lang: fr
 
 ## 💡 Profil
 
-Ingénieur Développeur Fullstack Senior avec **plus de 8 ans d'expérience**, spécialisé sur l'alliance de la robustesse frontend avec **Angular (TypeScript, RxJS)** et de la puissance backend / data avec **Python (FastAPI, AsyncIO, architectures RAG/IA)**. Expert dans la construction d'architectures applicatives orientées services, le traitement temps réel (WebSockets, flux asynchrones), l'interopérabilité des APIs et l'intégration de modèles d'intelligence artificielle.
+Ingénieur développeur full-stack expérimenté, **8 ans d'expérience au total**, à l'aise sur l'alliance de la robustesse frontend avec **Angular (TypeScript, RxJS)** et de la puissance backend / data avec **Python (FastAPI, AsyncIO, architectures RAG/IA)**. Expérimenté dans la construction d'architectures applicatives orientées services, le traitement temps réel (WebSockets, flux asynchrones), l'interopérabilité des APIs et l'intégration de modèles d'intelligence artificielle.
 
 ---
 
