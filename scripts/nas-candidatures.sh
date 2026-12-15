@@ -5,6 +5,7 @@
 #   bash scripts/nas-candidatures.sh pull   # NAS → poste (sans écraser un fichier local plus récent)
 #   bash scripts/nas-candidatures.sh sync   # pull puis push : chaque côté récupère la version la plus récente
 #   bash scripts/nas-candidatures.sh list   # ce qui serait envoyé
+#   bash scripts/nas-candidatures.sh docs   # copie dans ~/Documents/Candidatures seulement
 #   bash scripts/nas-candidatures.sh open   # copie dans ~/Documents/Candidatures et l'affiche dans le Finder
 #
 # push/sync copient aussi les lettres dans $DOCS_CANDIDATURES_DIR (défaut ~/Documents/Candidatures, Mac).
@@ -59,11 +60,16 @@ pull() {
   rsync -a --update --itemize-changes "$T"/ ./ | awk '$1 ~ /^>f/ {c++; print "  " $2} END {print "✅ récupérés/mis à jour : " c+0 " fichiers"}'
 }
 
+# NAS joignable ? (hors du réseau local, ssh expire : on copie quand même dans ~/Documents)
+nas_up() { ssh -o ConnectTimeout=5 -o BatchMode=yes "$NAS" true 2>/dev/null \
+  || { echo "⚠ NAS $NAS injoignable : copie dans ~/Documents seulement, relancer plus tard" >&2; return 1; }; }
+
 case "${1:-}" in
   list) payload; echo "total : $(payload | wc -l | tr -d ' ') fichiers" ;;
-  push) push; docs ;;
+  push) if nas_up; then push; fi; docs ;;
   pull) pull ;;
-  sync) pull; push; docs ;;
+  sync) if nas_up; then pull; push; fi; docs ;;
+  docs) docs ;;
   open) docs; open "$DOCS_CANDIDATURES_DIR" ;;
-  *) echo "usage : $0 push|pull|sync|list|open" >&2; exit 2 ;;
+  *) echo "usage : $0 push|pull|sync|list|open|docs" >&2; exit 2 ;;
 esac

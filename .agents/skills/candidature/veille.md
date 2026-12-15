@@ -5,7 +5,7 @@ Exécutée chaque soir par une automation Orca. Toutes les données personnelles
 
 ## 0. Préparer
 
-1. `make nas-pull` (récupère critères, suivi et rapports depuis le NAS).
+1. `make nas-pull` (récupère critères, suivi et rapports depuis le NAS). **Si le NAS est injoignable** (hors du réseau local, timeout ssh) : continuer avec les fichiers locaux, qui font foi, et le signaler en tête du rapport ; ne jamais interrompre la veille pour ça.
 2. Lire `criteres-recherche.yml`, `suivi-candidatures.csv` et les CV (`datasources/cv.md`, `datasources/cv/*.md`).
 3. Lire le guide `ego-browser skill` et créer un TaskSpace « Veille candidatures AAAA-MM-JJ ».
    Si LinkedIn n'est pas connecté : ne rien contourner, écrire le rapport « connexion requise », notifier, terminer.
@@ -28,7 +28,7 @@ Ouvrir la description des offres plausibles et noter sur 100 :
 - CDI temps plein confirmé (10) — sinon exclure.
 Ajouter les points de `bonus_score` (santé numérique, front Angular ou Next.js, back Python/Node/PHP), score plafonné à 100.
 Offre exigeant Java ou .NET comme compétence principale : rapport seulement.
-Appliquer la règle `management` (offres exigeant d'encadrer une équipe : score ≤ 70, rapport seulement).
+Appliquer la règle `seniorite` (cible « confirmé », pénalité sur les postes très seniors) et la règle `management` (offres exigeant d'encadrer une équipe : score ≤ 70, rapport seulement).
 Respecter les notes de `lieux` (métropoles seulement si score ≥ 90, Luxembourg jamais envoyé seul).
 
 ## 3. Postuler seul (candidature simplifiée uniquement)
@@ -54,6 +54,6 @@ Ne jamais postuler à une offre externe (site de l'entreprise) : la proposer dan
 - **Proposées** : meilleures offres hors candidature simplifiée ou sous le seuil (max 10, avec score et raison) ;
 - **Relances** : lignes du CSV dont `date_relance` est atteinte.
 Ajouter les offres proposées au CSV avec le statut `proposée`.
-Puis `make nas-sync`, fermer le TaskSpace (`finish({ keep: [] })`) et notifier :
+Puis `make nas-sync` (s'il échoue, NAS injoignable : ignorer, la synchro se fera au prochain passage), fermer le TaskSpace (`finish({ keep: [] })`) et notifier :
 `osascript -e 'display notification "<n> envoyées, <m> proposées" with title "Veille candidatures"'`.
 Réponse finale : 3 lignes maximum (compteurs + chemin du rapport).
