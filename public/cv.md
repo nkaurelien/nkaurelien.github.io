@@ -10,7 +10,7 @@ lang: fr
 
 - **Téléphone** : +33 7 44 58 45 62
 - **Email** : nkumbeaurelien@hotmail.com
-- **Localisation** : Région Parisienne (Cergy / Paris) — Mobile France entière & Remote
+- **Localisation** : Région Parisienne (Cergy / Paris) — Île-de-France en priorité, hybride
 - **Portfolio** : [nkaurelien.kamitbrains.fr](https://nkaurelien.kamitbrains.fr)
 - **GitHub** : [github.com/nkaurelien](https://github.com/nkaurelien)
 - **GitLab** : [gitlab.com/nkaurelien](https://gitlab.com/nkaurelien)
