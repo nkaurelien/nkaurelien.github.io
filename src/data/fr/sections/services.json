@@ -1,10 +1,10 @@
 {
   "title": "Domaines d'Expertise",
-  "subtitle": "Mon périmètre d'intervention et mes savoir-faire en tant que Lead Tech & Ingénieur Senior — de la conception architecturale à la mise en production.",
+  "subtitle": "Mon périmètre d'intervention et mes savoir-faire en tant qu'ingénieur full-stack expérimenté — de la conception architecturale à la mise en production.",
   "items": [
     {
       "icon": "code",
-      "title": "Lead Tech & Développement Fullstack",
+      "title": "Développement Fullstack Expérimenté",
       "text": "Conception, architecture et développement d'applications web & mobiles performantes : Angular, Laravel, Python/FastAPI, Next.js, React, Flutter, REST API & OAuth2.",
       "active": true
     },
@@ -35,7 +35,7 @@
     {
       "icon": "architecture",
       "title": "Architecture, Audit & MOE",
-      "text": "Analyse et modélisation d'architecture (UML, Merise), audits de performance, choix technologiques, rôle de Lead Tech et revue de code.",
+      "text": "Analyse et modélisation d'architecture (UML, Merise), audits de performance, choix technologiques, choix techniques et revue de code.",
       "active": true
     },
     {

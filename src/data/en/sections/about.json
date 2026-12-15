@@ -5,12 +5,12 @@
     "url": "img/me/face-1.png",
     "alt": "Astrid-Aurélien NKUMBE"
   },
-  "bio": "Full-stack Tech Lead (Angular/TypeScript, Laravel/PHP, Python/FastAPI), I have spent 8+ years building web and mobile applications, from spec to production, with DevOps and CI/CD as a complement (Docker, Kubernetes, GitLab CI, secret scanning, formatting and code quality). My latest assignment had me touch healthcare interoperability (HL7/FHIR), without it being my core craft. I grow teams and bring agentic AI (Claude, RAG) into the development lifecycle. Born in Douala, trained in software engineering at IAI, I focus first on Île-de-France, hybrid: Tech Lead in SMBs, autonomous senior contributor in large organizations.",
+  "bio": "Experienced full-stack engineer (Angular/TypeScript, Laravel/PHP, Python/FastAPI), I have spent 8 years in total building web and mobile applications, from spec to production, with DevOps and CI/CD as a complement (Docker, Kubernetes, GitLab CI, secret scanning, formatting and code quality). My latest assignment had me touch healthcare interoperability (HL7/FHIR), without it being my core craft. I bring applied AI (RAG, LangChain, pgvector) as support to development. Born in Douala, trained in software engineering at IAI, I focus first on a permanent role in Île-de-France, hybrid, to settle in for the long term and prove myself, with possible growth toward more technical leadership in SMBs.",
   "groups": [
     {
       "title": "Leadership",
       "items": [
-        "Tech Lead",
+        "Technical choices",
         "Architecture",
         "Team growth",
         "Code review",

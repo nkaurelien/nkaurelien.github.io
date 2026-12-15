@@ -5,12 +5,12 @@
     "url": "img/me/face-1.png",
     "alt": "Astrid-Aurélien NKUMBE"
   },
-  "bio": "Lead Tech full-stack (Angular/TypeScript, Laravel/PHP, Python/FastAPI), je construis depuis plus de 8 ans des applications web et mobiles, de la spec à la production, avec le DevOps et la CI/CD en complément (Docker, Kubernetes, GitLab CI, scan de secrets, formatage et qualité de code). Ma dernière mission m'a amené à toucher à l'interopérabilité santé (HL7/FHIR), sans que ce soit mon cœur de métier. Je fais monter les équipes en compétence et j'intègre l'IA agentique (Claude, RAG) au cycle de développement. Né à Douala, formé en génie logiciel à l'IAI, je vise en priorité l'Île-de-France en hybride : Lead Tech en PME/ETI, contributeur senior autonome en grand compte.",
+  "bio": "Ingénieur full-stack expérimenté (Angular/TypeScript, Laravel/PHP, Python/FastAPI), je construis depuis 8 ans au total des applications web et mobiles, de la spec à la production, avec le DevOps et la CI/CD en complément (Docker, Kubernetes, GitLab CI, scan de secrets, formatage et qualité de code). Ma dernière mission m'a amené à toucher à l'interopérabilité santé (HL7/FHIR), sans que ce soit mon cœur de métier. J'intègre l'IA applicative (RAG, LangChain, pgvector) en appui du développement. Né à Douala, formé en génie logiciel à l'IAI, je vise en priorité un CDI en Île-de-France, en hybride, pour m'inscrire dans la durée et faire mes preuves, avec une évolution possible vers plus de lead technique en PME ou en ETI.",
   "groups": [
     {
       "title": "Leadership",
       "items": [
-        "Lead Tech",
+        "Choix techniques",
         "Architecture",
         "Montée en compétence",
         "Revue de code",

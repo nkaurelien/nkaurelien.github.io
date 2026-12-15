@@ -1,10 +1,10 @@
 {
   "title": "Areas of Expertise",
-  "subtitle": "My scope of impact and technical competencies as a Senior Engineer & Tech Lead — from software architecture to production deployment.",
+  "subtitle": "My scope of impact and technical competencies as an experienced full-stack engineer — from software architecture to production deployment.",
   "items": [
     {
       "icon": "code",
-      "title": "Tech Lead & Fullstack Development",
+      "title": "Experienced Fullstack Development",
       "text": "Design, architecture, and development of high-performance web & mobile apps: Angular, Laravel, Python/FastAPI, Next.js, React, Flutter, REST API & OAuth2.",
       "active": true
     },
@@ -34,8 +34,8 @@
     },
     {
       "icon": "architecture",
-      "title": "Architecture, Audit & Tech Lead",
-      "text": "Architecture modeling (UML, Merise), performance audits, tech stack selection, Tech Lead role and deep code reviews.",
+      "title": "Architecture, Audit & Technical Choices",
+      "text": "Architecture modeling (UML, Merise), performance audits, tech stack selection, technical choices and deep code reviews.",
       "active": true
     },
     {
