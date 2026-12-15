@@ -3,8 +3,9 @@ import { setRequestLocale } from 'next-intl/server';
 import AnchorLink from '@/components/blog/AnchorLink';
 import MarkdownContent from '@/components/blog/MarkdownContent';
 import ArticleActions from '@/components/blog/ArticleActions';
+import SeriesNav from '@/components/blog/SeriesNav';
 import { Container, Title, Text, Badge, Group, Anchor, Divider, Box } from '@mantine/core';
-import { getLocalArticle, getLocalArticles } from '@/lib/localArticles';
+import { getLocalArticle, getLocalArticles, getSeriesArticles } from '@/lib/localArticles';
 
 // Articles markdown locaux (datasources/articles/) — rendus sur le site,
 // migrés manuellement vers Medium ensuite (front matter `medium:` une fois fait).
@@ -46,6 +47,9 @@ export default async function LocalArticlePage({ params }) {
 
   const article = getLocalArticle(slug);
   if (!article) notFound();
+  const seriesArticles = getSeriesArticles(article.series);
+  const seriesIndex = seriesArticles.findIndex(a => a.slug === slug);
+  const nextInSeries = seriesIndex >= 0 ? seriesArticles[seriesIndex + 1] : null;
 
   return (
     <Container size="md" py="xl" component="article" aria-labelledby="article-title" data-testid="article" data-slug={slug}>
@@ -84,11 +88,22 @@ export default async function LocalArticlePage({ params }) {
         showAuthor={true}
       />
 
+      <SeriesNav series={article.series} articles={seriesArticles} currentSlug={slug} locale={locale} />
+
       <Divider my="lg" />
 
       <Box className="markdown-article" data-testid="article-content" style={{ lineHeight: 1.7 }}>
         <MarkdownContent content={article.content} />
       </Box>
+
+      {nextInSeries && (
+        <Text mt="xl" size="sm" data-testid="article-series-next">
+          {locale === 'en' ? 'Next in the series: ' : 'Suite de la série : '}
+          <AnchorLink href={`/${locale}/blog/${nextInSeries.slug}/`} fw={600}>
+            {nextInSeries.title} <span aria-hidden="true">→</span>
+          </AnchorLink>
+        </Text>
+      )}
 
       <Divider my="xl" />
 
