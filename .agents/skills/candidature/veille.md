@@ -38,10 +38,10 @@ jusqu'à `plafond_envois_par_soir` :
 1. Ouvrir le formulaire. Vérifier e-mail et téléphone préremplis.
 2. CV : choisir dans `cv_a_joindre` le PDF le plus proche de l'offre (le téléverser s'il n'est pas déjà proposé).
 3. Questions : répondre **uniquement** avec `reponses_formulaire` et des faits du CV (années arrondies vers le bas).
-   Salaire facultatif → laisser vide ; obligatoire → valeur `saisir` de la zone (jamais le `minimum`). Lettre facultative → ne rien joindre.
+   Salaire facultatif → laisser vide ; obligatoire → valeur `saisir` de la zone (jamais le `minimum`), **mais si l'offre annonce une fourchette dont le bas dépasse cette valeur, saisir le bas de la fourchette** (ne jamais demander moins que ce que l'employeur propose). Champ mensuel = annuel / 12, arrondi. Lettre facultative → ne rien joindre.
    Question sans réponse factuelle, ou `a_confirmer` (ex. parrainage de visa) → fermer sans envoyer (« Ignorer »),
    classer l'offre « à compléter » dans le rapport avec la question exacte.
-4. Avant le dernier clic, relire l'écran de vérification ; envoyer ; confirmer le message « Candidature envoyée ».
+4. Avant le dernier clic, relire **tout** l'écran de vérification, réponses aux questions comprises (faire défiler ou lire le texte du dialogue) ; si une partie n'a pas pu être relue, ne pas envoyer ; envoyer ; confirmer le message « Candidature envoyée ».
 5. Ajouter la ligne au CSV : statut `envoyée`, source `LinkedIn (candidature simplifiée)`, date de relance = J+10,
    notes = score + CV joint.
 Ne jamais postuler à une offre externe (site de l'entreprise) : la proposer dans le rapport.
@@ -55,5 +55,9 @@ Ne jamais postuler à une offre externe (site de l'entreprise) : la proposer dan
 - **Relances** : lignes du CSV dont `date_relance` est atteinte.
 Ajouter les offres proposées au CSV avec le statut `proposée`.
 Puis `make nas-sync` (s'il échoue, NAS injoignable : ignorer, la synchro se fera au prochain passage), fermer le TaskSpace (`finish({ keep: [] })`) et notifier :
-`osascript -e 'display notification "<n> envoyées, <m> proposées" with title "Veille candidatures"'`.
+`bash scripts/notify.sh "Veille candidatures" "<debrief>"` (notification macOS + ntfy sur le téléphone).
+Debrief, 15 lignes max : « <n> envoyées, <m> à compléter, <p> proposées », puis une ligne par offre envoyée
+(`✅ Entreprise — poste — ville (score)`), une par offre à compléter (`❓ Entreprise — question bloquante`),
+les 3 meilleures proposées (`💡 Entreprise — poste (score)`), les relances du jour, et le nom du rapport.
+Jamais de salaire, téléphone, e-mail ni adresse dans le message.
 Réponse finale : 3 lignes maximum (compteurs + chemin du rapport).
