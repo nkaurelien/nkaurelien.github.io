@@ -6,18 +6,18 @@ lang: fr
 ---
 
 # Astrid-Aurélien NKUMBE ENONGENE
-**Lead DevSecOps Engineer & Cloud Infrastructure Architect**
+**Ingénieur DevOps / DevSecOps & Cloud — profil développeur full-stack**
 
 - **Téléphone** : +33 7 44 58 45 62
 - **Email** : nkumbeaurelien@hotmail.com
-- **Localisation** : Région Parisienne (Cergy / Paris) — Mobile France entière & Remote
+- **Localisation** : Région Parisienne (Cergy / Paris) — Île-de-France en priorité, hybride
 - **Portfolio** : [nkaurelien.kamitbrains.fr](https://nkaurelien.kamitbrains.fr) | [LinkedIn](https://www.linkedin.com/in/nkaurelien/) | [GitHub](https://github.com/nkaurelien)
 
 ---
 
 ## 💡 Profil
 
-Ingénieur DevSecOps et Architecte Cloud avec **8+ ans d'expérience, dont ~5 ans en DevSecOps / Cloud / Platform**, spécialisé dans l'automatisation des pipelines CI/CD, l'orchestration de conteneurs (Docker Swarm, Kubernetes, Argo CD) et la sécurité applicative (SAST, Snyk, API Gateways). Solide double compétence en développement software (Python, Node.js, PHP) et en observabilité avancée (OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, ELK Stack).
+Ingénieur DevOps / DevSecOps avec **8 ans d'expérience au total, dont plus de 3 ans en France** (deux alternances pendant mon master, puis premier CDI) et environ 5 ans de pratique CI/CD et conteneurs, centré sur l'automatisation des pipelines CI/CD, l'orchestration de conteneurs (Docker Swarm, Kubernetes, Argo CD) et la sécurité applicative (SAST, Snyk, API Gateways). Solide double compétence en développement software (Python, Node.js, PHP) et en observabilité avancée (OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, ELK Stack).
 
 ---
 
@@ -35,7 +35,7 @@ Ingénieur DevSecOps et Architecte Cloud avec **8+ ans d'expérience, dont ~5 an
 ## 💼 Expériences DevSecOps & Infrastructures
 
 ### **DATA2INNOV** — Lead Tech DevSecOps & Fullstack
-*Mai 2025 – Présent | France*
+*Mai 2025 – Présent | France | CDI*
 - **Réalisations** :
   - Conception de l'infrastructure de déploiement en conteneurs avec Docker Swarm et Ansible.
   - Mise en place du pipeline CI/CD complet sous GitLab CI : exécution automatisée des tests, build d'images Docker multi-arch et push vers GitLab Container Registry.
@@ -44,14 +44,14 @@ Ingénieur DevSecOps et Architecte Cloud avec **8+ ans d'expérience, dont ~5 an
 - **Environnement** : Docker Swarm, GitLab CI, Ansible, OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, Kafka, Logstash, Nginx, Ubuntu, Python.
 
 ### **YSO Conseils / KAZAC** — DevSecOps & Cloud Infrastructure
-*Octobre 2023 – Septembre 2024 | France*
+*Octobre 2023 – Septembre 2024 | France | Alternance*
 - **Réalisations** :
   - Automatisation des déploiements d'applications web et IA sur le Cloud Azure avec GitLab CI.
   - Déploiement d'environnements vectoriels d'embeddings (Supabase, Databricks Notebooks, Docker).
   - Automatisation de workflows SaaS avec Make/N8N et sécurisation des accès applicatifs via Auth0.
 - **Environnement** : Azure Cloud, Docker, GitLab CI, Supabase, Databricks, Nginx, Auth0, Make.
 
-### **Korée** — Lead DevSecOps & Backend Architect
+### **Korée** — Lead Développeur Backend & DevSecOps
 *Décembre 2021 – Juin 2022 | Remote*
 - **Réalisations** :
   - Automatisation intégrale de la chaîne CI/CD (GitLab CI + Ansible + scripts Bash) avec rollback automatique.
@@ -60,7 +60,7 @@ Ingénieur DevSecOps et Architecte Cloud avec **8+ ans d'expérience, dont ~5 an
   - Configuration du système de traces et de monitoring applicatif (Google Cloud Monitoring, Laravel Telescope).
 - **Environnement** : AWS, GCP, Docker, GitLab CI, Snyk, Ansible, Ubuntu, Laravel, SQS, S3.
 
-### **Société Commerciale de Banque Cameroun (Attijariwafa Bank)** — Architecte Infra & DevSecOps
+### **Société Commerciale de Banque Cameroun (Attijariwafa Bank)** — Analyste Programmeur / Chef de Projet (Infra & DevSecOps, CDD)
 *Avril 2022 – Septembre 2022 | Cameroun*
 - **Réalisations** :
   - Mise en place et configuration de la passerelle de sécurité API Kong (Reverse Proxy, Load Balancing, limitation de débit, filtrage IP, protection DDoS).
@@ -79,5 +79,5 @@ Ingénieur DevSecOps et Architecte Cloud avec **8+ ans d'expérience, dont ~5 an
 
 ## 🎓 Formations
 - **2025** : Formation webMethods 10.x — WILOW *(IS & Designer, Command Central, Shell scripts)*
-- **2022 – 2024** : MSc IA & Management / Expert Ingénierie Informatique — Ionis-STM *(RNCP 7)*
+- **2022 – 2024** : MSc IA & Management / Expert Ingénierie Informatique — Ionis-STM *(RNCP 7, en alternance)*
 - **2014 – 2017** : Ingénieur des Travaux en Analyse et Conception SI — IAI

@@ -1,37 +1,37 @@
 ---
 title: "Dossier de Compétences — Astrid-Aurélien NKUMBE"
-description: "Dossier d’expertise technique détaillé (DevSecOps, Cloud, IA, Fullstack)"
+description: "Dossier de compétences détaillé (Fullstack Angular, Laravel, Python ; DevOps et IA en complément)"
 tags: skills, expertise, cv, career, devops
 lang: fr
 ---
 
 # DOSSIER DE COMPÉTENCES & D'EXPERTISE EXHAUSTIF
 **Astrid-Aurélien NKUMBE ENONGENE**  
-*DevSecOps / Platform Engineer · Tech Lead · Fullstack, IA/RAG*
+*Ingénieur full-stack expérimenté — Angular, Laravel/PHP, Python/FastAPI*
 
 ---
 
 ## 📌 FICHE SIGNALÉTIQUE & PROFIL
 
-- **Rôle principal** : Senior Fullstack Engineer / Tech Lead / Architecte Cloud & DevSecOps
-- **Expérience globale** : 8+ années d'expérience en ingénierie logicielle & gestion de projet MOE/AMOE
-- **Domaines de spécialisation** : Télésanté & IoT (FHIR/HL7), FinTech & Banque (Conformité/Monétique), IA applicative (RAG / LLM fine-tuning), SaaS & E-Commerce
-- **Mobilité & Disponibilité** : Région Parisienne (Cergy / Paris) — Mobile France entière & Remote
+- **Rôle principal** : Ingénieur full-stack (Angular, Laravel/PHP, Python/FastAPI), DevOps / CI/CD en complément ; intitulé actuel : Lead Tech & Ingénieur Développeur Fullstack
+- **Expérience globale** : 8 ans au total, dont plus de 3 ans en France (deux alternances pendant le master Ionis-STM, puis premier CDI)
+- **Domaines de spécialisation** : Télésanté & IoT (interopérabilité HL7/FHIR en mission), FinTech & Banque (Conformité/Monétique), IA applicative (RAG / LLM fine-tuning), SaaS & E-Commerce
+- **Mobilité & Disponibilité** : Région Parisienne (Cergy / Paris) — Île-de-France en priorité, hybride
 - **Contact** : nkumbeaurelien@hotmail.com | +33 7 44 58 45 62
 - **Liens professionnels** : [Portfolio](https://nkaurelien.kamitbrains.fr) | [LinkedIn](https://www.linkedin.com/in/nkaurelien/) | [GitHub](https://github.com/nkaurelien)
-- **Langues** : Français (Maternelle), Anglais (Technique courant - B2/C1), Allemand (Niveau B1)
+- **Langues** : Français (Maternelle), Anglais (professionnel, technique)
 
 ---
 
-## 🚀 SYNTHÈSE DES COMPÉTENCES & ENGAGEMENT LEADER TECH
+## 🚀 SYNTHÈSE DES COMPÉTENCES
 
-Ingénieur et Technical Lead diplômé d'un **MSc (Master of Science) en IA & Management (RNCP Niveau 7)** et d'un diplôme d'Ingénieur des Travaux Informatiques (IAI). Cumulant plus de 8 ans d'expérience, j'interviens sur l'ensemble de la chaîne de valeur d'un projet informatique :
+Ingénieur full-stack diplômé d'un **MSc (Master of Science) en IA & Management (RNCP Niveau 7, en alternance)** et d'un diplôme d'Ingénieur des Travaux Informatiques (IAI). Avec 8 ans d'expérience au total, dont plus de 3 ans en France, j'interviens sur l'ensemble de la chaîne de valeur d'un projet informatique :
 
-1. **Architecture & Développement Fullstack** : Conception d'architectures distribuées, microservices et monolithiques modulaires (Next.js 15, FastAPI, Laravel, Angular, React, Flutter, Electron.js).
-2. **Industrialisation & DevSecOps** : Pipelines CI/CD automatisés (GitLab CI, GitHub Actions, Azure DevOps), conteneurisation (Docker, Kubernetes, Argo CD, Docker Swarm), automatisation (Ansible, Terraform) et audit de sécurité applicative (Snyk, KONG Gateway, SAST/DAST).
+1. **Architecture & Développement Fullstack** : Conception d'architectures distribuées, microservices et monolithiques modulaires (Angular, Laravel, FastAPI, Next.js 15, React, Flutter, Electron.js).
+2. **DevOps & CI/CD (complément)** : Pipelines CI/CD automatisés (GitLab CI, GitHub Actions, Azure DevOps), conteneurisation (Docker, Kubernetes, Argo CD, Docker Swarm), automatisation (Ansible, Terraform) et audit de sécurité applicative (Snyk, KONG Gateway, SAST/DAST).
 3. **Ingénierie des Données & Intégration IA (RAG)** : Création d'assistants intelligents alimentés par LLM (OpenAI, Ollama, LangChain, LiteLLM), fine-tuning de modèles, scraping/ingestion et pipelines d'indexation vectorielle (Supabase pgvector, Qdrant, Milvus, Elasticsearch, PySpark).
-4. **Normes & Conformité Métier** : Intégration des standards bancaires et de santé (projets réglementaires bancaires E-RELEVE / COLEPS, normes FHIR / HL7, protocoles IoT BLE/Wi-Fi, authentification centralisée Active Directory LDAP/RBAC/Auth0).
-5. **Accompagnement & Lead Tech** : Cadrage technico-fonctionnel (MOE/AMOE), modélisation (UML / 2TUP / Cloudcraft), rédaction des spécifications d'architecture, mentorat d'équipes pluridisciplinaires et animation des rituels Agiles (Scrum/Kanban).
+4. **Normes & Conformité Métier** : Intégration des standards bancaires et de santé (projets réglementaires bancaires E-RELEVE / COLEPS, interopérabilité HL7/FHIR en mission, protocoles IoT BLE/Wi-Fi, authentification centralisée Active Directory LDAP/RBAC/Auth0).
+5. **Cadrage & Référent technique** : Cadrage technico-fonctionnel (MOE/AMOE), modélisation (UML / 2TUP / Cloudcraft), rédaction des spécifications d'architecture, revues de code et participation aux rituels Agiles (Scrum/Kanban).
 
 ---
 
@@ -39,27 +39,27 @@ Ingénieur et Technical Lead diplômé d'un **MSc (Master of Science) en IA & Ma
 
 | Domaine / Stratum | Technologies, Frameworks & Outillage | Années / Niveau |
 | :--- | :--- | :--- |
-| **Architectures Backend** | Python (FastAPI), PHP 8.x (Laravel, Filament PHP, Inertia.js), Node.js, NestJS, RESTful APIs, GraphQL, WebSockets, JSON-RPC, Asyncio | **8+ ans (Expert)** |
-| **Frontend & Applications** | Next.js 15, React, Angular 10-14+, Vue.js, Mantine UI, Tailwind CSS, AlpineJS, Flutter (Dart), Electron.js | **8+ ans (Expert)** |
-| **DevSecOps & Cloud** | Docker, Docker Compose, Docker Swarm, Kubernetes, Argo CD, Ansible, Terraform, GitLab CI/CD, Nginx, Traefik, Snyk, KONG Gateway, NetData, Sentry | **5+ ans (Expert)** |
-| **Cloud Providers & Platform** | AWS (EC2, S3, SQS, SNS, ECS, RDS), Google Cloud Platform (GCP Cloud Run, App Engine, Vertex AI, Cloud Storage), Azure (App Services, Container Instances), Firebase | **5+ ans (Avancé)** |
-| **IA & Data Engineering** | RAG (Retrieval-Augmented Generation), Fine-tuning LLM, OpenAI API, Ollama, LangChain, LiteLLM, PySpark 3, ELK (Logstash, Elasticsearch, Kibana), OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, BeautifulSoup | **3+ ans (Avancé)** |
-| **IoT & Normes Santé** | Normes FHIR / HL7, EmotiBit, ESP32, Bangle.js, Withings Cloud API, Bluetooth Low Energy (BLE), Wi-Fi, Arduino IDE | **2+ ans (Avancé)** |
-| **Bases de Données & Data** | PostgreSQL, MySQL, CouchDB, MongoDB Atlas, Elasticsearch, Oracle 23ai, Supabase (pgvector), Airtable, Redis, Qdrant, Milvus | **8+ ans (Expert)** |
-| **Méthodes, Doc & Qualité** | Clean Code, SOLID, POO, Design Patterns, UML, 2TUP, Merise, Documentation technique (MkDocs, OpenAPI / Swagger, Postman), TDD (PEST, PHPUnit, Cypress), SAST/DAST, GitFlow, Agile (Scrum/Kanban) | **8+ ans (Expert)** |
+| **Architectures Backend** | Python (FastAPI), PHP 8.x (Laravel, Filament PHP, Inertia.js), Node.js, NestJS, RESTful APIs, GraphQL, WebSockets, JSON-RPC, Asyncio | **8 ans (PHP/Laravel 6, Python 4)** |
+| **Frontend & Applications** | Angular 10-14+, Next.js 15, React, Vue.js, Mantine UI, Tailwind CSS, AlpineJS, Flutter (Dart), Electron.js | **8 ans (Angular près de 4)** |
+| **DevOps, CI/CD & Cloud (complément)** | Docker, Docker Compose, Docker Swarm, Kubernetes, Argo CD, Ansible, Terraform, GitLab CI/CD, Nginx, Traefik, Snyk, KONG Gateway, NetData, Sentry | **5 ans** |
+| **Cloud Providers & Platform** | AWS (EC2, S3, SQS, SNS, ECS, RDS), Google Cloud Platform (GCP Cloud Run, App Engine, Vertex AI, Cloud Storage), Azure (App Services, Container Instances), Firebase | **4 ans** |
+| **IA & Data Engineering** | RAG (Retrieval-Augmented Generation), Fine-tuning LLM, OpenAI API, Ollama, LangChain, LiteLLM, PySpark 3, ELK (Logstash, Elasticsearch, Kibana), OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, BeautifulSoup | **1 à 2 ans** |
+| **IoT & Interopérabilité** | HL7 / FHIR (en mission), EmotiBit, ESP32, Bangle.js, Withings Cloud API, Bluetooth Low Energy (BLE), Wi-Fi, Arduino IDE | **1 an et demi** |
+| **Bases de Données & Data** | PostgreSQL, MySQL, CouchDB, MongoDB Atlas, Elasticsearch, Oracle 23ai, Supabase (pgvector), Airtable, Redis, Qdrant, Milvus | **8 ans** |
+| **Méthodes, Doc & Qualité** | Clean Code, SOLID, POO, Design Patterns, UML, 2TUP, Merise, Documentation technique (MkDocs, OpenAPI / Swagger, Postman), TDD (PEST, PHPUnit, Cypress), SAST/DAST, GitFlow, Agile (Scrum/Kanban) | **8 ans** |
 
 ---
 
 ## 💼 FICHES DÉTAILLÉES DES MISSIONS D'INGÉNIERIE & CONSEIL
 
-### **MISSION 1 : Technical Lead & Développeur Fullstack (IoT Télésanté & Data)**
+### **MISSION 1 : Lead Tech & Ingénieur Développeur Fullstack (IoT Télésanté & Data)**
 - **Client / Entreprise** : DATA2INNOV  
 - **Période** : Mai 2025 – Présent (En poste)  
-- **Rôle** : Lead Tech / Développeur Fullstack (CDI)  
-- **Secteur** : Santé numérique / IoT médical (Normes FHIR / HL7)  
+- **Rôle** : Lead Tech / Développeur Fullstack, référent technique de la plateforme (CDI, premier CDI en France)  
+- **Secteur** : Santé numérique / IoT médical (interopérabilité HL7/FHIR)  
 
 #### **Contexte & Problématique** :
-DATA2INNOV conçoit une plateforme de télésanté innovante destinée aux médecins et aux patients, permettant le suivi en temps réel des constantes physiologiques (fréquence cardiaque, température, activité) collectées par des capteurs IoT médicaux. Le projet nécessitait une refonte architecturale pour supporter les normes de santé FHIR/HL7 et garantir une observabilité totale des flux en temps réel.
+DATA2INNOV conçoit une plateforme de télésanté innovante destinée aux médecins et aux patients, permettant le suivi en temps réel des constantes physiologiques (fréquence cardiaque, température, activité) collectées par des capteurs IoT médicaux. Le projet nécessitait une refonte architecturale pour intégrer l'interopérabilité HL7/FHIR et garantir une observabilité totale des flux en temps réel.
 
 #### **Réalisations & Apport de valeur** :
 - **Conception & Architecture Fullstack** : Développement sous Next.js 15 (Mantine UI) pour l'interface docteur/patient et sous FastAPI (Python 3.12) pour les microservices de données à haute performance.
@@ -76,7 +76,7 @@ DATA2INNOV conçoit une plateforme de télésanté innovante destinée aux méde
 ### **MISSION 2 : Ingénieur Fullstack WEB, IA (RAG) & Référent MOE**
 - **Client / Entreprise** : YSO Conseils / KAZAC (SmartDataPay)  
 - **Période** : Octobre 2023 – Octobre 2024 (1 an)  
-- **Rôle** : Ingénieur Fullstack, Spécialiste IA & Référent MOE  
+- **Rôle** : Ingénieur Fullstack, IA & Référent MOE (alternance)  
 - **Secteur** : RH, Paie & Intelligence Artificielle  
 
 #### **Contexte & Problématique** :
@@ -93,10 +93,10 @@ Développement de la plateforme SmartDataPay, un assistant virtuel intelligent R
 
 ---
 
-### **MISSION 3 : Consultant Développeur Frontend Angular & Moteur Elasticsearch**
+### **MISSION 3 : Développeur Frontend Angular & Moteur Elasticsearch**
 - **Client / Entreprise** : SYLEN-IT SERVICES (Mission Groupe BPCE / Coface)  
 - **Période** : Novembre 2022 – Juillet 2023 (9 mois)  
-- **Rôle** : Consultant Développeur Angular & TypeScript (Full Remote)  
+- **Rôle** : Développeur Angular & TypeScript en alternance (Full Remote)  
 - **Secteur** : Banque & Assurance / Crédit-Export  
 
 #### **Contexte & Problématique** :
@@ -111,10 +111,10 @@ Refonte des interfaces utilisateurs métiers du projet Coface au sein du Groupe 
 
 ---
 
-### **MISSION 4 : Technical Lead Backend Laravel & Mobile (FinTech Korée)**
+### **MISSION 4 : Lead Développeur Backend Laravel & Mobile (FinTech Korée)**
 - **Client / Entreprise** : Korée Africa  
 - **Période** : Décembre 2021 – Juin 2022 (~7 mois)  
-- **Rôle** : Architecte Backend & Lead Tech  
+- **Rôle** : Lead Développeur Backend Laravel & Mobile Flutter  
 - **Secteur** : FinTech / Fidélisation & Paiement Mobile (Top 3 Afrique Centrale)  
 
 #### **Contexte & Problématique** :
@@ -188,6 +188,6 @@ Conception et développement d'une plateforme intégrée de commande en ligne et
 ## 🎓 DIPLÔMES, FORMATIONS & CERTIFICATIONS
 
 - **2025** : **Formation Professionnelle WebMethods 10.x** — WILOW Paris *(Integration Server & Designer, Command Central, REST API & File Polling)*
-- **2022 – 2024** : **MSc (Master of Science) IA & Management / Expert en Ingénierie Informatique** — Ionis-STM France *(Certification RNCP de niveau 7 Européen)*
+- **2022 – 2024** : **MSc (Master of Science) IA & Management / Expert en Ingénierie Informatique** — Ionis-STM France *(Certification RNCP de niveau 7 Européen, en alternance)*
 - **2014 – 2017** : **Ingénieur de Travaux Informatiques (option Génie Logiciel)** — Institut Africain de l'Informatique (IAI) *(Parcours Ingénieur spécialisé L3 / M1)*
 - **2008 – 2011** : **Baccalauréat Technique Série F2 (Électronique)** — Lycée Technique Douala Koumassi (LTDK)

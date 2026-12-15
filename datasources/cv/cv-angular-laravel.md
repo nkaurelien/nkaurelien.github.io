@@ -6,18 +6,18 @@ lang: fr
 ---
 
 # Astrid-Aurélien NKUMBE ENONGENE
-**Spécialiste Développeur Angular & Laravel PHP / TypeScript**
+**Ingénieur full-stack expérimenté — Angular & Laravel/PHP (TypeScript)**
 
 - **Téléphone** : +33 7 44 58 45 62
 - **Email** : nkumbeaurelien@hotmail.com
-- **Localisation** : Région Parisienne (Cergy / Paris) — Mobile France entière & Remote
+- **Localisation** : Région Parisienne (Cergy / Paris) — Île-de-France en priorité, hybride
 - **Portfolio** : [nkaurelien.kamitbrains.fr](https://nkaurelien.kamitbrains.fr) | [LinkedIn](https://www.linkedin.com/in/nkaurelien/) | [GitHub](https://github.com/nkaurelien)
 
 ---
 
 ## 💡 Profil
 
-Développeur Senior avec **8 ans d'expérience, dont plus de 6 ans sur Laravel (PHP 8.x) et près de 4 ans sur Angular / AngularJS (TypeScript)**. Expert dans la construction d'architectures orientées services, la refonte d'interfaces complexes (RxJS, Design Systems), le développement de back-offices modernes (Filament PHP, Livewire, AlpineJS, Inertia.js) et la création d'APIs RESTful/GraphQL performantes.
+Ingénieur full-stack avec **8 ans d'expérience au total, dont plus de 3 ans en France** (deux alternances pendant mon master, puis premier CDI), **plus de 6 ans sur Laravel (PHP 8.x) et près de 4 ans sur Angular / AngularJS (TypeScript)**. Solide expérience dans la construction d'architectures orientées services, la refonte d'interfaces complexes (RxJS, Design Systems), le développement de back-offices modernes (Filament PHP, Livewire, AlpineJS, Inertia.js) et la création d'APIs RESTful/GraphQL performantes.
 
 ---
 
@@ -33,16 +33,16 @@ Développeur Senior avec **8 ans d'expérience, dont plus de 6 ans sur Laravel (
 
 ## 💼 Expériences Récentes Angular & Laravel
 
-### **YSO Conseils / KAZAC** — Lead Développeur Laravel & Filament PHP
-*Octobre 2023 – Septembre 2024 | France*
+### **YSO Conseils / KAZAC** — Développeur Laravel & Filament PHP
+*Octobre 2023 – Septembre 2024 | France | Alternance*
 - **Réalisations** :
   - Développement complet du back-office de gestion RH et paie avec Filament PHP, Livewire et AlpineJS sur Laravel.
   - Modélisation de la base de données PostgreSQL, intégration BaaS (Airtable) et authentification SaaS Auth0.
   - Développement des APIs REST d'intégration pour les services tiers IA et d'automatisation.
 - **Environnement** : PHP 8.2, Laravel, Filament PHP, Livewire, AlpineJS, PostgreSQL, Auth0, Docker.
 
-### **SYLEN-IT SERVICES** — Développeur Angular / TypeScript (Indépendant)
-*Novembre 2022 – Juillet 2023 | France*
+### **SYLEN-IT SERVICES** — Développeur Angular / TypeScript
+*Novembre 2022 – Juillet 2023 | France | Alternance*
 - **Réalisations** :
   - Refonte complète de la structure et des vues de l'application Coface (groupe BPCE) en Angular.
   - Intégration du Design System propriétaire et gestion fine du state réactif avec RxJS.
@@ -51,7 +51,7 @@ Développeur Senior avec **8 ans d'expérience, dont plus de 6 ans sur Laravel (
 - **Environnement** : Angular, TypeScript, RxJS, Elasticsearch, Git, Azure DevOps, ESLint, Pnpm.
 
 ### **Korée** — Lead Développeur Backend Laravel & API REST
-*Décembre 2021 – Juin 2022 | Remote*
+*Décembre 2021 – Juin 2022 | Remote (freelance)*
 - **Réalisations** :
   - Architecture complète et développement de l'API RESTful du produit Fintech (PHP 8.1 / Laravel).
   - Mise en place de l'authentification JWT, des ApiResources et de serveurs Mocks Postman.
@@ -67,7 +67,7 @@ Développeur Senior avec **8 ans d'expérience, dont plus de 6 ans sur Laravel (
 - **Environnement** : Laravel, Vue.js, MySQL, LDAP, Kong API Gateway, Docker.
 
 ### **MCS IT** — Développeur Full Stack Laravel & Angular
-*Juin 2018 – Octobre 2020 | Remote*
+*Juin 2018 – Octobre 2020 | Douala, Cameroun*
 - **Réalisations** :
   - Développement de la plateforme e-commerce Frontend avec Angular et Bootstrap.
   - Développement du Backoffice POS et de la gestion de livraison avec Laravel, Vue.js et Inertia.js.
@@ -76,5 +76,5 @@ Développeur Senior avec **8 ans d'expérience, dont plus de 6 ans sur Laravel (
 ---
 
 ## 🎓 Formations
-- **2022 – 2024** : MSc IA & Management / Expert Ingénierie Informatique — Ionis-STM *(RNCP 7)*
+- **2022 – 2024** : MSc IA & Management / Expert Ingénierie Informatique — Ionis-STM *(RNCP 7, en alternance)*
 - **2014 – 2017** : Ingénieur des Travaux en Analyse et Conception SI — IAI

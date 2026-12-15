@@ -1,34 +1,34 @@
 ---
 title: "À propos d’Astrid-Aurélien NKUMBE — Profil complet"
 description: "Fiche profil factuelle et structurée d’Astrid-Aurélien NKUMBE (alias nkaurelien)"
-tags: profile, bio, about, tech-lead, devsecops, platform-engineering, healthtech, fhir, hds
+tags: profile, bio, about, fullstack, angular, laravel, python, devops, healthtech
 lang: fr
 ---
 
 # À propos d'Astrid-Aurélien NKUMBE — profil complet
 
-**Je conçois l'archi sécurisée — et je fais avancer l'équipe.**
+**Je construis des produits full-stack, de l'interface à la mise en production.**
 
-*DevSecOps & Platform Engineer / Tech Lead : j'industrialise des architectures sécurisées et conformes (santé/HDS, RGPD, FHIR/HL7), de la spec à la production — en faisant monter l'équipe.*
+*Ingénieur full-stack expérimenté (Angular, Laravel/PHP, Python/FastAPI) : je construis des applications web et mobiles de la spec à la production, avec le DevOps et la CI/CD en complément et l'IA applicative en appui.*
 
-> Fiche profil factuelle et structurée d'Astrid-Aurélien NKUMBE ENONGENE (alias « nkaurelien »), DevSecOps / Platform Engineer & Tech Lead full-stack. Complète le récit « Mon histoire ».
+> Fiche profil factuelle et structurée d'Astrid-Aurélien NKUMBE ENONGENE (alias « nkaurelien »), ingénieur full-stack expérimenté. Complète le récit « Mon histoire ».
 
 ## Identité
 
 - Nom complet : **Astrid-Aurélien NKUMBE ENONGENE**, connu en ligne sous **nkaurelien**.
 - Origine : né à **Douala, Cameroun** ; formation en **génie logiciel à l'IAI**.
-- Titres : **Senior Software Engineer · Backend · DevSecOps · Technical Lead (MOE / AMOE)**.
-- Expérience : **plus de 8 ans**. Développeur **full-stack polyvalent**, à l'aise en autonomie comme en équipe.
-- Disponibilité : ouvert aux opportunités, flexible et **mobile dans toute la France**, missions longue durée et relocalisation possibles.
+- Positionnement : **ingénieur full-stack expérimenté — Angular, Laravel/PHP, Python/FastAPI** ; DevOps / CI/CD en complément. Intitulé actuel : Lead Tech & Ingénieur Développeur Fullstack (référent technique de la plateforme).
+- Expérience : **8 ans au total, dont plus de 3 ans en France** : d'abord au Cameroun (startups, PME, banque), puis deux **alternances** pendant le master Ionis-STM (SYLEN-IT SERVICES, YSO Conseils / KAZAC) et un **premier CDI** chez DATA2INNOV. Développeur **full-stack polyvalent**, à l'aise en autonomie comme en équipe.
+- Disponibilité : ouvert aux opportunités, **CDI en Île-de-France en priorité, en hybride** ; mobile en France pour une offre qui correspond bien.
 - Contact : **nkumbeaurelien@hotmail.com**.
 
 ## Manifeste & Philosophie de l'Ingénieur Augmenté par l'IA
 
-> *« L'IA est pour moi ce que la calculatrice ou l'IDE a été pour les générations précédentes : un accélérateur de productivité. Mon rôle de Senior / Lead n'est pas de mémoriser de la syntaxe au caractère près, mais d'orchestrer des architectures robustes, de garantir la sécurité, la conformité métier (FHIR/HL7, DevSecOps) et la qualité globale. L'IA me permet de me concentrer sur ce qui apporte la vraie valeur intellectuelle : la conception système, la résolution de problèmes complexes et l'accompagnement des équipes. »*
+> *« L'IA est pour moi ce que la calculatrice ou l'IDE a été pour les générations précédentes : un accélérateur de productivité. Mon rôle d'ingénieur n'est pas de mémoriser de la syntaxe au caractère près, mais d'orchestrer des architectures robustes, de garantir la sécurité, la conformité métier et la sécurité et la qualité globale. L'IA me permet de me concentrer sur ce qui apporte la vraie valeur intellectuelle : la conception système, la résolution de problèmes complexes et l'accompagnement des équipes. »*
 
 ## Situation actuelle
 
-- En **CDI, en interne, chez DATA2INNOV** : plateforme de **santé connectée** (IoT, normes **FHIR/HL7**, contexte **HDS** — hébergement de données de santé, RGPD).
+- En **CDI, en interne, chez DATA2INNOV** : premier CDI en France, plateforme de **santé connectée** (IoT, interopérabilité **HL7/FHIR** abordée en mission, RGPD).
 - Conçoit des applications patient & médecin (Next.js / FastAPI), collecte et interprétation de données physiologiques (EmotiBit-ESP32, Withings, Bangle.js), pipelines temps réel (Logstash, WebSockets), POC mobile Flutter (BLE/WiFi).
 - Fondateur de **KAMITBRAINS IT**, sa structure pour porter projets et missions en indépendant.
 
@@ -36,7 +36,7 @@ lang: fr
 
 > Faits concrets (à **quantifier** avec tes propres chiffres — cf. `[à chiffrer]`).
 
-- **Plateforme de santé connectée en production, multi-pays (France + Tunisie)** : portails patient & médecin (Next.js / FastAPI / CouchDB), SSO **Keycloak**, contexte **HDS/RGPD**.
+- **Plateforme de santé connectée en production, multi-pays (France + Tunisie)** : portails patient & médecin (Next.js / FastAPI / CouchDB), SSO **Keycloak**, contexte RGPD.
 - **CI/CD & releases industrialisées** : pipelines **GitLab CI**, releases **semver** automatisées (changelog + notes), déploiements **Ansible** multi-serveurs (dev/staging/prod × 2 pays). `[à chiffrer : nb services / fréquence de déploiement]`
 - **DevSecOps intégré au flux** : détection de secrets (**gitleaks**) et **SAST/SCA bloquants** dans la CI, durcissement des accès Docker (socket-proxy), **réponse à incident** (confinement d'un cryptominer exposé). `[à chiffrer : vulns/secrets détectés, MTTR]`
 - **Observabilité & exploitation** : centralisation des logs (Dozzle), tableaux de bord (Grafana/ELK), sécurisation des interfaces d'admin.
@@ -46,18 +46,18 @@ lang: fr
 
 Au confluent du développement logiciel, de l'infrastructure et de l'intelligence artificielle, mes appétences se concentrent sur 3 rôles à fort impact technique et humain :
 
-1. **Lead Tech (Fullstack, Cloud & IA) — Mon cœur de métier** :
+1. **Ingénieur full-stack (Angular, Laravel/PHP, Python/FastAPI) — Mon cœur de métier** :
    - Piloter la conception d'applications de bout en bout (de la spec à la production).
-   - Accompagner et faire grandir les développeurs par le mentorat, les revues de code, le Clean Code / SOLID et les méthodologies Agiles (Scrum/Kanban).
+   - Contribuer à la qualité de l'équipe par les revues de code, le Clean Code / SOLID et les méthodologies Agiles (Scrum/Kanban).
    - Faire le pont entre la vision produit/métier (MOA) et l'excellence technique (MOE).
 
-2. **Platform Engineer (IA / Cloud & DevSecOps) — Mon terrain d'industrialisation** :
+2. **DevOps, CI/CD & Cloud — En complément du développement** :
    - Bâtir des plateformes internes (*Internal Developer Platforms - IDP*) offrant des services et briques d'infrastructure prêtes à l'emploi.
    - Industrialiser les solutions d'IA agentique et de RAG sur le Cloud (Azure, GCP, AWS) avec gouvernance, observabilité (OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, ELK) et automatisation CI/CD (GitLab, GitHub, Docker, Kubernetes, Ansible, Terraform).
 
 3. **Architecte Solutions & Logiciel — Ma vision système** :
    - Concevoir des architectures distribuées et microservices robustes, scalables et sécurisées.
-   - Garantir la conformité aux normes réglementaires exigeantes (santé connectée FHIR/HL7 **HDS**, sécurité bancaire, RGPD, API Gateway Kong, Snyk).
+   - Prendre en compte les contraintes réglementaires rencontrées en mission (interopérabilité santé HL7/FHIR, sécurité bancaire, RGPD, API Gateway Kong, Snyk).
    - Rendre l'IA pragmatique, souveraine et **fiabilisée** (RAG, garde-fous, évaluation) au service des processus métiers critiques.
 
 - **Valeurs & Pratiques** : Clean Code, principes SOLID, documentation soignée, Spec-Driven Development (SDD), amélioration continue et transmission.
@@ -66,31 +66,31 @@ Au confluent du développement logiciel, de l'infrastructure et de l'intelligenc
 
 Selon la taille de votre organisation, votre maturité technique et vos défis actuels, voici comment mon profil s'articule pour maximiser votre retour sur investissement :
 
-### 1. Pour les Startups, Scale-ups et PME innovantes : **Lead Tech Fullstack & IA**
-> *« Un pilote technique polyvalent capable de tout faire avancer avec l'équipe. »*
+### 1. Pour les Startups, Scale-ups et PME innovantes : **Ingénieur Full-Stack & IA applicative**
+> *« Un ingénieur full-stack polyvalent, autonome, qui livre du début à la fin. »*
 - **Vos enjeux** : Vous devez délivrer vite, sans accumuler de dette technique toxique, tout en intégrant les technologies d'avenir (IA générative, architectures modernes).
 - **Ce que je vous apporte** :
   - **Prise en charge de bout en bout** : De la spécification (Spec-Driven Development) jusqu'au déploiement sécurisé en production.
   - **Autonomie & Vélocité** : Capacité à prototyper en quelques jours puis industrialiser pour la mise à l'échelle (Next.js, FastAPI, Cloud/Docker).
-  - **Leadership bienveillant** : Encadrement et montée en compétences de vos développeurs juniors et médiors, instauration des bonnes pratiques (Clean Code, revues de code, tests automatisés).
+  - **Bonnes pratiques** : Clean Code, revues de code, tests automatisés et documentation technique.
 
-### 2. Pour les Grands Comptes & ETI (Banque, Assurance, Santé, Industrie) : **Platform Engineer IA ou Architecte Solutions Cloud**
+### 2. Pour les Grands Comptes & ETI (Banque, Assurance, Santé, Industrie) : **Ingénieur Full-Stack, avec DevOps et IA en appui**
 > *« Un bâtisseur de socles techniques robustes, sécurisés et conformes aux exigences d'entreprise. »*
 - **Vos enjeux** : Vous souhaitez industrialiser vos plateformes internes, outiller vos équipes produit pour qu'elles déploient vite, et intégrer l'IA de manière souveraine, gouvernée et conforme.
 - **Ce que je vous apporte** :
   - **Construction d'Internal Developer Platforms (IDP)** : Services partagés, templates IaC (Terraform, Ansible), pipelines CI/CD standardisés et observabilité unifiée (OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, ELK, Sentry).
   - **Industrialisation de l'IA Agentique & RAG** : Déploiement de socles IA sécurisés sur Azure (Azure OpenAI), GCP ou AWS, avec respect strict du RGPD et réduction des hallucinations (RAG, garde-fous, évaluation).
-  - **Conformité & Normes critiques** : Expérience concrète des environnements régulés (normes de santé FHIR/HL7, **HDS**, protocoles bancaires, API Gateway Kong, audits de sécurité Snyk).
+  - **Environnements régulés** : expérience en mission (interopérabilité santé HL7/FHIR, protocoles bancaires, API Gateway Kong, analyses de sécurité Snyk).
 
-### 3. Sur les plateformes de recrutement (LinkedIn, APEC, Chasseurs de têtes) : **Lead Tech · Senior Fullstack Engineer · Architecte IA & DevSecOps**
-> *« Le profil hybride rare combinant excellence applicative, automatisation infrastructure et intelligence artificielle. »*
-- Une synthèse complète qui répond aux critères des comités de recrutement et recruteurs les plus exigeants, que ce soit pour une mission de transformation technique, un rôle d'encadrement ou la création d'un pôle d'ingénierie innovant.
+### 3. Sur les plateformes de recrutement (LinkedIn, APEC, Chasseurs de têtes) : **Ingénieur Full-Stack expérimenté · Angular · Laravel · Python**
+> *« Un profil hybride : développement applicatif, automatisation de l'infrastructure et intégration d'IA. »*
+- Une synthèse de mon parcours, pour un CDI d'ingénieur full-stack, avec une évolution possible vers plus de responsabilités techniques.
 
 ## Compétences techniques
 
 - **Langages & frameworks** : Python, FastAPI, PHP, Laravel, TypeScript, Node.js, NestJS.
-- **Frontend** : Next.js, React, Angular, Vue.js, Flutter, Electron.
-- **DevOps & Cloud** : Docker, GitLab CI, Ansible, Terraform, Kubernetes, Nginx, Traefik, AWS, GCP, Azure, Snyk.
+- **Frontend** : Angular, Next.js, React, Vue.js, Flutter, Electron.
+- **DevOps, CI/CD & Cloud (complément)** : Docker, GitLab CI, Ansible, Terraform, Kubernetes, Nginx, Traefik, AWS, GCP, Azure, Snyk.
 - **Data, IA & IoT** : LangChain, OpenAI, Ollama, LiteLLM, Kafka, PySpark, Arduino/IoT, Streamlit.
 - **Observabilité** : Alloy, Netdata, OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, ELK Stack, Sentry.
 - **Bases de données** : PostgreSQL, MySQL, MongoDB, CouchDB, Oracle, Supabase, Firebase.
@@ -140,4 +140,4 @@ En résumé, son blog Medium partage des retours d'expérience concrets sur l'in
 
 ## Apprentissages en cours
 
-Normes de santé & IoT (FHIR/HL7) ; RAG & agents IA (LangChain, Ollama) ; SecOps & orchestration (Kubernetes / Argo / Swarm) ; Spec-Driven Development (Speckit / SDD) ; observabilité en ligne (Grafana, Loki, Alloy, Netdata).
+Interopérabilité santé & IoT (HL7/FHIR) ; RAG & agents IA (LangChain, Ollama) ; SecOps & orchestration (Kubernetes / Argo / Swarm) ; Spec-Driven Development (Speckit / SDD) ; observabilité en ligne (Grafana, Loki, Alloy, Netdata).

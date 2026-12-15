@@ -1,16 +1,16 @@
 ---
 title: "Astrid-Aurélien NKUMBE ENONGENE — CV"
-description: "Curriculum Vitae de Senior Software Engineer, Backend & DevSecOps"
-tags: cv, resume, profile, tech-lead, devops, fullstack
+description: "Curriculum Vitae d'ingénieur full-stack expérimenté (Angular, Laravel/PHP, Python/FastAPI)"
+tags: cv, resume, profile, fullstack, angular, laravel, python, devops
 lang: fr
 ---
 
 # Astrid-Aurélien NKUMBE ENONGENE
-**DevSecOps / Platform Engineer & Tech Lead — Fullstack, IA/RAG**
+**Ingénieur full-stack expérimenté — Angular, Laravel/PHP, Python/FastAPI**
 
 - **Téléphone** : +33 7 44 58 45 62
 - **Email** : nkumbeaurelien@hotmail.com
-- **Localisation** : Région Parisienne (Cergy / Paris) — Mobile France entière & Remote
+- **Localisation** : Région Parisienne (Cergy / Paris) — Île-de-France en priorité, hybride
 - **Portfolio** : [nkaurelien.kamitbrains.fr](https://nkaurelien.kamitbrains.fr)
 - **GitHub** : [github.com/nkaurelien](https://github.com/nkaurelien)
 - **GitLab** : [gitlab.com/nkaurelien](https://gitlab.com/nkaurelien)
@@ -21,7 +21,7 @@ lang: fr
 
 ## 💡 Profil
 
-Senior Fullstack Engineer et Technical Lead avec **plus de 8 ans d'expérience** dans la conception, l'architecture et le déploiement d'applications web, mobiles, IoT et IA. Spécialisé en **DevSecOps**, architectures logicielles propres (Clean Code, SOLID), intégration d'intelligences artificielles (RAG, LLM agentique, LangChain) et systèmes de santé connectés aux normes **FHIR / HL7, HDS**.
+Ingénieur full-stack expérimenté (**Angular/TypeScript, Laravel/PHP, Python/FastAPI**) : **8 ans d'expérience au total, dont plus de 3 ans en France** (deux alternances pendant mon master, puis mon premier CDI). Je conçois et développe des applications web et mobiles de la spec à la production, avec le **DevOps et la CI/CD en complément** (Docker, Kubernetes, GitLab CI) et l'**IA applicative en appui** (RAG, LangChain, pgvector). Architecture logicielle propre (Clean Code, SOLID) ; interopérabilité santé (HL7/FHIR) abordée en mission.
 
 ---
 
@@ -29,10 +29,10 @@ Senior Fullstack Engineer et Technical Lead avec **plus de 8 ans d'expérience**
 
 - **Langages** : Python, PHP (8.x), TypeScript, JavaScript, Dart (Flutter), SQL, HCL (Terraform), Shell.
 - **Backend & Frameworks** : FastAPI, Laravel, NestJS, Node.js, RESTful APIs, GraphQL, WebSockets, JSON-RPC.
-- **Frontend & Mobile** : Next.js, React, Angular, Vue.js, Mantine UI, AlpineJS, Flutter, Electron.js.
-- **DevOps, Cloud & SecOps** : Docker, Docker Swarm, Kubernetes, Argo CD, Ansible, Terraform, GitLab CI/CD, Nginx, Traefik, Snyk (SAST), AWS, GCP, Azure.
+- **Frontend & Mobile** : Angular, Next.js, React, Vue.js, Mantine UI, AlpineJS, Flutter, Electron.js.
+- **DevOps, CI/CD & Cloud (complément)** : Docker, Docker Swarm, Kubernetes, Argo CD, Ansible, Terraform, GitLab CI/CD, Nginx, Traefik, Snyk (SAST), AWS, GCP, Azure.
 - **IA & Data Engineering** : RAG (Retrieval-Augmented Generation), OpenAI API, Ollama, LangChain, LiteLLM, PySpark, Bases Vectorielles (Embeddings), ELK (Elasticsearch, Logstash, Kibana).
-- **IoT & Santé** : Normes FHIR / HL7, EmotiBit, ESP32, Bangle.js, Withings API Cloud, BLE / Wi-Fi, Arduino IDE.
+- **IoT & Interopérabilité** : HL7 / FHIR (en mission), EmotiBit, ESP32, Bangle.js, Withings API Cloud, BLE / Wi-Fi, Arduino IDE.
 - **Bases de Données** : PostgreSQL, MySQL, CouchDB, MongoDB, Elasticsearch, Oracle 23ai, Supabase, Airtable.
 - **Observabilité** : OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, Alloy, Netdata, Sentry, Bugsnag.
 - **Méthodologies** : Agile / Scrum, MOE / AMOE, Design Thinking, UML / 2TUP / Merise, SDD (Spec-Driven Development).
@@ -42,9 +42,9 @@ Senior Fullstack Engineer et Technical Lead avec **plus de 8 ans d'expérience**
 ## 💼 Expériences Professionnelles
 
 ### **DATA2INNOV** — Lead Tech & Ingénieur Développeur Fullstack
-*Mai 2025 – Présent | France*
+*Mai 2025 – Présent | France | CDI*
 - **Rôle** : Lead Tech, référent technique de la plateforme (architecture, développement, CI/CD, exploitation).
-- **Contexte** : Conception et refonte d'une plateforme de santé connectée et collecte de données physiologiques conforme aux normes FHIR/HL7, HDS.
+- **Contexte** : Conception et refonte d'une plateforme de santé connectée et collecte de données physiologiques (interopérabilité HL7/FHIR).
 - **Réalisations** :
   - Architecture et développement Fullstack (Next.js 15 / FastAPI) d'applications patient et médecin.
   - Collecte, traitement et restitution temps réel de métriques physiologiques issues d'objets connectés (Withings Cloud API, EmotiBit, ESP32).
@@ -55,7 +55,7 @@ Senior Fullstack Engineer et Technical Lead avec **plus de 8 ans d'expérience**
 - **Environnement** : FastAPI, Python, Next.js, FHIR/HL7, Mantine UI, Flutter, WebSockets, CouchDB, Logstash, Kafka, Docker Swarm, OpenTelemetry, Grafana (Loki, Prometheus, Tempo), GlitchTip, Ansible, GitLab CI.
 
 ### **YSO Conseils / KAZAC** — Ingénieur Développeur Fullstack, IA & MOE
-*Octobre 2023 – Septembre 2024 | France*
+*Octobre 2023 – Septembre 2024 | France | Alternance (MSc Ionis-STM)*
 - **Contexte** : Développement de la plateforme SaaS et de l'assistant IA conversationnel RAG (SmartDataPay) dédié aux gestionnaires de paie et RH.
 - **Réalisations** :
   - Développement Fullstack : Filament PHP, Livewire/AlpineJS, Laravel, PostgreSQL, Airtable, Auth0.
@@ -65,8 +65,8 @@ Senior Fullstack Engineer et Technical Lead avec **plus de 8 ans d'expérience**
   - Assistance à la Maîtrise d'Œuvre (MOE) pour l'étude de refonte IA du logiciel de paie Silea.
 - **Environnement** : Next.js 14, React, LangChain (LCEL), Supabase (pgvector), SocialGouv kali-data, Perplexity AI, Azure OpenAI, LiteLLM, Ollama, Laravel, Filament PHP, Livewire, AlpineJS, Docker, Make, N8N, Sentry, SonarQube, GitLab CI.
 
-### **SYLEN-IT SERVICES** — Développeur Angular / TypeScript (Indépendant)
-*Novembre 2022 – Juillet 2023 | France*
+### **SYLEN-IT SERVICES** — Développeur Angular / TypeScript
+*Novembre 2022 – Juillet 2023 | France | Alternance (MSc Ionis-STM)*
 - **Contexte** : Refonte des interfaces métiers du projet Coface (Groupe BPCE) avec le nouveau Design System et moteur de recherche Elasticsearch.
 - **Réalisations** :
   - Refonte UX/UI d'applications Angular 14+ avec intégration du Design System propriétaire BPCE en mono-repo Nx / Pnpm.
@@ -75,7 +75,7 @@ Senior Fullstack Engineer et Technical Lead avec **plus de 8 ans d'expérience**
 - **Environnement** : Angular 14+, TypeScript, RxJS, Nx, Pnpm, Elasticsearch, Cypress, Azure DevOps, ESLint.
 
 ### **Korée** — Lead Développeur Backend Laravel & Mobile Flutter
-*Décembre 2021 – Juin 2022 | Remote*
+*Décembre 2021 – Juin 2022 | Remote (freelance)*
 - **Contexte** : Conception et passage à l'échelle d'une startup Fintech de fidélisation et cashback classée dans le Top 3 en Afrique centrale.
 - **Réalisations** :
   - Architecture et développement des APIs RESTful hautement sécurisées (PHP 8.1, Laravel, JWT, ApiResources) et application mobile Flutter v1 (biométrie, OTP, Google Cloud Vision API).
@@ -106,7 +106,7 @@ Senior Fullstack Engineer et Technical Lead avec **plus de 8 ans d'expérience**
 - **Environnement** : Electron.js, Vue.js, Node.js, Laravel, WebSockets, Epson Matrix Printer, MySQL, AWS EC2, Plesk, GitHub Actions, Cloudcraft, UML (2TUP).
 
 ### **MCS IT** — Stagiaire ➔ Lead Développeur Fullstack
-*Juin 2018 – Octobre 2020 | Remote*
+*Juin 2018 – Octobre 2020 | Douala, Cameroun (CDD)*
 - **Contexte** : Conception et développement d'une plateforme e-commerce et d'applications web et mobile de livraison géolocalisée (Livraison Express).
 - **Réalisations** :
   - Architecture mono-repo frontend Angular avec pré-rendu SEO (Puppeteer Headless) et optimisation poussée des bundles (Tree shaking, Lazy loading).
@@ -125,7 +125,7 @@ Senior Fullstack Engineer et Technical Lead avec **plus de 8 ans d'expérience**
 - **webmethods-devops-portfolio** *(Terraform, Ansible, Docker, GitHub)* : Infrastructure as Code pour Software AG webMethods Command Central.
 - **docker-examples & terraform-examples** *(IaC, Docker, GitHub)* : Recettes et modules d'architecture conteneurisée et IaC.
 - **couchdb-manager** *(Python, Streamlit)* : Dashboard de gestion, sauvegarde, restauration et synchronisation CouchDB.
-- **fhir-nextjs-starter** *(Next.js, TypeScript)* : Starter kit de santé connectée avec intégration des normes FHIR/HL7.
+- **fhir-nextjs-starter** *(Next.js, TypeScript)* : Starter kit de santé connectée avec ressources HL7/FHIR.
 
 ---
 
@@ -139,7 +139,7 @@ Senior Fullstack Engineer et Technical Lead avec **plus de 8 ans d'expérience**
 ## 🎓 Formations & Diplômes
 
 - **2025** : Formation webMethods 10.x — WILOW *(IS & Designer, Command Central, Administration, REST API)*.
-- **2022 – 2024** : Master of Science (MSc) IA & Management / Expert en Ingénierie Informatique — Ionis-STM *(RNCP Niveau 7)*.
+- **2022 – 2024** : Master of Science (MSc) IA & Management / Expert en Ingénierie Informatique — Ionis-STM *(RNCP Niveau 7, en alternance)*.
 - **2014 – 2017** : Ingénieur des Travaux en Analyse & Conception des Systèmes d'Informations — Institut Africain de l'Informatique (IAI).
 
 ---
@@ -148,4 +148,3 @@ Senior Fullstack Engineer et Technical Lead avec **plus de 8 ans d'expérience**
 
 - **Français** : Langue maternelle
 - **Anglais** : Bon niveau technique (lecture/rédaction de docs et spécifications)
-- **Allemand** : Niveau B1 (2 ans de formation)

@@ -9,11 +9,11 @@
     },
     {
       "title": "Frontend & Mobile",
-      "items": ["Next.js 15", "React", "Angular 14+", "Vue.js", "Flutter (Dart)", "Electron.js", "Mantine UI", "Tailwind CSS"],
+      "items": ["Angular 14+", "Next.js 15", "React", "Vue.js", "Flutter (Dart)", "Electron.js", "Mantine UI", "Tailwind CSS"],
       "active": true
     },
     {
-      "title": "DevSecOps & Cloud Native",
+      "title": "DevOps, CI/CD & Cloud (complément)",
       "items": [
         "Docker & Compose",
         "Docker Swarm",
@@ -45,10 +45,9 @@
       "active": true
     },
     {
-      "title": "IoT, Santé & Streaming",
+      "title": "IoT, Interopérabilité & Streaming",
       "items": [
-        "Normes FHIR / HL7",
-        "HDS",
+        "HL7 / FHIR (en mission)",
         "Apache Kafka",
         "Redpanda",
         "IoT (EmotiBit, ESP32, Bangle.js)",
@@ -77,7 +76,7 @@
     },
     {
       "title": "Observabilité & Supervision",
-      "items": ["SigNoz (APM)", "ELK (Logstash, Elasticsearch, Kibana)", "Grafana & Loki", "Prometheus", "Sentry & Netdata"],
+      "items": ["OpenTelemetry", "GlitchTip", "ELK (Logstash, Elasticsearch, Kibana)", "Grafana & Loki", "Prometheus", "Sentry & Netdata"],
       "active": true
     },
     {

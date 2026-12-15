@@ -5,14 +5,22 @@
     "url": "img/me/face-1.png",
     "alt": "Astrid-Aurélien NKUMBE"
   },
-  "bio": "DevSecOps & Platform Engineer and full-stack Tech Lead, I have spent 8+ years industrializing secure, compliant architectures (healthcare / HDS, GDPR, FHIR), from spec to production. I grow teams and bring agentic AI (Claude, RAG) into the development lifecycle. Born in Douala, trained in software engineering at IAI, I now work anywhere in France.",
+  "bio": "Experienced full-stack engineer (Angular/TypeScript, Laravel/PHP, Python/FastAPI), I have spent 8 years in total, including more than 3 years in France, building web and mobile applications, from spec to production, with DevOps and CI/CD as a complement (Docker, Kubernetes, GitLab CI, secret scanning, formatting and code quality). My latest assignment had me touch healthcare interoperability (HL7/FHIR), without it being my core craft. I bring applied AI (RAG, LangChain, pgvector) as support to development. Born in Douala, trained in software engineering at IAI, I focus first on a permanent role in Île-de-France, hybrid, to settle in for the long term and prove myself, with possible growth toward more technical leadership in SMBs.",
   "groups": [
     {
       "title": "Leadership",
-      "items": ["Tech Lead", "Architecture", "Team growth", "Code review", "Project management"]
+      "items": ["Technical choices", "Architecture", "Team growth", "Code review", "Project management"]
     },
     {
-      "title": "DevSecOps & Cloud",
+      "title": "Frontend",
+      "items": ["Angular", "Next.js", "React", "Flutter"]
+    },
+    {
+      "title": "Languages",
+      "items": ["TypeScript", "Python", "PHP", "Dart"]
+    },
+    {
+      "title": "DevOps & CI/CD (complementary)",
       "items": ["Kubernetes", "Docker", "GitLab CI", "Terraform", "Ansible", "Argo CD"]
     },
     {
@@ -20,16 +28,8 @@
       "items": ["Claude", "RAG", "pgvector", "LangChain", "Genkit", "SpecKit"]
     },
     {
-      "title": "Languages",
-      "items": ["TypeScript", "Python", "PHP", "Dart"]
-    },
-    {
-      "title": "Frontend",
-      "items": ["Next.js", "React", "Angular", "Flutter"]
-    },
-    {
-      "title": "Health & Compliance",
-      "items": ["FHIR / HL7", "HDS", "GDPR", "OAuth2"]
+      "title": "Interoperability & Compliance",
+      "items": ["HL7 / FHIR (on assignment)", "GDPR", "OAuth2"]
     }
   ]
 }
