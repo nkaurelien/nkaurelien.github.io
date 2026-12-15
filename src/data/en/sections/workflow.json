@@ -24,7 +24,7 @@
         "MkDocs & TypeSpec (API docs)",
         "Claude Code & Antigravity (agentic dev)",
         "GitHub SpecKit (Spec-Driven Dev)",
-        "Snyk & SigNoz / ELK (DevSecOps & Observability)"
+        "Snyk & Grafana / GlitchTip (DevSecOps & Observability)"
       ],
       "active": true
     },

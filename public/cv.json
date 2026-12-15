@@ -2,11 +2,11 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Astrid-Aurélien NKUMBE ENONGENE",
-    "label": "DevSecOps / Platform Engineer & Tech Lead — Fullstack, IA/RAG",
+    "label": "Ingénieur full-stack expérimenté — Angular, Laravel/PHP, Python/FastAPI",
     "email": "nkumbeaurelien@hotmail.com",
     "phone": "+33 7 44 58 45 62",
     "url": "https://nkaurelien.kamitbrains.fr",
-    "summary": "Senior Fullstack Engineer et Technical Lead avec plus de 8 ans d'expérience dans la conception, l'architecture et le déploiement d'applications web, mobiles, IoT et IA. Spécialisé en DevSecOps, architectures logicielles propres (Clean Code, SOLID), intégration d'intelligences artificielles (RAG, LLM agentique, LangChain) et systèmes de santé connectés aux normes FHIR / HL7, HDS.",
+    "summary": "Ingénieur full-stack expérimenté (Angular/TypeScript, Laravel/PHP, Python/FastAPI) : 8 ans d'expérience au total, dont plus de 3 ans en France (deux alternances pendant mon master, puis mon premier CDI). Je conçois et développe des applications web et mobiles de la spec à la production, avec le DevOps et la CI/CD en complément (Docker, Kubernetes, GitLab CI) et l'IA applicative en appui (RAG, LangChain, pgvector). Interopérabilité santé (HL7/FHIR) abordée en mission.",
     "location": {
       "city": "Cergy / Paris",
       "countryCode": "FR",
@@ -38,10 +38,10 @@
   "work": [
     {
       "name": "DATA2INNOV",
-      "position": "Lead Tech & ingénieur développeur fullstack",
+      "position": "Lead Tech & ingénieur développeur fullstack (CDI)",
       "startDate": "2025-05-01",
       "endDate": null,
-      "summary": "Conception et refonte d'une plateforme de santé connectée et collecte de données physiologiques conforme aux normes FHIR/HL7, HDS.",
+      "summary": "Conception et refonte d'une plateforme de santé connectée et collecte de données physiologiques (interopérabilité HL7/FHIR).",
       "highlights": [
         "Architecture et développement Fullstack (Next.js 15 / FastAPI) d'applications patient et médecin.",
         "Collecte, traitement et restitution temps réel de métriques physiologiques issues d'objets connectés (Withings Cloud API, EmotiBit, ESP32).",
@@ -54,7 +54,7 @@
     },
     {
       "name": "YSO Conseils / KAZAC",
-      "position": "Ingénieur développeur fullstack WEB, IA et MOE",
+      "position": "Ingénieur développeur fullstack WEB, IA et MOE (alternance)",
       "startDate": "2023-10-01",
       "endDate": "2024-09-01",
       "summary": "Développement de la plateforme SaaS et de l'assistant IA conversationnel RAG (SmartDataPay) dédié aux gestionnaires de paie et RH.",
@@ -68,7 +68,7 @@
     },
     {
       "name": "SYLEN-IT SERVICES",
-      "position": "Développeur Angular / TypeScript (Indépendant)",
+      "position": "Développeur Angular / TypeScript (alternance)",
       "startDate": "2022-11-01",
       "endDate": "2023-07-01",
       "summary": "Refonte des interfaces métiers du projet Coface (Groupe BPCE) avec le nouveau Design System et moteur de recherche Elasticsearch.",
@@ -149,7 +149,7 @@
     },
     {
       "name": "fhir-nextjs-starter",
-      "description": "Starter kit de santé connectée avec intégration des normes FHIR/HL7.",
+      "description": "Starter kit de santé connectée avec ressources HL7/FHIR.",
       "keywords": ["Next.js", "TypeScript", "FHIR", "HL7"]
     },
     {
@@ -173,7 +173,7 @@
       "studyType": "Master of Science (RNCP Niveau 7)",
       "startDate": "2022-10-01",
       "endDate": "2024-12-01",
-      "description": "Master of Science en IA & Management, Expert en Ingénierie Informatique."
+      "description": "Master of Science en IA & Management, Expert en Ingénierie Informatique, en alternance (SYLEN-IT SERVICES puis YSO Conseils / KAZAC)."
     },
     {
       "institution": "Institut Africain de l'Informatique (IAI / ACSI)",
@@ -191,10 +191,10 @@
     },
     {
       "name": "Frameworks Backend & Frontend",
-      "keywords": ["FastAPI", "Laravel", "Next.js", "Angular", "Vue.js", "Nest.js", "Electron.js", "Flutter", "Mantine UI"]
+      "keywords": ["Angular", "Laravel", "FastAPI", "Next.js", "Vue.js", "Nest.js", "Electron.js", "Flutter", "Mantine UI"]
     },
     {
-      "name": "DevOps & Cloud",
+      "name": "DevOps, CI/CD & Cloud (complément)",
       "keywords": ["Docker", "Docker Swarm", "Kubernetes", "Argo CD", "Ansible", "Terraform", "GitLab CI", "Nginx", "Snyk", "AWS", "GCP", "Azure"]
     },
     {
@@ -202,8 +202,8 @@
       "keywords": ["RAG", "LLM", "OpenAI", "Ollama", "LangChain", "LiteLLM", "PySpark", "Bases vectorielles", "ELK Stack"]
     },
     {
-      "name": "IoT & Santé",
-      "keywords": ["FHIR / HL7", "EmotiBit", "ESP32", "Withings API", "BLE", "Wi-Fi", "Arduino IDE"]
+      "name": "IoT & Interopérabilité",
+      "keywords": ["HL7 / FHIR (en mission)", "EmotiBit", "ESP32", "Withings API", "BLE", "Wi-Fi", "Arduino IDE"]
     },
     {
       "name": "Bases de Données",
