@@ -5,31 +5,65 @@
     "url": "img/me/face-1.png",
     "alt": "Astrid-Aurélien NKUMBE"
   },
-  "bio": "DevSecOps & Platform Engineer and full-stack Tech Lead, I have spent 8+ years industrializing secure, compliant architectures (healthcare / HDS, GDPR, FHIR), from spec to production. I grow teams and bring agentic AI (Claude, RAG) into the development lifecycle. Born in Douala, trained in software engineering at IAI, I now work anywhere in France.",
+  "bio": "Full-stack Tech Lead (Angular/TypeScript, Laravel/PHP, Python/FastAPI), I have spent 8+ years building web and mobile applications, from spec to production, with DevOps and CI/CD as a complement (Docker, Kubernetes, GitLab CI, secret scanning, formatting and code quality). My latest assignment had me touch healthcare interoperability (HL7/FHIR), without it being my core craft. I grow teams and bring agentic AI (Claude, RAG) into the development lifecycle. Born in Douala, trained in software engineering at IAI, I focus first on Île-de-France, hybrid: Tech Lead in SMBs, autonomous senior contributor in large organizations.",
   "groups": [
     {
       "title": "Leadership",
-      "items": ["Tech Lead", "Architecture", "Team growth", "Code review", "Project management"]
-    },
-    {
-      "title": "DevSecOps & Cloud",
-      "items": ["Kubernetes", "Docker", "GitLab CI", "Terraform", "Ansible", "Argo CD"]
-    },
-    {
-      "title": "AI & Data",
-      "items": ["Claude", "RAG", "pgvector", "LangChain", "Genkit", "SpecKit"]
-    },
-    {
-      "title": "Languages",
-      "items": ["TypeScript", "Python", "PHP", "Dart"]
+      "items": [
+        "Tech Lead",
+        "Architecture",
+        "Team growth",
+        "Code review",
+        "Project management"
+      ]
     },
     {
       "title": "Frontend",
-      "items": ["Next.js", "React", "Angular", "Flutter"]
+      "items": [
+        "Angular",
+        "Next.js",
+        "React",
+        "Flutter"
+      ]
     },
     {
-      "title": "Health & Compliance",
-      "items": ["FHIR / HL7", "HDS", "GDPR", "OAuth2"]
+      "title": "Languages",
+      "items": [
+        "TypeScript",
+        "Python",
+        "PHP",
+        "Dart"
+      ]
+    },
+    {
+      "title": "DevOps & CI/CD (complementary)",
+      "items": [
+        "Kubernetes",
+        "Docker",
+        "GitLab CI",
+        "Terraform",
+        "Ansible",
+        "Argo CD"
+      ]
+    },
+    {
+      "title": "AI & Data",
+      "items": [
+        "Claude",
+        "RAG",
+        "pgvector",
+        "LangChain",
+        "Genkit",
+        "SpecKit"
+      ]
+    },
+    {
+      "title": "Interoperability & Compliance",
+      "items": [
+        "HL7 / FHIR (on assignment)",
+        "GDPR",
+        "OAuth2"
+      ]
     }
   ]
 }

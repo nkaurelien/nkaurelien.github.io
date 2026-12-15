@@ -1,13 +1,13 @@
 {
   "bg_image": "/img/me/bg.png",
   "badge": "Ouvert aux opportunités",
-  "badge_detail": "Toute la France",
-  "title": "Hello — <br/>je conçois l'archi sécurisée, et je fais avancer l'équipe.",
+  "badge_detail": "Île-de-France en priorité · hybride",
+  "title": "Hello — <br/>je construis des produits full-stack, et je fais avancer l'équipe.",
   "subtitle": {
     "start": "&lt;<i>code</i>&gt; ",
     "rotates": [
-      "DevSecOps & Platform Engineer / Lead Tech.",
-      "Je sécurise et industrialise de la spec à la prod.",
+      "Lead Tech full-stack — Angular, Laravel/PHP, Python/FastAPI.",
+      "J'industrialise la livraison : DevOps, CI/CD, Kubernetes.",
       "J'analyse et je conçois des systèmes d'information.",
       "Je conçois et développe des applications web & mobiles.",
       "Je booste le SDLC avec l'IA agentique (Claude).",
@@ -26,9 +26,9 @@
   "eyebrow": "Bonjour, je suis",
   "first_name": "Aurélien",
   "last_name": "NKUMBE",
-  "role": "Lead Tech · DevSecOps & Platform Engineer",
+  "role": "Lead Tech full-stack · Angular · Laravel · Python",
   "company": "Kamitbrains IT",
   "company_label": "fondateur de",
   "company_link": "/kamitbrains",
-  "tagline": "Je conçois l'archi sécurisée, et je fais avancer l'équipe."
+  "tagline": "Je construis des produits full-stack, et je fais avancer l'équipe."
 }

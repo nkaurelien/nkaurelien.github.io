@@ -4,9 +4,9 @@ import './globals.css';
 import { ColorSchemeScript, mantineHtmlProps } from '@mantine/core';
 
 export const metadata = {
-  title: 'Astrid-Aurélien NKUMBE — DevSecOps / Platform Engineer & Tech Lead',
+  title: 'Astrid-Aurélien NKUMBE — Lead Tech full-stack (Angular, Laravel, Python)',
   description:
-    "Portfolio d'Astrid-Aurélien NKUMBE, DevSecOps / Platform Engineer & Tech Lead — architectures sécurisées et conformes (santé/HDS, RGPD), IA appliquée, de la spec à la prod.",
+    "Portfolio d'Astrid-Aurélien NKUMBE, Lead Tech full-stack (Angular, Laravel/PHP, Python/FastAPI) — produits web et mobiles, DevOps/CI/CD en complément, IA appliquée, de la spec à la prod. Île-de-France en priorité, hybride.",
   icons: { icon: '/favicon-32x32.png' },
 };
 

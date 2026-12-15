@@ -5,13 +5,13 @@
     {
       "icon": "code",
       "title": "Lead Tech & Développement Fullstack",
-      "text": "Conception, architecture et développement d'applications web & mobiles performantes : Next.js 15, React, Angular, FastAPI, Laravel, Flutter, REST API & OAuth2.",
+      "text": "Conception, architecture et développement d'applications web & mobiles performantes : Angular, Laravel, Python/FastAPI, Next.js, React, Flutter, REST API & OAuth2.",
       "active": true
     },
     {
       "icon": "devops",
-      "title": "DevSecOps & Cloud",
-      "text": "Industrialisation et déploiement cloud : CI/CD GitLab, Docker, Ansible, Terraform, Kubernetes, observabilité (Grafana, Loki, ELK) et sécurité applicative (Snyk, SAST).",
+      "title": "DevOps, CI/CD & Cloud (complément)",
+      "text": "Industrialisation de la livraison en complément du développement : CI/CD GitLab, Docker, Kubernetes, Ansible, Terraform, scan de secrets, formatage et qualité de code, observabilité (Grafana, Loki, ELK).",
       "active": true
     },
     {
@@ -29,19 +29,19 @@
     {
       "icon": "iot",
       "title": "IoT & Pipelines Temps Réel",
-      "text": "Pipelines de données streaming (Redpanda / Apache Kafka), captation d'objets connectés (EmotiBit, Withings) et conformité santé (FHIR / HL7, HDS).",
+      "text": "Pipelines de données streaming (Redpanda / Apache Kafka), captation d'objets connectés (EmotiBit, Withings) et interopérabilité santé touchée en mission (HL7/FHIR).",
       "active": true
     },
     {
       "icon": "architecture",
       "title": "Architecture, Audit & MOE",
-      "text": "Analyse et modélisation d'architecture (UML, Merise), audits de performance et sécurité, choix technologiques, rôle de Lead Tech et revue de code.",
+      "text": "Analyse et modélisation d'architecture (UML, Merise), audits de performance, choix technologiques, rôle de Lead Tech et revue de code.",
       "active": true
     },
     {
       "icon": "training",
       "title": "Formation & Documentation Technique",
-      "text": "Montée en compétence d'équipes (Web, DevSecOps, IA), documentation technique (MkDocs), spécifications d'API (OpenAPI / Swagger, Postman) et rédactions de guides d'architecture.",
+      "text": "Montée en compétence d'équipes (Web, DevOps/CI, IA), documentation technique (MkDocs), spécifications d'API (OpenAPI / Swagger, Postman) et rédactions de guides d'architecture.",
       "active": true
     }
   ]
