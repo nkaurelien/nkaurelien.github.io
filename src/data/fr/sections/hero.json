@@ -2,7 +2,7 @@
   "bg_image": "/img/me/bg.png",
   "badge": "Ouvert aux opportunités",
   "badge_detail": "Île-de-France en priorité · hybride",
-  "title": "Hello — <br/>je construis des produits full-stack, et je fais avancer l'équipe.",
+  "title": "Hello — <br/>je construis des produits full-stack, de l'interface à la mise en production.",
   "subtitle": {
     "start": "&lt;<i>code</i>&gt; ",
     "rotates": [
@@ -30,5 +30,5 @@
   "company": "Kamitbrains IT",
   "company_label": "fondateur de",
   "company_link": "/kamitbrains",
-  "tagline": "Je construis des produits full-stack, et je fais avancer l'équipe."
+  "tagline": "Je construis des produits full-stack, de l'interface à la mise en production."
 }

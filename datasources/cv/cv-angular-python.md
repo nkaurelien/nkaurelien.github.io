@@ -65,7 +65,7 @@ Ingénieur full-stack avec **8 ans d'expérience au total, dont plus de 3 ans en
 - **Environnement** : Angular, TypeScript, RxJS, Elasticsearch, Azure DevOps, Git, ESLint.
 
 ### **Korée Africa** — Développeur Backend & APIs REST
-*Décembre 2021 – Juin 2022 | Remote*
+*Décembre 2021 – Juin 2022 | Remote (freelance)*
 - **Projet** : Plateforme Fintech de fidélisation et cashback.
 - **Réalisations** :
   - Développement et sécurisation d'APIs RESTful avec authentification JWT et validation de schémas.
@@ -74,7 +74,7 @@ Ingénieur full-stack avec **8 ans d'expérience au total, dont plus de 3 ans en
 - **Environnement** : Python/PHP, REST APIs, MySQL, Elasticsearch, Redis, AWS, Docker, GitLab CI.
 
 ### **MCS IT** — Développeur Full Stack Angular
-*Juin 2018 – Octobre 2020 | Remote*
+*Juin 2018 – Octobre 2020 | Douala, Cameroun*
 - **Projet** : Plateforme e-commerce et gestion de livraison express.
 - **Réalisations** :
   - Développement de l'interface Frontend réactive sous **Angular** et Bootstrap.

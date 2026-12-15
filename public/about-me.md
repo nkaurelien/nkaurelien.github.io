@@ -7,7 +7,7 @@ lang: fr
 
 # À propos d'Astrid-Aurélien NKUMBE — profil complet
 
-**Je construis des produits full-stack — et je fais avancer l'équipe.**
+**Je construis des produits full-stack, de l'interface à la mise en production.**
 
 *Ingénieur full-stack expérimenté (Angular, Laravel/PHP, Python/FastAPI) : je construis des applications web et mobiles de la spec à la production, avec le DevOps et la CI/CD en complément et l'IA applicative en appui.*
 
@@ -67,7 +67,7 @@ Au confluent du développement logiciel, de l'infrastructure et de l'intelligenc
 Selon la taille de votre organisation, votre maturité technique et vos défis actuels, voici comment mon profil s'articule pour maximiser votre retour sur investissement :
 
 ### 1. Pour les Startups, Scale-ups et PME innovantes : **Ingénieur Full-Stack & IA applicative**
-> *« Un pilote technique polyvalent capable de tout faire avancer avec l'équipe. »*
+> *« Un ingénieur full-stack polyvalent, autonome, qui livre du début à la fin. »*
 - **Vos enjeux** : Vous devez délivrer vite, sans accumuler de dette technique toxique, tout en intégrant les technologies d'avenir (IA générative, architectures modernes).
 - **Ce que je vous apporte** :
   - **Prise en charge de bout en bout** : De la spécification (Spec-Driven Development) jusqu'au déploiement sécurisé en production.
@@ -83,8 +83,8 @@ Selon la taille de votre organisation, votre maturité technique et vos défis a
   - **Environnements régulés** : expérience en mission (interopérabilité santé HL7/FHIR, protocoles bancaires, API Gateway Kong, analyses de sécurité Snyk).
 
 ### 3. Sur les plateformes de recrutement (LinkedIn, APEC, Chasseurs de têtes) : **Ingénieur Full-Stack expérimenté · Angular · Laravel · Python**
-> *« Le profil hybride rare combinant excellence applicative, automatisation infrastructure et intelligence artificielle. »*
-- Une synthèse complète qui répond aux critères des comités de recrutement et recruteurs les plus exigeants, pour un CDI d'ingénieur full-stack, avec une évolution possible vers plus de lead technique.
+> *« Un profil hybride : développement applicatif, automatisation de l'infrastructure et intégration d'IA. »*
+- Une synthèse de mon parcours, pour un CDI d'ingénieur full-stack, avec une évolution possible vers plus de responsabilités techniques.
 
 ## Compétences techniques
 

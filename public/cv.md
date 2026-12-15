@@ -75,7 +75,7 @@ Ingénieur full-stack expérimenté (**Angular/TypeScript, Laravel/PHP, Python/F
 - **Environnement** : Angular 14+, TypeScript, RxJS, Nx, Pnpm, Elasticsearch, Cypress, Azure DevOps, ESLint.
 
 ### **Korée** — Lead Développeur Backend Laravel & Mobile Flutter
-*Décembre 2021 – Juin 2022 | Remote*
+*Décembre 2021 – Juin 2022 | Remote (freelance)*
 - **Contexte** : Conception et passage à l'échelle d'une startup Fintech de fidélisation et cashback classée dans le Top 3 en Afrique centrale.
 - **Réalisations** :
   - Architecture et développement des APIs RESTful hautement sécurisées (PHP 8.1, Laravel, JWT, ApiResources) et application mobile Flutter v1 (biométrie, OTP, Google Cloud Vision API).
@@ -106,7 +106,7 @@ Ingénieur full-stack expérimenté (**Angular/TypeScript, Laravel/PHP, Python/F
 - **Environnement** : Electron.js, Vue.js, Node.js, Laravel, WebSockets, Epson Matrix Printer, MySQL, AWS EC2, Plesk, GitHub Actions, Cloudcraft, UML (2TUP).
 
 ### **MCS IT** — Stagiaire ➔ Lead Développeur Fullstack
-*Juin 2018 – Octobre 2020 | Remote*
+*Juin 2018 – Octobre 2020 | Douala, Cameroun (CDD)*
 - **Contexte** : Conception et développement d'une plateforme e-commerce et d'applications web et mobile de livraison géolocalisée (Livraison Express).
 - **Réalisations** :
   - Architecture mono-repo frontend Angular avec pré-rendu SEO (Puppeteer Headless) et optimisation poussée des bundles (Tree shaking, Lazy loading).
@@ -148,4 +148,3 @@ Ingénieur full-stack expérimenté (**Angular/TypeScript, Laravel/PHP, Python/F
 
 - **Français** : Langue maternelle
 - **Anglais** : Bon niveau technique (lecture/rédaction de docs et spécifications)
-- **Allemand** : Niveau B1 (2 ans de formation)

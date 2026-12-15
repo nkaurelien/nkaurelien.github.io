@@ -19,7 +19,7 @@ lang: fr
 - **Mobilité & Disponibilité** : Région Parisienne (Cergy / Paris) — Île-de-France en priorité, hybride
 - **Contact** : nkumbeaurelien@hotmail.com | +33 7 44 58 45 62
 - **Liens professionnels** : [Portfolio](https://nkaurelien.kamitbrains.fr) | [LinkedIn](https://www.linkedin.com/in/nkaurelien/) | [GitHub](https://github.com/nkaurelien)
-- **Langues** : Français (Maternelle), Anglais (Technique courant - B2/C1), Allemand (Niveau B1)
+- **Langues** : Français (Maternelle), Anglais (professionnel, technique)
 
 ---
 

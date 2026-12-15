@@ -2,7 +2,7 @@
   "bg_image": "/img/me/bg.png",
   "badge": "Open to opportunities",
   "badge_detail": "Île-de-France first · hybrid",
-  "title": "Hello — <br/>I build full-stack products, and I move the team forward.",
+  "title": "Hello — <br/>I build full-stack products, from the interface to production.",
   "subtitle": {
     "start": "&lt;<i>code</i>&gt; I ",
     "rotates": [
@@ -30,5 +30,5 @@
   "company": "Kamitbrains IT",
   "company_label": "founder of",
   "company_link": "/kamitbrains",
-  "tagline": "I build full-stack products, and I move the team forward."
+  "tagline": "I build full-stack products, from the interface to production."
 }

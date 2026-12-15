@@ -8,7 +8,7 @@ Exécutée chaque soir par une automation Orca. Toutes les données personnelles
 1. `make nas-pull` (récupère critères, suivi et rapports depuis le NAS). **Si le NAS est injoignable** (hors du réseau local, timeout ssh) : continuer avec les fichiers locaux, qui font foi, et le signaler en tête du rapport ; ne jamais interrompre la veille pour ça.
 2. Lire `criteres-recherche.yml`, `suivi-candidatures.csv` et les CV (`datasources/cv.md`, `datasources/cv/*.md`).
 3. Lire le guide `ego-browser skill` et créer un TaskSpace « Veille candidatures AAAA-MM-JJ ».
-   Si LinkedIn n'est pas connecté : ne rien contourner, écrire le rapport « connexion requise », notifier, terminer.
+   Si LinkedIn n'est pas connecté : ne rien contourner, noter « connexion requise » et passer aux autres plateformes (1 bis).
 
 ## 1. Chercher
 
@@ -19,6 +19,17 @@ Collecter pour chaque offre : id (`currentJobId`), titre, entreprise, lieu, mode
 Ignorer les offres déjà présentes dans `suivi-candidatures.csv` (même id ou même entreprise + poste).
 Aller doucement : une page à la fois, pauses de quelques secondes, pas plus d'environ 60 offres lues.
 
+## 1 bis. Autres plateformes (lecture seule, même TaskSpace)
+
+Liste et URL dans `plateformes` de `criteres-recherche.yml`. Pour chacune, ~10 min et ~20 offres au plus :
+- **Welcome to the Jungle** : page des matchs (`/fr/jobs-matches`), nouveaux matchs seulement.
+- **APEC**, **HelloWork**, **WeLoveDevs** : offres des dernières 24-48 h sur les mots-clés principaux, IDF puis villes de `lieux`.
+- **LesJeudis, DevITJobs, ChooseYourBoss** : sans compte, recherche publique seulement.
+- Messages reçus sur ces sites : signaler dans le rapport (« Messages recruteurs »), ne jamais répondre.
+Même évaluation qu'en 2 ; dédoublonner avec le CSV **et** entre plateformes (même entreprise + poste = une seule ligne, garder le lien le plus direct).
+**Aucun envoi automatique hors LinkedIn** : ces offres vont dans « Proposées » (source = nom de la plateforme).
+Si une plateforme demande une connexion ou un CAPTCHA : la sauter, le noter dans le rapport, continuer.
+
 ## 2. Évaluer
 
 Ouvrir la description des offres plausibles et noter sur 100 :
@@ -28,7 +39,7 @@ Ouvrir la description des offres plausibles et noter sur 100 :
 - CDI temps plein confirmé (10) — sinon exclure.
 Ajouter les points de `bonus_score` (santé numérique, front Angular ou Next.js, back Python/Node/PHP), score plafonné à 100.
 Offre exigeant Java ou .NET comme compétence principale, ou poste listé dans `hors_cible` (data, MLOps, DevOps à temps plein) : rapport seulement.
-Appliquer la règle `seniorite` (cible « confirmé », pénalité sur les postes très seniors) et la règle `management` (offres exigeant d'encadrer une équipe : score ≤ 70, rapport seulement).
+Appliquer les règles `anglais_courant` et `seniorite` (cible « confirmé », pénalité sur les postes très seniors) et la règle `management` (offres exigeant d'encadrer une équipe : score ≤ 70, rapport seulement).
 Respecter les notes de `lieux` (métropoles seulement si score ≥ 90, Luxembourg jamais envoyé seul).
 
 ## 3. Postuler seul (candidature simplifiée uniquement)
