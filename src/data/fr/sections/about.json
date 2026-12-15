@@ -5,31 +5,65 @@
     "url": "img/me/face-1.png",
     "alt": "Astrid-Aurélien NKUMBE"
   },
-  "bio": "DevSecOps & Platform Engineer et Lead Tech full-stack, j'industrialise depuis plus de 8 ans des architectures sécurisées et conformes (santé / HDS, RGPD, FHIR), de la spec à la production. Je fais monter les équipes en compétence et j'intègre l'IA agentique (Claude, RAG) au cycle de développement. Né à Douala, formé en génie logiciel à l'IAI, je travaille aujourd'hui partout en France.",
+  "bio": "Ingénieur full-stack expérimenté (Angular/TypeScript, Laravel/PHP, Python/FastAPI), je construis depuis 8 ans au total des applications web et mobiles, de la spec à la production, avec le DevOps et la CI/CD en complément (Docker, Kubernetes, GitLab CI, scan de secrets, formatage et qualité de code). Ma dernière mission m'a amené à toucher à l'interopérabilité santé (HL7/FHIR), sans que ce soit mon cœur de métier. J'intègre l'IA applicative (RAG, LangChain, pgvector) en appui du développement. Né à Douala, formé en génie logiciel à l'IAI, je vise en priorité un CDI en Île-de-France, en hybride, pour m'inscrire dans la durée et faire mes preuves, avec une évolution possible vers plus de lead technique en PME ou en ETI.",
   "groups": [
     {
       "title": "Leadership",
-      "items": ["Lead Tech", "Architecture", "Montée en compétence", "Revue de code", "MOE / AMOE"]
-    },
-    {
-      "title": "DevSecOps & Cloud",
-      "items": ["Kubernetes", "Docker", "GitLab CI", "Terraform", "Ansible", "Argo CD"]
-    },
-    {
-      "title": "IA & Data",
-      "items": ["Claude", "RAG", "pgvector", "LangChain", "Genkit", "SpecKit"]
-    },
-    {
-      "title": "Langages",
-      "items": ["TypeScript", "Python", "PHP", "Dart"]
+      "items": [
+        "Choix techniques",
+        "Architecture",
+        "Montée en compétence",
+        "Revue de code",
+        "MOE / AMOE"
+      ]
     },
     {
       "title": "Frontend",
-      "items": ["Next.js", "React", "Angular", "Flutter"]
+      "items": [
+        "Angular",
+        "Next.js",
+        "React",
+        "Flutter"
+      ]
     },
     {
-      "title": "Santé & Conformité",
-      "items": ["FHIR / HL7", "HDS", "RGPD", "OAuth2"]
+      "title": "Langages",
+      "items": [
+        "TypeScript",
+        "Python",
+        "PHP",
+        "Dart"
+      ]
+    },
+    {
+      "title": "DevOps & CI/CD (complément)",
+      "items": [
+        "Kubernetes",
+        "Docker",
+        "GitLab CI",
+        "Terraform",
+        "Ansible",
+        "Argo CD"
+      ]
+    },
+    {
+      "title": "IA & Data",
+      "items": [
+        "Claude",
+        "RAG",
+        "pgvector",
+        "LangChain",
+        "Genkit",
+        "SpecKit"
+      ]
+    },
+    {
+      "title": "Interopérabilité & Conformité",
+      "items": [
+        "HL7 / FHIR (en mission)",
+        "RGPD",
+        "OAuth2"
+      ]
     }
   ]
 }
