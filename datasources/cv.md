@@ -1,12 +1,12 @@
 ---
 title: "Astrid-Aurélien NKUMBE ENONGENE — CV"
-description: "Curriculum Vitae de Senior Software Engineer, Backend & DevSecOps"
+description: "Curriculum Vitae d'Ingénieur Full-Stack Expérimenté"
 tags: cv, resume, profile, tech-lead, devops, fullstack
 lang: fr
 ---
 
 # Astrid-Aurélien NKUMBE ENONGENE
-**DevSecOps / Platform Engineer & Tech Lead — Fullstack, IA/RAG**
+**Ingénieur Full-Stack Expérimenté — Angular, Laravel/PHP, Python/FastAPI, IA applicative**
 
 - **Téléphone** : +33 7 44 58 45 62
 - **Email** : nkumbeaurelien@hotmail.com
@@ -21,7 +21,7 @@ lang: fr
 
 ## 💡 Profil
 
-Senior Fullstack Engineer et Technical Lead avec **plus de 8 ans d'expérience** dans la conception, l'architecture et le déploiement d'applications web, mobiles, IoT et IA. Spécialisé en **DevSecOps**, architectures logicielles propres (Clean Code, SOLID), intégration d'intelligences artificielles (RAG, LLM agentique, LangChain) et systèmes de santé connectés aux normes **FHIR / HL7, HDS**.
+Ingénieur full-stack expérimenté, **8 ans d'expérience au total**, Angular/TypeScript côté front, Laravel/PHP et Python/FastAPI côté back. IA applicative en appui (RAG sourcé, LangChain, pgvector), DevOps en complément (CI/CD, Docker, qualité de code, scan de fuites de secrets). Actuellement en CDI chez DATA2INNOV, je recherche un CDI en Île-de-France, en hybride, pour m'inscrire dans la durée et faire mes preuves.
 
 ---
 

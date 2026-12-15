@@ -6,13 +6,13 @@ lang: fr
 ---
 
 # Astrid-Aurélien NKUMBE ENONGENE
-**DevSecOps / Platform Engineer & Tech Lead — Fullstack, IA/RAG**
+**Ingénieur Full-Stack Expérimenté — Angular, Laravel/PHP, Python/FastAPI, IA applicative**
 Paris / Cergy (Mobile France entière & Remote) | +33 7 44 58 45 62 | nkumbeaurelien@hotmail.com | [nkaurelien.kamitbrains.fr](https://nkaurelien.kamitbrains.fr) | [LinkedIn](https://www.linkedin.com/in/nkaurelien/) | [GitHub](https://github.com/nkaurelien)
 
 ---
 
 ### 💡 PROFIL SYNTHÉTIQUE
-Ingénieur Développeur Fullstack et Lead Tech avec **8+ ans d'expérience**. Spécialiste des architectures web/mobiles (Next.js, FastAPI, Laravel, Angular), de l'IA appliquée (RAG, LangChain), de la santé connectée (normes FHIR/HL7, HDS) et du DevSecOps (Docker, Swarm, GitLab CI, Ansible).
+Ingénieur full-stack expérimenté, **8 ans d'expérience au total**. Angular/TypeScript, Laravel/PHP et Python/FastAPI, IA applicative en appui (RAG, LangChain, pgvector), DevOps en complément (Docker, GitLab CI).
 
 ---
 
