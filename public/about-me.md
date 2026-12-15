@@ -24,7 +24,7 @@ lang: fr
 
 ## Manifeste & Philosophie de l'Ingénieur Augmenté par l'IA
 
-> *« L'IA est pour moi ce que la calculatrice ou l'IDE a été pour les générations précédentes : un accélérateur de productivité. Mon rôle d'ingénieur n'est pas de mémoriser de la syntaxe au caractère près, mais d'orchestrer des architectures robustes, de garantir la sécurité, la conformité métier et la sécurité et la qualité globale. L'IA me permet de me concentrer sur ce qui apporte la vraie valeur intellectuelle : la conception système, la résolution de problèmes complexes et l'accompagnement des équipes. »*
+> *« L'IA est pour moi ce que la calculatrice ou l'IDE a été pour les générations précédentes : un accélérateur de productivité. Mon rôle d'ingénieur n'est pas de mémoriser de la syntaxe au caractère près, mais de concevoir des architectures robustes et de garantir la sécurité, la conformité métier et la qualité globale. L'IA me permet de me concentrer sur ce qui apporte la vraie valeur intellectuelle : la conception système, la résolution de problèmes complexes et l'accompagnement des équipes. »*
 
 ## Situation actuelle
 
